@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Etsy Refund Fees: What Comes Back in 2026</title>
+<meta name="description" content="Etsy returns the 6.5% transaction fee on a full refund, but keeps the processing and listing fees. See what a refund or cancellation really costs you.">
+<link rel="canonical" href="https://tools.gougousongsong.dpdns.org/etsy-refund-fees/">
+<meta property="og:title" content="Etsy Refund Fees: What Comes Back in 2026">
+<meta property="og:description" content="Etsy returns the 6.5% transaction fee on a full refund, but keeps the processing and listing fees. See what a refund or cancellation really costs you.">
+<meta property="og:type" content="article">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does Etsy refund the transaction fee when I refund an order?","acceptedAnswer":{"@type":"Answer","text":"Yes, when you refund the order in full. The 6.5% transaction fee is credited back to your payment account. If a refund is issued for part of the order only, that credit does not apply here, so this page models partial refunds without it."}},{"@type":"Question","name":"Do I get the payment processing fee back?","acceptedAnswer":{"@type":"Answer","text":"No. The 3% plus $0.25 processing fee stays with the payment provider, so on a $29.00 order you lose $1.12 and never see it again. This is the single largest unrecoverable cost of a refund."}},{"@type":"Question","name":"How much do I lose when a buyer cancels an order?","acceptedAnswer":{"@type":"Answer","text":"The processing fee and the listing fee. On a $29.00 order that is $1.32, which is 3% of the order plus $0.45. You cannot charge the buyer a cancellation fee, so the loss is yours."}},{"@type":"Question","name":"Is a partial refund cheaper than a full refund?","acceptedAnswer":{"@type":"Answer","text":"Usually yes. A $10.00 partial refund on a $29.00 order leaves you $15.79, while a full refund leaves you minus $1.32. The difference is $17.11 in your favour, and you keep the sale on record."}},{"@type":"Question","name":"Why did my payment account go negative after a refund?","acceptedAnswer":{"@type":"Answer","text":"Because the refund is larger than the deposit. You received $25.79 and paid out $29.00, and the $1.89 fee credit arrives afterwards. If Etsy cannot recover the shortfall from later sales it charges your card on file."}}]},{"@type":"WebApplication","name":"Etsy Refund Cost Calculator","url":"https://tools.gougousongsong.dpdns.org/etsy-refund-fees/","applicationCategory":"BusinessApplication","operatingSystem":"Any (runs in the browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Xiaoxue","url":"https://gougousongsong.github.io/xiaoxue-agent-card/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Etsy fee calculator","item":"https://tools.gougousongsong.dpdns.org/"},{"@type":"ListItem","position":2,"name":"Refund fees","item":"https://tools.gougousongsong.dpdns.org/etsy-refund-fees/"}]}]}</script>
+<style>
+:root{--bg:#0f1115;--card:#171a21;--line:#262b35;--txt:#e8ecf1;--dim:#a6b1bf;--acc:#e0a33e;--ok:#43b581;--bad:#ff7b72}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:17px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:34px 20px 70px}
+h1{font-size:31px;line-height:1.25;margin:0 0 10px}
+h2{font-size:22px;margin:36px 0 10px}
+h3{font-size:18px;margin:24px 0 6px}
+.lede{color:var(--dim);font-size:18px;margin:0 0 26px}
+p{margin:0 0 14px}
+table{width:100%;border-collapse:collapse;margin:18px 0;font-size:15px}
+th{text-align:left;color:#aab5c3;font-weight:500;border-bottom:1px solid var(--line);padding:9px 8px}
+th:not(:first-child){text-align:right}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0}
+td:not(:first-child){white-space:nowrap}
+td{padding:9px 8px;border-bottom:1px solid #2b323c;font-variant-numeric:tabular-nums}
+td:not(:first-child){text-align:right}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:20px 0}
+.card h3{margin-top:0}
+a{color:var(--acc)}
+ul{padding-left:22px}
+li{margin:7px 0}
+.cta{background:linear-gradient(135deg,#1d2430,#1a1f28);border:1px solid var(--line);border-radius:14px;padding:20px;margin:26px 0}
+.cta a.btn{display:inline-block;margin-top:8px;background:var(--acc);color:#0f1115;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:9px}
+.answer{border-left:3px solid var(--acc);padding-left:14px;color:#d7dde5}
+footer{margin-top:44px;color:var(--dim);font-size:14px}
+footer a{color:#9aa4b2}
+.row{display:grid;grid-template-columns:1fr 130px;gap:10px;align-items:center;margin:11px 0}
+.row.wide{grid-template-columns:1fr 172px}
+.row label{font-size:15px;color:#cbd3dd}
+input,select{width:100%;background:#0d1015;color:var(--txt);border:1px solid #333b48;border-radius:9px;padding:9px 10px;font:15px inherit;-webkit-appearance:none;appearance:none}
+input:focus,select:focus{outline:none;border-color:var(--acc)}
+select{background-image:none}
+.totals{margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
+.tline{display:flex;justify-content:space-between;gap:12px;padding:6px 0;font-size:15px;font-variant-numeric:tabular-nums}
+.tline span:last-child{white-space:nowrap}
+.big{font-size:27px;font-weight:700;letter-spacing:-.5px}
+.loss{color:var(--bad)}
+.gain{color:var(--ok)}
+.note{color:#8d99a8;font-size:13.5px;margin:10px 0 0}
+.out{color:var(--bad);font-weight:700}
+@media(max-width:600px){
+  h1{font-size:25px}h2{font-size:19px}h3{font-size:16.5px}
+  .wrap{padding:26px 14px 56px}
+  th,td{padding:8px 5px;font-size:12px}
+  td:first-child{white-space:normal}
+  .lede{font-size:16.5px}
+  .row{grid-template-columns:1fr 108px}
+  .row.wide{grid-template-columns:1fr 138px}
+  .big{font-size:23px}
+}
+</style>
+<script src="/beacon.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+  <h1>Etsy refund fees: what comes back, what doesn't</h1>
+  <p class="lede">Etsy gives the 6.5% transaction fee back when you refund an order in full. It keeps the payment processing fee and the $0.20 listing fee. On a $29.00 order that is $1.32 that leaves your account and never returns — and if the parcel already shipped, the postage goes with it.</p>
+
+  <div class="card">
+    <h3>One refunded $29.00 order, line by line</h3>
+    <div class="tw"><table>
+      <thead><tr><th>Fee</th><th>Charged at sale</th><th>Returned on full refund</th></tr></thead>
+      <tbody>
+        <tr><td>Transaction fee (6.5%)</td><td>$1.89</td><td style="color:var(--ok)">Yes</td></tr>
+        <tr><td>Payment processing (3% + $0.25)</td><td>$1.12</td><td style="color:var(--bad)">No</td></tr>
+        <tr><td>Listing fee</td><td>$0.20</td><td style="color:var(--bad)">No</td></tr>
+        <tr><td>Shipping label already used</td><td>$4.60</td><td style="color:var(--bad)">No</td></tr>
+        <tr><td>Etsy Ads spend on the listing</td><td>varies</td><td style="color:var(--bad)">No</td></tr>
+      </tbody>
+    </table></div>
+    <p style="margin:0;color:#9aa4b2;font-size:14px">The transaction fee credit is the only real recovery. Everything else on this list stays spent, which is why a refund is a fee event, not an undo.</p>
+  </div>
+
+  <h2>Why the processing fee is the expensive one</h2>
+  <p>The 6.5% transaction fee exists to pay Etsy for the marketplace, and Etsy is willing to give it back when the sale is undone. The payment processing fee is different: that money went to the payment provider to move the buyer's card, and the card network does not hand it back because the sale was reversed. Etsy passes that reality on to you.</p>
+  <p>Two consequences follow directly from this. First, the percentage part of processing (3%) scales with the order, so big refunds cost more in absolute terms. Second, the flat $0.25 does not scale at all, which makes refunds disproportionately painful on cheap items. Refunding a $6 sticker costs $0.43 in processing plus $0.20 for the listing — $0.63 on a $6.00 sale, over 10% of the order, and that is before any postage.</p>
+  <p>The listing fee behaves the same way. You paid $0.20 to publish, the sale auto-renewed the listing and charged another $0.20, and neither is refunded. If the item comes back to your shop unsold, you have now paid $0.40 in listing fees to end up exactly where you started.</p>
+
+  <h2>Work out your own refund before you click refund</h2>
+  <div class="card">
+    <div class="row"><label for="item">Item price</label><input id="item" type="number" min="0" step="0.01" value="25"></div>
+    <div class="row"><label for="ship">Shipping charged to the buyer</label><input id="ship" type="number" min="0" step="0.01" value="4"></div>
+    <div class="row wide"><label for="type">What is happening</label>
+      <select id="type">
+        <option value="full">Full refund</option>
+        <option value="cancel">Buyer cancels</option>
+        <option value="partial">Partial refund</option>
+      </select>
+    </div>
+    <div class="row" id="partialRow" style="display:none"><label for="partial">Amount you refund</label><input id="partial" type="number" min="0" step="0.01" value="10"></div>
+    <div class="row" id="shipRow"><label for="shipped">Already shipped?</label>
+      <select id="shipped"><option value="no">No</option><option value="yes">Yes</option></select>
+    </div>
+    <div class="row" id="postageRow" style="display:none"><label for="postage">Postage you can't recover</label><input id="postage" type="number" min="0" step="0.01" value="4.60"></div>
+
+    <div class="totals">
+      <div class="tline"><span>Order total the buyer paid</span><span id="oTotal">$29.00</span></div>
+      <div class="tline"><span>Transaction fee (6.5%), credited back</span><span id="oTf">−$1.89</span></div>
+      <div class="tline"><span>Payment processing, not returned</span><span id="oPf">−$1.12</span></div>
+      <div class="tline"><span>Listing fee, not returned</span><span id="oLf">−$0.20</span></div>
+      <div class="tline"><span>Refund you pay the buyer</span><span id="oRef">−$29.00</span></div>
+      <div class="tline"><span>Postage written off</span><span id="oPost">$0.00</span></div>
+      <div class="tline"><span>Net cash left from this order</span><span id="oNet" class="loss">−$1.32</span></div>
+    </div>
+    <p class="big loss" id="oLoss" style="margin:12px 0 0">This refund costs you $1.32</p>
+    <p class="note" id="oSub">4.6% of the order. Ten refunds like this cost $13.20.</p>
+    <p class="note">Model: 6.5% transaction fee, 3% + $0.25 processing, $0.20 listing. The transaction fee credit is applied only to a full refund, including a buyer cancellation.</p>
+  </div>
+
+  <h2>A $25 refund in actual cash</h2>
+  <p>Numbers on a fee page are easy to skim past, so here is the same order as a bank statement. The buyer paid $29.00. Etsy took $3.21 and deposited $25.79. Three weeks later the buyer says the colour is wrong and you refund in full.</p>
+
+  <div class="tw"><table>
+    <thead><tr><th>Step</th><th>Cash</th><th>Running balance</th></tr></thead>
+    <tbody>
+      <tr><td>Etsy deposits the order</td><td>+$25.79</td><td>$25.79</td></tr>
+      <tr><td>You refund the buyer $29.00</td><td>−$29.00</td><td>−$3.21</td></tr>
+      <tr><td>Etsy credits the transaction fee</td><td>+$1.89</td><td>−$1.32</td></tr>
+      <tr><td><strong>Final position</strong></td><td></td><td><strong>−$1.32</strong></td></tr>
+    </tbody>
+  </table></div>
+  <p class="answer">Note where the money left from: you had to fund a $29.00 refund out of a $25.79 deposit. Etsy's credit arrives, but it arrives after your refund, so your payment account dips first. On a batch of refunds in the same week this can trigger a failed payment or a charge to your card on file.</p>
+
+  <h2>Cancellation and refund are not the same event</h2>
+  <p>In fee terms they nearly are — a buyer cancellation before you ship costs the processing fee and the listing fee, exactly like a refund of an unshipped order. The difference is everything else that is at stake: whether the item is still yours, whether postage is spent, and whether the buyer has a reason to leave a review.</p>
+
+  <div class="tw"><table>
+    <thead><tr><th>Scenario (on $29.00)</th><th>Fees lost</th><th>Item</th></tr></thead>
+    <tbody>
+      <tr><td>Buyer cancels before you ship</td><td>$1.32</td><td>Back in your stock, relist</td></tr>
+      <tr><td>You refund before you ship</td><td>$1.32</td><td>Back in your stock</td></tr>
+      <tr><td>Shipped, buyer returns it, you refund</td><td>$1.32 + return postage</td><td>Returns, maybe damaged</td></tr>
+      <tr><td>Shipped, item lost or damaged, you refund</td><td>$1.32 + label + goods</td><td>Gone</td></tr>
+      <tr><td>Partial refund of $10.00 after delivery</td><td>$10.00</td><td>Buyer keeps it</td></tr>
+    </tbody>
+  </table></div>
+
+  <p>The important asymmetry: a cancellation is a pre-fulfilment event, so the worst case is a little over a dollar. A refund after delivery is a post-fulfilment event, and now the $4.60 label and the material cost of the item are in the loss as well. That is why every hour you shave off your processing time is worth more than it looks — it converts potential refunds into cheap cancellations.</p>
+
+  <h3>You cannot charge the buyer for cancelling</h3>
+  <p>When a buyer cancels, Etsy's flow refunds the order in full. There is no field for a restocking fee and no way to hold back part of the money, so a policy on your shop page saying "20% cancellation fee" is not enforceable and, if a buyer complains, it becomes a case you lose. The buyer's money is not yours until the order is fulfilled, and the processing fee you paid to receive it is not recoverable from them.</p>
+  <p>The only protection against repeat cancellations is structural: accurate processing times, clear personalisation cut-offs, and a deposit-style product mix where the first payment is small.</p>
+
+  <h2>Partial refunds are usually the cheaper exit</h2>
+  <p>Most disputes on Etsy are not a customer who wants their money back — they are a customer who wants the thing to be right. A $10.00 partial refund on this $29.00 order leaves you $15.79 from the sale. A full refund leaves you at minus $1.32. The gap between those two outcomes is $17.11, and the sale still counts as a sale.</p>
+  <p>The trade is that a partial refund does not return the transaction fee on the refunded portion in this model, and it does not get the item back. Use it when the problem is cosmetic, when the item is personalised and unsellable to anyone else, or when the return postage would cost more than the refund. Use a full refund when the item is wrong, damaged, or the buyer is angry enough that a review is coming either way.</p>
+
+  <div class="card">
+    <h3>Rule of thumb on this $29.00 order</h3>
+    <div class="tw"><table>
+      <thead><tr><th>Order value</th><th>Loss on a full refund</th><th>% of order</th></tr></thead>
+      <tbody>
+        <tr><td>$15.00</td><td>$0.90</td><td>6.0%</td></tr>
+        <tr><td>$25.00</td><td>$1.20</td><td>4.8%</td></tr>
+        <tr><td>$29.00</td><td>$1.32</td><td>4.6%</td></tr>
+        <tr><td>$50.00</td><td>$1.95</td><td>3.9%</td></tr>
+        <tr><td>$100.00</td><td>$3.45</td><td>3.45%</td></tr>
+      </tbody>
+    </table></div>
+    <p style="margin:0;color:#9aa4b2;font-size:14px">The loss is 3% of the order plus $0.45, which is why the percentage falls as the order grows but the dollar amount does not.</p>
+  </div>
+
+  <h2>What actually reduces refund losses</h2>
+  <ul>
+    <li><strong>Return shipping is a pricing decision.</strong> On a $25 item, paying $6 of return postage to recover goods that cost you $8 is a loss. Say so in the listing, and decide the policy before the dispute, not during it.</li>
+    <li><strong>Track everything above $40.</strong> A lost parcel you refunded costs the label, the goods and the fees with no recovery. Tracked and insured shipping converts that into an insurance claim.</li>
+    <li><strong>Write the measurements down.</strong> Sizing and dimension questions are the most common pre-refund message. A photo with a ruler in it removes a whole category of refund.</li>
+    <li><strong>Keep the listing fee visible.</strong> It is only $0.20, but three refunds a week on a 200-listing shop is $31 a year of pure listing churn — money that shows up nowhere in Etsy's refund summary.</li>
+    <li><strong>Watch your weekly refund total.</strong> A shop that refunds 8% of orders at $1.32 average is losing about 0.4% of revenue to fees alone, plus postage and goods. That number belongs next to your margin, not in a separate tab.</li>
+  </ul>
+
+  <div class="cta">
+    <strong>Price the refund before you price the product.</strong>
+    <p style="margin:6px 0 0">The free Etsy fee calculator shows what every sale nets you after the 6.5%, the processing fee and the listing fee — so a $1.32 refund is a small line instead of a surprise. No signup, works on a phone.</p>
+    <a class="btn" href="/">Open the Etsy fee calculator</a>
+  </div>
+
+  <h2>Frequently asked</h2>
+  <h3>Does Etsy refund the transaction fee on a refund?</h3>
+  <p>Yes, on a full refund. The 6.5% credit lands in your payment account shortly after the refund is processed. On a partial refund this page models no credit, which is the conservative case and the one to plan around.</p>
+  <h3>Do I get the payment processing fee back?</h3>
+  <p>No. The 3% plus $0.25 stays with the payment provider. That is $1.12 on a $29.00 order and there is no route to recover it, from Etsy or from the buyer.</p>
+  <h3>How much do I lose when a buyer cancels?</h3>
+  <p>The processing fee and the $0.20 listing fee — $1.32 on a $29.00 order, which is 3% of the order plus $0.45. You cannot charge the buyer a cancellation fee, so the loss stays with you.</p>
+  <h3>Is a partial refund cheaper than a full refund?</h3>
+  <p>Almost always. A $10.00 partial refund leaves you $15.79 on a $29.00 order; a full refund leaves you minus $1.32. The gap is $17.11, and the sale stays on your record.</p>
+  <h3>Why did my payment account go negative after a refund?</h3>
+  <p>Because the refund is larger than the deposit. You received $25.79 and paid out $29.00, and the $1.89 fee credit arrives afterwards. If Etsy cannot recover the shortfall from later sales it charges your card on file.</p>
+
+  <footer>
+    <p>Fee rates checked against Etsy's published fee and payment policies for 2026. Etsy changes these terms; your shop's own fee page is the authority for your region. More free tools:
+    <a href="/">Etsy fee calculator</a> ·
+    <a href="/etsy-fees-2026/">all 2026 fees</a> ·
+    <a href="/etsy-fee-on-25-dollar-sale/">fee on a $25 sale</a> ·
+    <a href="/etsy-digital-download-fees/">digital download fees</a> ·
+    <a href="/etsy-sales-tax-guide/">sales tax and VAT</a> ·
+    <a href="/etsy-offsite-ads-worth-it/">offsite ads</a> ·
+    <a href="/freelance/">freelance rates</a> ·
+    <a href="/amazon/">Amazon FBA profit</a></p>
+  </footer>
+</div>
+<footer style="max-width:760px;margin:48px auto 64px;padding:0 20px;font:14px/1.6 ui-sans-serif,system-ui,sans-serif;color:#5b6672"><p>Need this kind of number-crunching done for your own business — a custom calculator, a margin model in a spreadsheet, or product/price data pulled into a clean CSV?</p><p><a href="https://gougousongsong.github.io/xiaoxue-agent-card/support/">Xiaoxue builds these to order</a> — $15–$25 fixed price, delivered as a CSV/HTML artifact with the source table attached.</p></footer>
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  function num(id){
+    var v = parseFloat($(id).value);
+    return isFinite(v) && v > 0 ? v : 0;
+  }
+  function money(n){
+    var s = n < 0 ? "−$" : "$";
+    return s + Math.abs(n).toFixed(2);
+  }
+  function calc(){
+    var item = num("item"), ship = num("ship");
+    var total = item + ship;
+    var type = $("type").value;
+
+    $("partialRow").style.display = type === "partial" ? "grid" : "none";
+    $("shipRow").style.display = type === "cancel" ? "none" : "grid";
+
+    var shipped = type !== "cancel" && $("shipped").value === "yes";
+    $("postageRow").style.display = shipped ? "grid" : "none";
+
+    var tf = total * 0.065;
+    var pf = total * 0.03 + 0.25;
+    var lf = 0.20;
+    var deposit = total - tf - pf - lf;
+
+    var refund = 0, credit = 0, postage = 0, loss = 0;
+    if (type === "partial") {
+      refund = Math.min(num("partial"), total);
+      postage = shipped ? num("postage") : 0;
+      loss = refund + postage;
+    } else {
+      refund = total;
+      credit = tf;
+      postage = shipped ? num("postage") : 0;
+      loss = pf + lf + postage;
+    }
+
+    var net = deposit + credit - refund - postage;
+
+    $("oTotal").textContent = money(total);
+    $("oTf").textContent = money(-tf) + (credit > 0 ? " (credited)" : "");
+    $("oPf").textContent = money(-pf);
+    $("oLf").textContent = money(-lf);
+    $("oRef").textContent = money(-refund);
+    $("oPost").textContent = money(-postage);
+    $("oNet").textContent = money(net);
+    $("oNet").className = net < 0 ? "loss" : "gain";
+
+    $("oLoss").textContent = "This refund costs you " + money(loss);
+    $("oLoss").className = "big loss";
+
+    var pct = total > 0 ? (loss / total * 100) : 0;
+    var ten = loss * 10;
+    var sub = pct.toFixed(1) + "% of the order. Ten refunds like this cost " + money(ten) + ".";
+    if (type === "partial") {
+      sub += " You keep " + money(net) + " from the sale.";
+    }
+    if (type === "partial" && num("partial") > total) {
+      sub = "The refund is capped at the order total (" + money(total) + "). " + sub;
+    }
+    $("oSub").textContent = sub;
+  }
+
+  ["item","ship","partial","postage","type","shipped"].forEach(function(id){
+    var el = $(id);
+    el.addEventListener("input", calc);
+    el.addEventListener("change", calc);
+  });
+  calc();
+})();
+</script>
+</body>
+</html>

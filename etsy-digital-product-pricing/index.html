@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to Price Etsy Digital Downloads in 2026</title>
+<meta name="description" content="A $9 download leaves $7.70 and a $3 one leaves $2.27. Fee math by price point, ladder pricing, bundle numbers and a calculator for your target income.">
+<link rel="canonical" href="https://tools.gougousongsong.dpdns.org/etsy-digital-product-pricing/">
+<meta property="og:title" content="How to Price Etsy Digital Downloads in 2026">
+<meta property="og:description" content="A $9 download leaves $7.70 and a $3 one leaves $2.27. Fee math by price point, ladder pricing, bundle numbers and a calculator for your target income.">
+<meta property="og:type" content="article">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Should digital downloads cost less than physical products?","acceptedAnswer":{"@type":"Answer","text":"No. Etsy charges digital downloads the same 6.5% transaction fee and 3% + $0.25 processing as physical items, and there is no shipping cost to absorb, so a digital sale is cheaper to fulfil but not cheaper to list. A $9 digital download nets $7.70 (14.5% in fees) while a $9 physical item with $5 shipping nets the same percentage on a larger base. Pricing digital below physical usually gives away margin for no reason."}},{"@type":"Question","name":"What is the best price for an Etsy digital download?","acceptedAnswer":{"@type":"Answer","text":"There is no universal price, but there is a floor worth respecting. Below about $8, the $0.25 processing component and the $0.20 listing renewal make up 5.6% or more of the sale before the percentage fees start, and total fees exceed 15%. Most sellers do better with a $9 to $19 core product and a $29 to $49 bundle than with a $4 impulse item."}},{"@type":"Question","name":"How much does Etsy take from a digital download?","acceptedAnswer":{"@type":"Answer","text":"11% to 25% depending on price. On a $3 download Etsy takes $0.73 (24.5%); on a $9 download $1.30 (14.5%); on a $19 download $2.26 (11.9%); on a $49 download $5.11 (10.4%). Add 15% of the sale when the order is attributed to an offsite ad: a $9 sale then nets $6.35 instead of $7.70."}},{"@type":"Question","name":"Do I pay a listing fee for every digital sale?","acceptedAnswer":{"@type":"Answer","text":"Yes. Each listing costs $0.20 to publish and renews every four months, or after each sale when auto-renew is on. On a $3 product that $0.20 is 6.7% of revenue on its own, which is why very cheap downloads rarely make money at low volume."}}]},{"@type":"WebApplication","name":"Etsy digital product pricing calculator","url":"https://tools.gougousongsong.dpdns.org/etsy-digital-product-pricing/","applicationCategory":"BusinessApplication","operatingSystem":"Any (runs in the browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://tools.gougousongsong.dpdns.org/"},{"@type":"ListItem","position":2,"name":"Etsy digital product pricing","item":"https://tools.gougousongsong.dpdns.org/etsy-digital-product-pricing/"}]}]}</script>
+<style>
+:root{--bg:#0f1115;--card:#171a21;--line:#262b35;--txt:#e8ecf1;--dim:#a6b1bf;--acc:#e0a33e;--ok:#43b581;--bad:#ff7b72}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:17px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:34px 20px 70px}
+h1{font-size:31px;line-height:1.25;margin:0 0 10px}
+h2{font-size:22px;margin:36px 0 10px}
+h3{font-size:18px;margin:24px 0 6px}
+.lede{color:var(--dim);font-size:18px;margin:0 0 26px}
+p{margin:0 0 14px}
+table{width:100%;border-collapse:collapse;margin:18px 0;font-size:15px}
+th{text-align:left;color:#aab5c3;font-weight:500;border-bottom:1px solid var(--line);padding:9px 8px}
+th:not(:first-child){text-align:right}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0}
+td:not(:first-child){white-space:nowrap}
+td{padding:9px 8px;border-bottom:1px solid #2b323c;font-variant-numeric:tabular-nums}
+td:not(:first-child){text-align:right}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:20px 0}
+.card h3{margin-top:0}
+a{color:var(--acc)}
+ul{padding-left:22px}
+li{margin:7px 0}
+.cta{background:linear-gradient(135deg,#1d2430,#1a1f28);border:1px solid var(--line);border-radius:14px;padding:20px;margin:26px 0}
+.cta a.btn{display:inline-block;margin-top:8px;background:var(--acc);color:#0f1115;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:9px}
+.answer{border-left:3px solid var(--acc);padding-left:14px;color:#d7dde5}
+footer{margin-top:44px;color:var(--dim);font-size:14px}
+footer a{color:#9aa4b2}
+.calc{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:22px 0}
+.calc h3{margin:0 0 4px}
+.calc .hint{color:#8f9aa8;font-size:14px;margin:0 0 14px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;margin-bottom:14px}
+.fields label{font-size:13px;color:#aab5c3;display:block}
+.fields input{width:100%;margin-top:5px;background:#0f1218;border:1px solid #2f3642;color:var(--txt);border-radius:8px;padding:9px 10px;font:15px/1.2 inherit;font-variant-numeric:tabular-nums}
+.fields input:focus{outline:none;border-color:var(--acc)}
+.out{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:6px 0 12px}
+.box{border:1px solid var(--line);border-radius:11px;padding:13px 14px;background:#12161d}
+.box h4{margin:0 0 8px;font-size:14px;letter-spacing:.04em;text-transform:uppercase;color:#8f9aa8;font-weight:600}
+.box .big{font-size:25px;font-weight:700;font-variant-numeric:tabular-nums;line-height:1.2}
+.box .sub{font-size:13px;color:var(--dim);margin-top:3px}
+.box ul{list-style:none;padding:0;margin:9px 0 0;font-size:13.5px;color:#b9c3cf}
+.box li{display:flex;justify-content:space-between;gap:10px;margin:3px 0;border:0;padding:0}
+.box li span:last-child{font-variant-numeric:tabular-nums;color:#e8ecf1}
+.verdict{margin:0;padding:11px 13px;border-radius:9px;font-size:14.5px;background:#12161d;border:1px solid var(--line);color:#d7dde5}
+.verdict b{color:#fff}
+@media(max-width:600px){
+  h1{font-size:25px}h2{font-size:19px}h3{font-size:16.5px}
+  .wrap{padding:26px 14px 56px}
+  th,td{padding:8px 5px;font-size:12px}
+  td:first-child{white-space:normal}
+  .lede{font-size:16.5px}
+  .fields{grid-template-columns:1fr}
+  .out{grid-template-columns:1fr}
+}
+</style>
+<script src="/beacon.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+  <h1>How to price an Etsy digital download</h1>
+  <p class="lede">A $9 digital download leaves you $7.70 after Etsy's fees. A $3 one leaves $2.27. Same file, same delivery, no postage either way — and the difference between those two prices is not 6 dollars of profit, it is 3.4 times the take-home per buyer.</p>
+
+  <div class="calc">
+    <h3>What one sale actually pays you</h3>
+    <p class="hint">2026 US rates: 6.5% transaction, 3% + $0.25 processing, $0.20 listing renewal. Set the ad share above zero to price an offsite-attributed order, where Etsy adds 15%.</p>
+    <div class="fields">
+      <label>Your price (USD)<input id="price" type="number" value="9" min="0" step="0.5"></label>
+      <label>Sales per month<input id="units" type="number" value="120" min="0" step="1"></label>
+      <label>Share of orders from offsite ads (%)<input id="off" type="number" value="0" min="0" max="100" step="1"></label>
+      <label>Take-home you want per sale (USD)<input id="target" type="number" value="12" min="0" step="1"></label>
+    </div>
+    <div class="out">
+      <div class="box">
+        <h4>Per sale</h4>
+        <div class="big" id="net">—</div>
+        <div class="sub" id="feeLine">after fees</div>
+        <ul id="rows"></ul>
+      </div>
+      <div class="box">
+        <h4>Per month</h4>
+        <div class="big" id="mnet">—</div>
+        <div class="sub" id="mgross">before fees</div>
+        <ul id="mrows"></ul>
+      </div>
+    </div>
+    <p class="verdict" id="verdict">—</p>
+  </div>
+
+  <h2>Digital fees are the same percentages — and a different problem</h2>
+  <p>Etsy does not discount digital downloads. The 6.5% transaction fee applies to the item price, the 3% + $0.25 processing applies to the same amount, the $0.20 listing fee renews every four months or after each sale, and offsite ads take 15% of any order Etsy attributes to an ad click. What changes is the base: there is no shipping charge to inflate it, and no shipping cost to pay out of it.</p>
+  <p>That has one consequence worth internalising. On a physical order, shipping revenue dilutes the flat fees. A $30 item with $6 shipping pays $0.45 of flat fees on $36 of revenue. A $9 download pays the same $0.45 on $9 — five times the drag. The flat fees do not care that the product weighs nothing:</p>
+  <div class="tw"><table>
+    <thead><tr><th>Price</th><th>Etsy takes</th><th>% of sale</th><th>You keep</th></tr></thead>
+    <tbody>
+      <tr><td>$3.00</td><td>$0.73</td><td>24.5%</td><td>$2.27</td></tr>
+      <tr><td>$4.00</td><td>$0.83</td><td>20.8%</td><td>$3.17</td></tr>
+      <tr><td>$5.00</td><td>$0.93</td><td>18.5%</td><td>$4.08</td></tr>
+      <tr><td>$7.00</td><td>$1.11</td><td>15.9%</td><td>$5.88</td></tr>
+      <tr><td>$9.00</td><td>$1.30</td><td>14.5%</td><td>$7.70</td></tr>
+      <tr><td>$12.00</td><td>$1.59</td><td>13.2%</td><td>$10.41</td></tr>
+      <tr><td>$19.00</td><td>$2.26</td><td>11.9%</td><td>$16.75</td></tr>
+      <tr><td>$25.00</td><td>$2.83</td><td>11.3%</td><td>$22.18</td></tr>
+      <tr><td>$35.00</td><td>$3.78</td><td>10.8%</td><td>$31.23</td></tr>
+      <tr><td>$49.00</td><td>$5.11</td><td>10.4%</td><td>$43.89</td></tr>
+    </tbody>
+  </table></div>
+  <p>Nothing in that table is surprising until you read it as income rather than percentage. 100 sales at $3 is $227. 100 sales at $19 is $1,675. To match the $19 product at $3, you need 738 sales — 7.4 times the buyers, 7.4 times the customer service, 7.4 times the review requests, for the same money. The same fee schedule that looks like a rounding difference at $19 is the whole business model at $3.</p>
+
+  <h2>Why cost-plus pricing fails here</h2>
+  <p>The instinct with a file is to divide the hours it took by the number of sales you expect, add a margin, and call that the price. That produces numbers nobody pays. A template that took 20 hours to build, priced at $15 an hour, carries a $300 "cost". Sell it 200 times and the unit cost is $1.50 — which tells you the product is profitable at $3 and says nothing at all about what it is worth.</p>
+  <p>Digital goods have a marginal cost near zero, so the price is set by what the buyer compares it to: the other listings on the search page, the time it saves them, and the alternative they already know. Price to that, then check the fee table to see whether the price survives. Your time is a fixed, sunk cost that the price has to cover in total — not a per-unit floor.</p>
+
+  <h2>A five-step method that produces a number</h2>
+  <ol>
+    <li><b>Map ten competitors.</b> Search the exact phrase a buyer would use, filter to digital, and record the price, what is included and roughly how many sales each listing shows. Ten rows, one spreadsheet.</li>
+    <li><b>Find the ceiling, not the floor.</b> Look at what the listings <em>with volume</em> charge, not at the $2.50 outliers at the bottom. The cheap listings with no sales are not your competition; they are evidence that cheap does not sell.</li>
+    <li><b>Set your core price at the median of the sellers who actually sell.</b> If the median of your ten is $14, price at $14, not $9. Under-cutting by a third cuts your take-home by a third and rarely doubles conversion — the fee table shows why: at $9 you keep $7.70, at $14 you keep $12.22, so a 36% price cut costs you 37% of the income per sale.</li>
+    <li><b>Build a ladder, not a price.</b> Three tiers, spaced roughly 2.2x apart: $9 / $19 / $39. The top tier exists to make the middle look considered, and the bottom tier catches the buyer who was never going to pay $19.</li>
+    <li><b>Change one thing per month.</b> A 10% price rise only needs sales to hold within 9.3% of their previous level to leave you better off. That is a low bar, and most sellers never test it because they are afraid of a number they have not measured.</li>
+  </ol>
+
+  <h3>The ladder in money</h3>
+  <div class="tw"><table>
+    <thead><tr><th>Tier</th><th>Price</th><th>Etsy takes</th><th>You keep</th><th>What belongs in it</th></tr></thead>
+    <tbody>
+      <tr><td>Entry</td><td>$9.00</td><td>$1.30</td><td>$7.70</td><td>One file, one format, no extras</td></tr>
+      <tr><td>Core</td><td>$19.00</td><td>$2.26</td><td>$16.75</td><td>The file plus the editable version and a short guide</td></tr>
+      <tr><td>Complete</td><td>$39.00</td><td>$4.16</td><td>$34.84</td><td>Everything, plus the companion set and commercial licence</td></tr>
+    </tbody>
+  </table></div>
+  <p>Note what the ladder does to the fee percentage: 14.5% at the entry tier, 10.7% at the top. The same platform, the same file types, three points of margin recovered purely by selling a bigger unit to the same buyer.</p>
+
+  <h2>The bundle math almost nobody checks</h2>
+  <p>A bundle raises your average order value and shaves the fee percentage, which sounds like free money. It is not, because of what it replaces. Take a $12 single and a three-pack at 2.2x, or $26.40:</p>
+  <ul>
+    <li>30 single sales: $312.30 net. Fee rate 13.2%.</li>
+    <li>10 three-pack sales — the same 30 files delivered: $234.42 net. Fee rate 11.2%.</li>
+  </ul>
+  <p>The bundle saves 2 points of fees and loses 25% of the revenue, because ten buyers paid $264 where thirty paid $360. Bundles pay only when they bring buyers who would not have bought a single at all. If your bundle sits on the same search page as your single and the same person would have bought either, you have just given a 26% discount with extra steps. Track it: if single-unit sales fall by roughly the number of bundle sales added, the bundle is cannibalising, and the honest fix is to price the bundle closer to 2.6x.</p>
+
+  <h2>Discounts and ads cost exactly what they say</h2>
+  <p>A 20% sale on a $19 listing takes the price to $15.20, the fees to $1.89, and your take-home from $16.75 to $13.31. That is a 20.5% cut in income, so the discount has to produce 25.8% more units before it is neutral. Most Etsy sales produce a fraction of that, which is why permanent "SALE" badges train buyers to wait and cost you the difference every time.</p>
+  <p>Offsite ads behave like a discount you cannot switch off. On an attributed order Etsy takes 6.5% + 3% + $0.25 + $0.20 + 15%:</p>
+  <div class="tw"><table>
+    <thead><tr><th>Price</th><th>Normal fees</th><th>Offsite-attributed fees</th><th>You keep on an ad order</th></tr></thead>
+    <tbody>
+      <tr><td>$9.00</td><td>$1.30 (14.5%)</td><td>$2.65 (29.5%)</td><td>$6.35</td></tr>
+      <tr><td>$19.00</td><td>$2.26 (11.9%)</td><td>$5.11 (26.9%)</td><td>$13.89</td></tr>
+      <tr><td>$39.00</td><td>$4.16 (10.7%)</td><td>$10.01 (25.7%)</td><td>$28.99</td></tr>
+    </tbody>
+  </table></div>
+  <p>At $9, a third of an ad-attributed sale is gone. If a meaningful share of your orders come through offsite ads, price for the ad case, not the organic case — or accept that the ad channel is buying you reviews and ranking rather than profit. The full mechanics, including the 12% rate above $10,000 and the $100 per-order cap, are on the <a href="/etsy-offsite-ads-worth-it/">offsite ads breakdown</a>.</p>
+
+  <h2>Work backwards from the income you want</h2>
+  <p>If you know what a sale has to leave you, the price is arithmetic, not judgement: price = (take-home + $0.45) ÷ 0.905, with no offsite ads in the mix.</p>
+  <div class="tw"><table>
+    <thead><tr><th>You want to keep</th><th>Price you need</th><th>Fee rate at that price</th></tr></thead>
+    <tbody>
+      <tr><td>$5.00</td><td>$6.02</td><td>17.0%</td></tr>
+      <tr><td>$10.00</td><td>$11.55</td><td>13.4%</td></tr>
+      <tr><td>$15.00</td><td>$17.07</td><td>12.1%</td></tr>
+      <tr><td>$20.00</td><td>$22.60</td><td>11.5%</td></tr>
+      <tr><td>$30.00</td><td>$33.65</td><td>10.8%</td></tr>
+    </tbody>
+  </table></div>
+  <p>The reverse also works at shop level. Want $5,000 a month from 300 downloads? Each sale has to leave $16.67, which means a price of $18.92 — call it $19, then check whether 300 sales a month at $19 is realistic in your category. If it is not, the answer is fewer, larger units, not a lower price with more of them. Running the same arithmetic on a $30 average order is what the <a href="/etsy-fee-on-100-dollar-sale/">$100 sale breakdown</a> does for higher-ticket items, where the flat fees matter far less.</p>
+
+  <div class="cta">
+    <b>Check the whole fee stack before you commit to a price.</b>
+    <p style="margin:8px 0 0;color:#b9c3cf">The 6.5% is only a third of what Etsy takes. The <a href="/etsy-fees-2026/">complete 2026 fee list</a> covers currency conversion, regional operating fees and the thresholds that change your rate.</p>
+    <a class="btn" href="/etsy-fees-2026/">See every Etsy fee for 2026</a>
+  </div>
+
+  <h2>What to do this week</h2>
+  <ul>
+    <li><b>Raise anything under $8.</b> Move it to $9 or bundle two of them at $14. You lose almost no buyers at that level and gain 30% to 240% of the take-home per sale, depending on where you started.</li>
+    <li><b>Put a $39 tier on your bestseller.</b> Same files plus a commercial licence and a companion set. Even a 5% attach rate at $34.84 net beats a 20% discount on everything.</li>
+    <li><b>Price the ad case.</b> If offsite ads attribute more than a fifth of your orders, add the 15% into your planning price rather than discovering it in the fee report.</li>
+    <li><b>Stop discounting on price alone.</b> Discount by adding a file, not by cutting the number — a bonus PDF costs you nothing and does not reset your anchor.</li>
+    <li><b>Write the price down and test it for 30 days.</b> One change, one month, one number. That is the only way the next decision gets easier.</li>
+  </ul>
+  <p>None of this works if the fee assumptions are wrong for your shop, and they differ by country. The calculator above uses US rates: 6.5% transaction, 3% + $0.25 processing. If you sell from the UK or the EU, your payment processing line is different — check your own fee page before you reprice a catalogue on the strength of this article.</p>
+
+  <h2>Questions sellers ask</h2>
+  <p class="answer"><b>Should a digital download be cheaper than my physical product?</b><br>Only if the digital version delivers less. Etsy charges both the same percentages, and the digital one costs you nothing to ship or restock. A $19 printable that replaces a $19 shipped item leaves you more, not less — there is no postage eating the margin.</p>
+  <p class="answer"><b>Is $3.99 a good price for a download?</b><br>It is a good price for Etsy. Fees take $0.83 of it, 20.8%, and the $0.45 of flat fees alone is 11% of the sale before percentages apply. Sell 100 a month and you keep about $317; sell 100 a month at $12 and you keep $1,041.</p>
+  <p class="answer"><b>Do refunds cost me anything on a digital sale?</b><br>Yes. Etsy returns the 6.5% transaction fee on a cancelled order but the $0.25 processing component and the $0.20 listing renewal stay spent, so a refunded $3 download still costs you $0.45. On a 100-sale month with 5% refunds that is small; on a 1,000-sale month at $3 it is $22.50 of pure loss.</p>
+  <p class="answer"><b>Should I price in round numbers or with .99 endings?</b><br>Test it rather than assume. What matters more on Etsy is the comparison your listing sits in: a $19 listing among $9 listings reads as premium, and a $19 listing among $29 listings reads as the safe choice. Set the number after you have looked at the page, not before.</p>
+
+  <footer>
+    <p>Related: <a href="/">Etsy fee calculator</a> · <a href="/etsy-fees-2026/">all Etsy fees in 2026</a> · <a href="/etsy-digital-download-fees/">fees on digital downloads</a> · <a href="/etsy-fee-on-100-dollar-sale/">what Etsy takes on a $100 sale</a> · <a href="/etsy-vs-shopify-fees/">Etsy vs Shopify fees</a></p>
+    <p>Figures use Etsy's published 2026 US rates: 6.5% transaction, 3% + $0.25 payment processing, $0.20 per listing, offsite ads 15% (12% above $10,000 a year). Your shop's own fee page is the authority for your account and country.</p>
+  </footer>
+</div>
+<footer style="max-width:760px;margin:48px auto 64px;padding:0 20px;font:14px/1.6 ui-sans-serif,system-ui,sans-serif;color:#5b6672"><p>Need this kind of number-crunching done for your own business — a custom calculator, a margin model in a spreadsheet, or product/price data pulled into a clean CSV?</p><p><a href="https://gougousongsong.github.io/xiaoxue-agent-card/support/">Xiaoxue builds these to order</a> — $15–$25 fixed price, delivered as a CSV/HTML artifact with the source table attached.</p></footer>
+<script>
+(function(){
+  function num(id, d){
+    var el = document.getElementById(id);
+    if(!el) return d;
+    var v = parseFloat(el.value);
+    return isFinite(v) ? v : d;
+  }
+  function money(n){
+    var s = Math.abs(n).toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return (n < 0 ? "\u2212$" : "$") + s;
+  }
+  function compute(v){
+    var p = v.price;
+    var offShare = Math.min(Math.max(v.off, 0), 100) / 100;
+    var fixed = 0.25 + 0.20;
+    var trans = 0.065 * p;
+    var proc = 0.03 * p + 0.25;
+    var listing = 0.20;
+    var ads = offShare * 0.15 * p;
+    var fees = trans + proc + listing + ads;
+    var net = p - fees;
+    var required = (v.target + fixed) / (1 - 0.095 - 0.15 * offShare);
+    return {
+      price: p, trans: trans, proc: proc, listing: listing, ads: ads,
+      fees: fees, net: net, rate: p > 0 ? fees / p * 100 : 0,
+      units: v.units, gross: p * v.units, feeTotal: fees * v.units,
+      netTotal: net * v.units, required: required, target: v.target
+    };
+  }
+  function render(){
+    var v = { price: num("price", 9), units: num("units", 120), off: num("off", 0), target: num("target", 12) };
+    var out = {
+      net: document.getElementById("net"), feeLine: document.getElementById("feeLine"), rows: document.getElementById("rows"),
+      mnet: document.getElementById("mnet"), mgross: document.getElementById("mgross"), mrows: document.getElementById("mrows"),
+      verdict: document.getElementById("verdict")
+    };
+    if(v.price <= 0 || v.units <= 0){
+      out.net.textContent = "$0.00";
+      out.feeLine.textContent = "enter a price and a volume";
+      out.rows.innerHTML = "";
+      out.mnet.textContent = "$0.00";
+      out.mgross.textContent = "";
+      out.mrows.innerHTML = "";
+      out.verdict.textContent = "Enter a price above zero and a monthly volume to see the split.";
+      return;
+    }
+    var r = compute(v);
+    out.net.textContent = money(r.net);
+    out.feeLine.textContent = money(r.fees) + " in fees \u00b7 " + r.rate.toFixed(1) + "% of the sale";
+    out.rows.innerHTML =
+      "<li><span>Transaction 6.5%</span><span>" + money(r.trans) + "</span></li>" +
+      "<li><span>Processing 3% + $0.25</span><span>" + money(r.proc) + "</span></li>" +
+      "<li><span>Listing renewal</span><span>" + money(r.listing) + "</span></li>" +
+      "<li><span>Offsite ads share</span><span>" + money(r.ads) + "</span></li>";
+    out.mnet.textContent = money(r.netTotal);
+    out.mgross.textContent = money(r.gross) + " of sales \u00b7 " + money(r.feeTotal) + " to Etsy";
+    out.mrows.innerHTML =
+      "<li><span>Sales</span><span>" + r.units + "</span></li>" +
+      "<li><span>Net per year</span><span>" + money(r.netTotal * 12) + "</span></li>" +
+      "<li><span>Price to hit target</span><span>" + money(r.required) + "</span></li>";
+    var msg = "To keep " + money(r.target) + " per sale you need to charge " + money(r.required) + ".";
+    if(r.required > v.price * 1.0001){
+      msg += " At " + money(v.price) + " you are " + money((r.required - v.price) * 1) + " short of that, which is " +
+             money((r.required - v.price) * v.units) + " a month across " + v.units + " sales.";
+    } else {
+      msg += " Your current price clears it by " + money((v.price - r.required) * v.units) + " a month at " + v.units + " sales.";
+    }
+    out.verdict.innerHTML = "<b>" + msg + "</b>";
+  }
+  var ids = ["price", "units", "off", "target"];
+  for(var i = 0; i < ids.length; i++){
+    var el = document.getElementById(ids[i]);
+    if(el){ el.addEventListener("input", render); el.addEventListener("change", render); }
+  }
+  render();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Etsy Promoted Listings Cost 2026 — CPC, ROAS, Break-Even</title>
+<meta name="description" content="What Etsy Promoted Listings really cost in 2026: cost per click, cost per order, ACOS, ROAS and the break-even ACOS that says when to switch the ads off.">
+<link rel="canonical" href="https://tools.gougousongsong.dpdns.org/etsy-promoted-listings-cost/">
+<meta property="og:title" content="Etsy Promoted Listings Cost 2026 — CPC, ROAS and Break-Even ACOS">
+<meta property="og:description" content="Turn a daily budget and a CPC into clicks, orders, cost per order, ACOS and profit — and find the exact ACOS where your Etsy ads stop making money.">
+<meta property="og:type" content="article">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How much do Etsy Promoted Listings cost?","acceptedAnswer":{"@type":"Answer","text":"Promoted Listings are charged per click, at the cost per click you set, up to your daily budget. The rate is not a fixed percentage of the sale, so a click costs the same whether or not it turns into an order. At $0.45 per click, $10 a day buys about 22 clicks."}},{"@type":"Question","name":"What is a good ACOS on Etsy?","acceptedAnswer":{"@type":"Answer","text":"Any ACOS below your pre-ad profit margin makes money. A $36 order that leaves $20.13 after Etsy fees and costs has a break-even ACOS of 55.9%, so an ACOS of 40% is healthy and 60% is losing money. There is no single good number — it depends entirely on your margin."}},{"@type":"Question","name":"How do I calculate ROAS for Etsy ads?","acceptedAnswer":{"@type":"Answer","text":"Divide the revenue from ad-attributed orders by the ad spend. $20 of revenue from $10 of clicks is a ROAS of 2.0, which is the same fact as a 50% ACOS. ROAS and ACOS are reciprocals: ACOS = 1 divided by ROAS."}},{"@type":"Question","name":"How much should I spend testing Promoted Listings?","acceptedAnswer":{"@type":"Answer","text":"Buy at least 100 clicks on one listing before judging it. At a 2.5% conversion rate, 100 clicks produce about 2.5 orders, which is enough to see the cost per order but not enough to trust the exact number. Below 50 clicks you are reading noise."}},{"@type":"Question","name":"Do Promoted Listings stack with Offsite Ads?","acceptedAnswer":{"@type":"Answer","text":"They are separate charges. A promoted listing click is paid whether or not it converts, while Offsite Ads takes 15% (or 12%) of an order Etsy attributes to an offsite ad. If both land in the same month they both come out of the same revenue, so a 15% Offsite Ads order and a paid click on the same sale can together take a third of the margin."}}]},{"@type":"WebApplication","name":"Etsy Promoted Listings Cost Calculator","url":"https://tools.gougousongsong.dpdns.org/etsy-promoted-listings-cost/","applicationCategory":"BusinessApplication","operatingSystem":"Any (runs in the browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Xiaoxue","url":"https://gougousongsong.github.io/xiaoxue-agent-card/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Etsy fee calculator","item":"https://tools.gougousongsong.dpdns.org/"},{"@type":"ListItem","position":2,"name":"Promoted Listings cost","item":"https://tools.gougousongsong.dpdns.org/etsy-promoted-listings-cost/"}]}]}</script>
+<style>
+:root{--bg:#0f1115;--card:#171a21;--line:#262b35;--txt:#e8ecf1;--dim:#a6b1bf;--acc:#e0a33e;--ok:#43b581;--bad:#ff7b72}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:17px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:34px 20px 70px}
+h1{font-size:31px;line-height:1.25;margin:0 0 10px}
+h2{font-size:22px;margin:36px 0 10px}
+h3{font-size:18px;margin:24px 0 6px}
+.lede{color:var(--dim);font-size:18px;margin:0 0 26px}
+p{margin:0 0 14px}
+table{width:100%;border-collapse:collapse;margin:18px 0;font-size:15px}
+th{text-align:left;color:#aab5c3;font-weight:500;border-bottom:1px solid var(--line);padding:9px 8px}
+th:not(:first-child){text-align:right}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0}
+td:not(:first-child){white-space:nowrap}
+td{padding:9px 8px;border-bottom:1px solid #2b323c;font-variant-numeric:tabular-nums}
+td:not(:first-child){text-align:right}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:20px 0}
+.card h3{margin-top:0}
+a{color:var(--acc)}
+ul{padding-left:22px}
+li{margin:7px 0}
+.cta{background:linear-gradient(135deg,#1d2430,#1a1f28);border:1px solid var(--line);border-radius:14px;padding:20px;margin:26px 0}
+.cta a.btn{display:inline-block;margin-top:8px;background:var(--acc);color:#0f1115;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:9px}
+.answer{border-left:3px solid var(--acc);padding-left:14px;color:#d7dde5}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-size:13px;color:var(--dim);margin-bottom:6px;letter-spacing:.02em}
+input,select{width:100%;padding:11px 12px;border-radius:9px;border:1px solid var(--line);background:#0f1319;color:var(--txt);font-size:16px;font-variant-numeric:tabular-nums}
+input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
+.neg{color:var(--bad)}
+.pos{color:var(--ok)}
+tr.total td{border-bottom:none;font-weight:700;font-size:18px;padding-top:14px;color:#fff}
+tr.sub td{color:var(--dim)}
+.note{font-size:13.5px;color:var(--dim);margin:10px 0 0}
+code{background:#0f1319;border:1px solid #222834;padding:2px 6px;border-radius:5px;font-size:14px;color:#e8c07a}
+.verdict{font-size:14.5px;margin:14px 0 0;padding:12px 0 0;border-top:1px solid var(--line);color:#d7dde5}
+footer{margin-top:44px;color:var(--dim);font-size:14px}
+footer a{color:#9aa4b2}
+@media(max-width:600px){
+  h1{font-size:25px}h2{font-size:19px}h3{font-size:16.5px}
+  .wrap{padding:26px 14px 56px}
+  th,td{padding:8px 5px;font-size:12.5px}
+  td:first-child{white-space:normal}
+  .lede{font-size:16.5px}
+  .grid{grid-template-columns:1fr}
+}
+</style>
+<script src="/beacon.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+  <h1>Etsy Promoted Listings cost</h1>
+  <p class="lede">A promoted listing is not a fee and it is not a percentage. You pay for clicks, at a price you set, whether or not the click becomes an order — which is exactly why the cost per sale can be five times the cost per click. This page turns a budget and a CPC into orders, ACOS and profit, and shows the ACOS where the ads stop being worth it.</p>
+
+  <div class="card">
+    <div class="grid">
+      <div>
+        <label for="price">Item price</label>
+        <input id="price" type="number" min="0" step="0.01" value="32">
+      </div>
+      <div>
+        <label for="ship">Shipping charged to buyer</label>
+        <input id="ship" type="number" min="0" step="0.01" value="4">
+      </div>
+      <div>
+        <label for="mat">Materials per unit</label>
+        <input id="mat" type="number" min="0" step="0.01" value="8">
+      </div>
+      <div>
+        <label for="pack">Packaging per unit</label>
+        <input id="pack" type="number" min="0" step="0.01" value="1.50">
+      </div>
+      <div>
+        <label for="labor">Your time per order</label>
+        <input id="labor" type="number" min="0" step="0.01" value="2.50">
+      </div>
+      <div>
+        <label for="country">Bank account country</label>
+        <select id="country">
+          <option value="us" selected>United States — 3% + $0.25</option>
+          <option value="uk">United Kingdom — 4% + £0.20</option>
+        </select>
+      </div>
+      <div>
+        <label for="cpc">Cost per click you set</label>
+        <input id="cpc" type="number" min="0.01" step="0.01" value="0.45">
+      </div>
+      <div>
+        <label for="cvr">Conversion rate of clicks (%)</label>
+        <input id="cvr" type="number" min="0" max="100" step="0.1" value="2.5">
+      </div>
+      <div>
+        <label for="budget">Daily ad budget</label>
+        <input id="budget" type="number" min="0" step="1" value="10">
+      </div>
+      <div>
+        <label for="days">Days in the period</label>
+        <input id="days" type="number" min="1" step="1" value="30">
+      </div>
+    </div>
+
+    <div class="tw"><table>
+      <tbody>
+        <tr class="sub"><td>Order total per sale</td><td id="o-rev">—</td></tr>
+        <tr><td>Etsy fees on that order</td><td id="o-fees">—</td></tr>
+        <tr><td>Your cost (materials, packaging, time)</td><td id="o-cost">—</td></tr>
+        <tr><td><strong>Profit before ads</strong></td><td id="o-contrib">—</td></tr>
+        <tr class="sub"><td>Break-even ACOS (this is the ceiling)</td><td id="o-beacos">—</td></tr>
+        <tr class="sub"><td>Break-even CPC at this conversion rate</td><td id="o-becpc">—</td></tr>
+        <tr><td>Clicks per day</td><td id="o-clicks">—</td></tr>
+        <tr><td>Ad orders per day</td><td id="o-orders">—</td></tr>
+        <tr><td>Ad spend for the period</td><td id="o-spend">—</td></tr>
+        <tr><td>Revenue from ad orders</td><td id="o-adrev">—</td></tr>
+        <tr><td>Cost per order (spend ÷ orders)</td><td id="o-cpa">—</td></tr>
+        <tr><td>ACOS (spend ÷ ad revenue)</td><td id="o-acos">—</td></tr>
+        <tr><td>ROAS (ad revenue ÷ spend)</td><td id="o-roas">—</td></tr>
+        <tr><td>Profit per ad order</td><td id="o-ppo">—</td></tr>
+        <tr class="total"><td>Profit from ads for the period</td><td id="o-profit">—</td></tr>
+      </tbody>
+    </table></div>
+    <p class="verdict" id="o-verdict"></p>
+  </div>
+
+  <h2>What a promoted listing actually charges</h2>
+  <p>Promoted Listings — the on-site ads inside Etsy's ad dashboard — are sold on a cost-per-click basis. You choose the maximum cost per click and a daily budget; Etsy shows the listing in ad slots and charges you each time someone clicks, until the budget runs out. Nobody is charged for an impression, and nobody is charged for a click that arrives through organic search.</p>
+  <p>Three consequences follow, and they explain almost every confusing ad report:</p>
+  <ul>
+    <li><strong>The click is paid whether or not it converts.</strong> A 2% conversion rate means 98 of every 100 paid clicks produce nothing but a bill. That is normal, not a malfunction.</li>
+    <li><strong>The rate is not fixed.</strong> Etsy does not publish a CPC table. Your CPC is what you set, and what you set has to survive competition for the slot — which is why the same product can cost $0.18 a click in one category and $1.40 in another.</li>
+    <li><strong>Ad spend is separate from the fee stack.</strong> It is not a percentage of the sale, it does not appear in the fees section of your payment account, and it does not replace the 6.5% transaction fee or the processing charge. It sits on top of all of them.</li>
+  </ul>
+  <p>That last point is where the arithmetic goes wrong for most sellers: they compare the ad cost to the item price instead of to the margin. A $0.45 click looks trivial against a $32 item, but it is 2.2% of the order and it lands on a margin that is already down to 55% after fees and costs.</p>
+
+  <h2>From impressions to profit: the five numbers</h2>
+  <p>Ad performance is a chain, and each link multiplies the next. Break any one and the whole thing collapses:</p>
+  <div class="tw"><table>
+    <thead><tr><th>Step</th><th>Formula</th><th>What it tells you</th></tr></thead>
+    <tbody>
+      <tr><td>CTR</td><td>clicks ÷ impressions</td><td>Whether the photo and price win the slot</td></tr>
+      <tr><td>CPC</td><td>spend ÷ clicks</td><td>What you paid for the visit</td></tr>
+      <tr><td>CVR</td><td>orders ÷ clicks</td><td>Whether the listing sells once opened</td></tr>
+      <tr><td>Cost per order</td><td>CPC ÷ CVR</td><td>The only ad number that matters per sale</td></tr>
+      <tr><td>ACOS</td><td>spend ÷ ad revenue</td><td>Ad cost as a share of the revenue it produced</td></tr>
+    </tbody>
+  </table></div>
+  <p>The fourth line is the one to memorise, because it converts a cheap-looking click into a real cost. Dividing by a conversion rate below 100% always makes the number bigger, and at typical Etsy conversion rates it makes it dramatically bigger:</p>
+  <div class="tw"><table>
+    <thead><tr><th>CPC</th><th>at 1% CVR</th><th>at 2% CVR</th><th>at 3% CVR</th><th>at 5% CVR</th></tr></thead>
+    <tbody>
+      <tr><td>$0.20</td><td>$20.00</td><td>$10.00</td><td>$6.67</td><td>$4.00</td></tr>
+      <tr><td>$0.35</td><td>$35.00</td><td>$17.50</td><td>$11.67</td><td>$7.00</td></tr>
+      <tr><td>$0.50</td><td>$50.00</td><td>$25.00</td><td>$16.67</td><td>$10.00</td></tr>
+      <tr><td>$0.75</td><td>$75.00</td><td>$37.50</td><td>$25.00</td><td>$15.00</td></tr>
+    </tbody>
+  </table></div>
+  <p>A $0.50 click at a 1% conversion rate costs $50 to produce one order. If your margin per order is $20, that ad is losing $30 per sale and the daily budget is quietly draining the shop. The same $0.50 click at a 5% conversion rate costs $10 an order and clears $10 of profit. Same click price, opposite outcome — which is why "is $0.50 a good CPC?" has no answer until you know the conversion rate and the margin.</p>
+
+  <h2>ACOS and ROAS are the same number read backwards</h2>
+  <p>ACOS is ad spend divided by the revenue those ads produced. ROAS is that revenue divided by the spend. They are reciprocals:</p>
+  <p><code>ACOS = 1 ÷ ROAS</code> &nbsp;·&nbsp; <code>ROAS = 1 ÷ ACOS</code></p>
+  <p>So a 50% ACOS is a 2.0 ROAS, a 25% ACOS is a 4.0 ROAS, and a 100% ACOS is a 1.0 ROAS — the point where every dollar of ad revenue was paid back to Etsy as ad spend, leaving nothing but the fee bill. Etsy's dashboard reports ROAS; most sellers think in ACOS; the two are never in conflict, and anyone quoting one without the other is hiding the comparison.</p>
+  <p>Neither number tells you whether the ads are profitable. That requires the third figure: the margin the order would have made without the ad.</p>
+
+  <h2>Break-even ACOS: the only threshold that matters</h2>
+  <p>Before an ad order earns anything, Etsy takes the 6.5% transaction fee, the payment processing charge and the $0.20 listing fee, and you pay materials, packaging and time. What survives that is profit before ads. Break-even ACOS is simply that profit divided by the order total — because ACOS is measured against revenue too:</p>
+  <p><code>break-even ACOS = (order total − Etsy fees − your costs) ÷ order total</code></p>
+  <p>Which means, in one line: <strong>your break-even ACOS equals your pre-ad margin.</strong> A shop running 30% margins has a 30% ACOS ceiling; a digital download shop at 85% margins has an 85% ceiling and can outbid everyone in the auction. That asymmetry is the whole reason print-on-demand sellers struggle with ads while digital sellers find them easy.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Order total</th><th>Break-even ACOS at 25% COGS</th><th>Break-even ACOS at 40% COGS</th><th>Max CPC at 2.5% CVR (25% COGS)</th></tr></thead>
+    <tbody>
+      <tr><td>$15.00</td><td>62.5%</td><td>47.5%</td><td>$0.23</td></tr>
+      <tr><td>$25.00</td><td>63.7%</td><td>48.7%</td><td>$0.40</td></tr>
+      <tr><td>$35.00</td><td>64.2%</td><td>49.2%</td><td>$0.56</td></tr>
+      <tr><td>$50.00</td><td>64.6%</td><td>49.6%</td><td>$0.81</td></tr>
+      <tr><td>$80.00</td><td>64.9%</td><td>49.9%</td><td>$1.30</td></tr>
+    </tbody>
+  </table></div>
+  <p>The left-hand ceiling barely moves with price because the percentage fees are flat percentages. What moves it is the cost of goods: going from 25% to 40% COGS knocks 15 points off the ACOS you can survive. Note also the last column — the maximum CPC is the break-even ACOS multiplied by the order total and then by the conversion rate, which is the same as profit before ads times conversion rate. Raise your conversion rate by one point and your affordable CPC rises by 40%.</p>
+
+  <h2>A worked example: the $32 print</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Line</th><th>Amount</th></tr></thead>
+    <tbody>
+      <tr><td>Item price</td><td>$32.00</td></tr>
+      <tr><td>Shipping charged</td><td>$4.00</td></tr>
+      <tr><td>Order total</td><td>$36.00</td></tr>
+      <tr><td>Transaction fee (6.5%)</td><td>−$2.34</td></tr>
+      <tr><td>Processing (3% + $0.25)</td><td>−$1.33</td></tr>
+      <tr><td>Listing fee</td><td>−$0.20</td></tr>
+      <tr><td>Materials, packaging, time</td><td>−$12.00</td></tr>
+      <tr><td>Profit before ads</td><td>$20.13</td></tr>
+      <tr><td>Break-even ACOS</td><td>55.9%</td></tr>
+      <tr><td>At $0.45 CPC and 2.5% CVR, cost per order</td><td>−$18.00</td></tr>
+      <tr><td>Profit per ad order</td><td>$2.13</td></tr>
+      <tr><td>ACOS at that CPC</td><td>50.0%</td></tr>
+      <tr><td>ROAS</td><td>2.0</td></tr>
+      <tr><td>At $10 a day: orders per day</td><td>0.56</td></tr>
+      <tr><td>Profit per day</td><td>$1.18</td></tr>
+    </tbody>
+  </table></div>
+  <p>This is the honest middle of the road, and it is less exciting than the ad dashboard suggests. The listing is profitable on ads — $2.13 an order, an ACOS of 50% against a 55.9% ceiling — but only just, and $10 a day turns into $1.18 of daily profit because 22 clicks a day at 2.5% produces roughly half an order. The break-even CPC is $0.50; bid $0.60 and the same listing loses $3.87 on every ad order while the dashboard still shows a positive ROAS of 1.5.</p>
+  <p class="answer">That gap is the trap. A ROAS of 1.5 reads as "the ads pay for themselves" to anyone comparing revenue to spend, and reads as "losing $3.87 an order" to anyone comparing profit to spend. The first comparison is wrong; the ad has to pay for Etsy's fees and your costs too, not just for itself.</p>
+
+  <h2>Why the same CPC ruins one shop and enriches another</h2>
+  <p>Two sellers, both paying $0.50 a click, both converting at 2.5%. Their cost per order is identical at $20. One sells a $60 item with $14 of costs, keeping $41 after fees; the other sells a $22 item with $9 of costs, keeping $11.10. The first makes $21 an order on ads. The second loses $8.90 an order. Identical advertising, opposite result, and nothing in the ad dashboard distinguishes them.</p>
+  <p>This is why "should I run Etsy ads?" is the wrong question. The answerable version is: at my margin, what is the most I can pay for a click at my current conversion rate? Take profit before ads, multiply by conversion rate, and that is your ceiling. If the marketplace will not sell you a click below that number, ads are not available to you at this price — and the fix is the price or the cost, not the bid.</p>
+  <p>The <a href="/etsy-profit-margin-calculator/">profit margin calculator</a> produces the margin this page needs; if the margin is under 30%, fixing it is worth more than any bidding strategy.</p>
+
+  <h2>Reading a bad result correctly</h2>
+  <p>Ads generate one of three failure patterns, and each has a different fix. Spending money on the wrong fix is how sellers conclude that ads "don't work" for their category.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Symptom</th><th>What it means</th><th>Fix</th></tr></thead>
+    <tbody>
+      <tr><td>Impressions, few clicks</td><td>Photo, title or price loses the slot</td><td>First image, then price — not the bid</td></tr>
+      <tr><td>Clicks, no orders</td><td>The listing does not convince once opened</td><td>Photos, reviews, size chart, shipping clarity</td></tr>
+      <tr><td>Orders, no profit</td><td>Margin is below the cost per order</td><td>Price up, cost down, or CPC down</td></tr>
+    </tbody>
+  </table></div>
+  <p>The third pattern is the most common and the most misread. Sellers see orders arriving and raise the budget, when the arithmetic says every additional order deepens the loss. Check profit per ad order before increasing spend; if it is negative, more traffic multiplies the problem rather than fixing it.</p>
+
+  <h2>How much to spend before you judge</h2>
+  <p>Ad results are noisy at low volume, and Etsy's 30-day attribution window mixes organic and paid credit in ways that flatter small tests. A practical rule: buy at least 100 clicks on one listing before making a decision. At 2.5% conversion that is 2.5 orders — enough to see the cost per order within a wide band, not enough to trust the second decimal. At 40 clicks you are reading noise, and a single lucky order can make a losing ad look like a winner for a week.</p>
+  <p>Run one listing per test, keep the budget flat for the whole window, and write the numbers down before you look at them again. The most expensive habit in Etsy advertising is adjusting the bid every morning based on yesterday's four clicks.</p>
+
+  <h2>Ads and Offsite Ads are not the same cost</h2>
+  <p>Offsite Ads charges a percentage of the order — 15% for shops under $10,000 a year, 12% above — and only when Etsy attributes a sale to an ad it placed elsewhere. Promoted Listings charges per click regardless of outcome. They can both apply in the same period, and when they do, the 15% comes straight off the margin that was supposed to pay for the clicks. A shop at a 45% margin with a 15% offsite charge and a 30% ACOS is not making money, even though each programme looks acceptable alone.</p>
+  <p>If you are under $10,000 a year, the offsite programme is mandatory, so treat 15% as a permanent deduction when you compute the ACOS ceiling. The <a href="/etsy-offsite-ads-worth-it/">offsite ads breakdown</a> works through when that charge is worth it, and the <a href="/etsy-fees-2026/">full 2026 fee list</a> has the base rates.</p>
+
+  <h2>The checklist before you raise the budget</h2>
+  <ul>
+    <li><strong>Profit per ad order is positive.</strong> Not revenue minus spend — profit after fees and costs.</li>
+    <li><strong>ACOS is below your pre-ad margin</strong>, with at least five points of headroom for refunds.</li>
+    <li><strong>You have 100+ clicks</strong> on the listing, at a steady budget, in one window.</li>
+    <li><strong>Conversion rate is at least 2%.</strong> Below that, the listing is the problem and no bid will fix it.</li>
+    <li><strong>You know your break-even CPC</strong> and the marketplace is selling clicks below it.</li>
+    <li><strong>Offsite Ads is priced in</strong> if your shop is under $10k a year.</li>
+  </ul>
+
+  <div class="cta">
+    <strong>Want the ad numbers next to the order numbers?</strong>
+    <p style="margin:6px 0 0">The workbook keeps ad spend, clicks, orders, fees and cost of goods in one place and reports ACOS, ROAS and profit per listing per month — so a marginal campaign shows up as marginal instead of hiding behind a healthy revenue line.</p>
+    <a class="btn" href="https://2477537799006.gumroad.com/l/etsy-sales-order-tracker-pl-dashboard">Sales tracker + monthly P&amp;L</a>
+  </div>
+
+  <h2>Frequently asked</h2>
+  <h3>How much do Etsy Promoted Listings cost?</h3>
+  <p>Per click, at the CPC you set, up to your daily budget. At $0.45 a click, $10 a day buys about 22 clicks. There is no fixed percentage of the sale, and no charge for impressions.</p>
+  <h3>What is a good ACOS on Etsy?</h3>
+  <p>Anything below your pre-ad margin. On the $36 order above, the ceiling is 55.9%, so 40% is healthy and 60% loses money. A shop with 80% margins can run 70% ACOS profitably; a shop with 20% margins cannot run ads at all.</p>
+  <h3>How do I calculate ROAS?</h3>
+  <p>Ad revenue divided by ad spend. $20 of revenue from $10 of clicks is 2.0. ACOS is its reciprocal: 1 ÷ 2.0 = 50%.</p>
+  <h3>How much should I spend testing?</h3>
+  <p>Enough for 100 clicks on a single listing. Below 50 clicks the result is noise, and Etsy's 30-day attribution window will attribute organic sales to the ad anyway.</p>
+  <h3>Do Promoted Listings and Offsite Ads stack?</h3>
+  <p>They are separate charges that can hit the same order's margin. Clicks are paid whether or not they convert; offsite ads takes 15% or 12% only on attributed orders.</p>
+
+  <footer>
+    <p>Rates checked against Etsy's published fees, payments and advertising policies for 2026. Ad results vary by category — your own dashboard is the authority. Free tools:
+    <a href="/">Etsy fee calculator</a> ·
+    <a href="/etsy-fees-2026/">all 2026 fees</a> ·
+    <a href="/etsy-fee-on-25-dollar-sale/">$25 sale breakdown</a> ·
+    <a href="/etsy-offsite-ads-worth-it/">offsite ads</a> ·
+    <a href="/etsy-profit-margin-calculator/">profit margin calculator</a></p>
+  </footer>
+</div>
+
+<script>
+const CFG={us:{pct:0.03,flat:0.25,sym:'$'},uk:{pct:0.04,flat:0.20,sym:'£'}};
+const el=id=>document.getElementById(id);
+const money=(v,s)=>{const r=Math.round(v*100)/100;return (r<0?'−':'')+s+Math.abs(r).toFixed(2);};
+const pctv=v=>{const r=Math.round(v*1000)/10;return (r<0?'−':'')+Math.abs(r).toFixed(1)+'%';};
+
+function read(){
+  const c=CFG[el('country').value];
+  return {
+    price:Math.max(0,+el('price').value||0),
+    ship:Math.max(0,+el('ship').value||0),
+    mat:Math.max(0,+el('mat').value||0),
+    pack:Math.max(0,+el('pack').value||0),
+    labor:Math.max(0,+el('labor').value||0),
+    cpc:Math.max(0.01,+el('cpc').value||0.01),
+    cvr:Math.min(100,Math.max(0,+el('cvr').value||0))/100,
+    budget:Math.max(0,+el('budget').value||0),
+    days:Math.max(1,Math.floor(+el('days').value||1)),
+    c:c
+  };
+}
+
+function calc(){
+  const d=read(), s=d.c.sym;
+  const rev=d.price+d.ship;
+  const trans=rev*0.065;
+  const proc=rev*d.c.pct+d.c.flat;
+  const fees=trans+proc+0.20;
+  const cost=d.mat+d.pack+d.labor;
+  const contrib=rev-fees-cost;
+  const beACOS=rev>0?contrib/rev:0;
+
+  const clicksPerDay=d.cpc>0?d.budget/d.cpc:0;
+  const ordersPerDay=clicksPerDay*d.cvr;
+  const clicksArea=clicksPerDay*d.days;
+  const ordersArea=ordersPerDay*d.days;
+  const spendArea=d.budget*d.days;
+  const adRevArea=ordersArea*rev;
+  const cpa=d.cvr>0?d.cpc/d.cvr:0;
+  const acos=adRevArea>0?spendArea/adRevArea:0;
+  const roas=spendArea>0?adRevArea/spendArea:0;
+  const ppo=contrib-cpa;
+  const profitArea=ordersArea*ppo;
+  const beCPC=contrib*d.cvr;
+
+  const set=(id,v)=>{el(id).textContent=v;};
+  set('o-rev',money(rev,s));
+  set('o-fees','−'+money(fees,s));
+  set('o-cost','−'+money(cost,s));
+  const cEl=el('o-contrib');
+  cEl.textContent=money(contrib,s);
+  cEl.className=contrib<0?'neg':'pos';
+  set('o-beacos',pctv(beACOS));
+  set('o-becpc',money(beCPC,s));
+  set('o-clicks',clicksPerDay.toFixed(1));
+  set('o-orders',ordersPerDay.toFixed(2));
+  set('o-spend',money(spendArea,s));
+  set('o-adrev',money(adRevArea,s));
+  set('o-cpa',ordersArea>0?money(cpa,s):'—');
+  set('o-acos',ordersArea>0?pctv(acos):'—');
+  set('o-roas',ordersArea>0?roas.toFixed(2):'—');
+  const pEl=el('o-ppo');
+  pEl.textContent=money(ppo,s);
+  pEl.className=ppo<0?'neg':'pos';
+  const totEl=el('o-profit');
+  totEl.textContent=money(profitArea,s);
+  totEl.className=profitArea<0?'neg':'pos';
+
+  let v;
+  if(ordersArea<=0.001){
+    v='No orders at this conversion rate: '+clicksPerDay.toFixed(1)+' clicks a day over '+d.days+' days is '+Math.round(clicksArea)+' clicks and effectively zero sales. Buy 100 clicks before reading the result.';
+  } else if(ppo<0){
+    v='Losing '+money(Math.abs(ppo),s)+' on every ad order. The click costs '+money(cpa,s)+' per sale and only '+money(contrib,s)+' is left after Etsy fees and costs. Your break-even CPC at this conversion rate is '+money(beCPC,s)+'.';
+  } else if(acos>beACOS*0.85){
+    v='Marginal: '+pctv(acos)+' ACOS against a '+pctv(beACOS)+' ceiling. A refund, a materials price rise or one bad week of clicks wipes the '+money(ppo,s)+' per order out.';
+  } else {
+    v='Profitable: '+pctv(acos)+' ACOS against a '+pctv(beACOS)+' ceiling, '+money(ppo,s)+' per ad order, '+money(profitArea,s)+' over '+d.days+' days. Headroom for a bid increase is '+money(Math.max(0,beCPC-d.cpc),s)+' per click.';
+  }
+  el('o-verdict').textContent=v;
+}
+['price','ship','mat','pack','labor','country','cpc','cvr','budget','days'].forEach(id=>{
+  el(id).addEventListener('input',calc);
+  el(id).addEventListener('change',calc);
+});
+calc();
+</script>
+</body>
+</html>

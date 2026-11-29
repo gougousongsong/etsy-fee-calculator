@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"/>
+<title>Star Pin — Brick Ballz</title>
+<meta name="description" content="Aim, release, and blast the descending wall of blocks. Build combos, chain bombs, chase the high score."/>
+<link rel="canonical" href="https://tools.gougousongsong.dpdns.org/starpin/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Star Pin — free browser game">
+<meta property="og:description" content="Aim, release, and blast the descending wall of blocks. Free browser game, play in seconds.">
+<meta property="og:url" content="https://tools.gougousongsong.dpdns.org/starpin/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Star Pin","url":"https://tools.gougousongsong.dpdns.org/starpin/","genre":"Arcade","applicationCategory":"Game","operatingSystem":"Any","playMode":"SinglePlayer","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<meta name="theme-color" content="#050a12"/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='40' fill='%23ffd75e'/%3E%3C/svg%3E"/>
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;height:100%;background:#050a12;overflow:hidden;
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
+    -webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+  #wrap{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
+  canvas{display:block;touch-action:none}
+
+  #overlay{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;
+    pointer-events:none;padding:20px;z-index:10}
+  #overlay .panel{pointer-events:auto;width:min(520px,92vw);max-height:88vh;overflow:auto;
+    background:rgba(8,14,23,.965);border:1px solid rgba(120,180,255,.22);border-radius:22px;
+    padding:26px 24px;box-shadow:0 24px 70px rgba(0,0,0,.65);backdrop-filter:blur(8px);
+    text-align:center;color:#e8f1ff}
+  #overlay[data-screen="playing"]{display:none}
+  #ov-kicker{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:#7fb3e8;margin-bottom:6px}
+  #ov-title{font-size:34px;font-weight:800;margin:0 0 2px;letter-spacing:.02em}
+  #ov-sub{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:#8fa6c4;margin-bottom:14px}
+  #ov-score{font-weight:800;color:#ffe066;font-size:18px;margin-bottom:6px;min-height:0}
+  #ov-newbest{display:none;color:#ff9f68;font-weight:800;letter-spacing:.16em;font-size:12px;margin-bottom:8px}
+  #ov-how{margin:0 0 16px;padding-left:18px;text-align:left;font-size:14.5px;line-height:1.78;color:#b6c9de}
+  #ov-how li{margin-bottom:5px}
+  .stats{display:flex;gap:10px;justify-content:center;margin-bottom:16px;flex-wrap:wrap}
+  .stat{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);
+    border-radius:12px;padding:8px 14px;font-size:12.5px;color:#b8cbe2}
+  button{font:inherit;cursor:pointer;border:0;border-radius:14px;color:#0a1018}
+  #ov-play{width:100%;padding:16px;font-size:18px;font-weight:800;letter-spacing:.06em;
+    background:linear-gradient(180deg,#ffe066,#f0b429);box-shadow:0 8px 24px rgba(240,180,41,.28)}
+  #ov-play:active{transform:translateY(1px)}
+  .tools{display:flex;gap:10px;justify-content:center;margin-top:14px}
+  .tools button{background:rgba(255,255,255,.07);color:#dbe7f5;width:52px;height:44px;
+    display:inline-flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;
+    border:1px solid rgba(255,255,255,.12);border-radius:12px}
+  .tools button:hover{background:rgba(255,255,255,.12)}
+  .tools svg{width:20px;height:20px;fill:none;stroke:#dbe7f5;stroke-width:1.9;
+    stroke-linecap:round;stroke-linejoin:round}
+
+  /* landscape side rails: fill the letterbox area on wide screens */
+  #rail-l,#rail-r{position:fixed;top:0;bottom:0;width:calc((100vw - 56.25vh)/2);
+    display:none;flex-direction:column;justify-content:center;gap:14px;padding:0 3vw;
+    color:#7f97b8;font-size:13px;line-height:1.7;letter-spacing:.02em;pointer-events:none}
+  #rail-l{left:0;align-items:flex-end;text-align:right;
+    background:radial-gradient(120% 80% at 100% 50%,rgba(30,70,120,.35),transparent 70%)}
+  #rail-r{right:0;align-items:flex-start;
+    background:radial-gradient(120% 80% at 0% 50%,rgba(30,70,120,.35),transparent 70%)}
+  #rail-l .brand{font-size:26px;font-weight:800;letter-spacing:.14em;color:#e8f1ff}
+  #rail-l .tag{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:#5f7d9e}
+  #rail-r .card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.09);
+    border-radius:14px;padding:10px 14px;font-size:12.5px;color:#c3d4e8}
+  #rail-r .k{color:#ffe066;font-weight:800}
+  @media (min-width:900px) and (orientation:landscape){
+    #rail-l,#rail-r{display:flex}
+  }
+</style>
+</head>
+<body>
+<div id="rail-l">
+  <div class="brand">STAR PIN</div>
+  <div class="tag">Brick Ballz</div>
+  <div>Drag anywhere to aim.<br/>Release to fire every ball.</div>
+  <div>Break the wall before<br/>it reaches the red line.</div>
+</div>
+<div id="rail-r">
+  <div class="card">Best score<br/><span class="k" id="rail-best">0</span></div>
+  <div class="card">Best round<br/><span class="k" id="rail-bestround">0</span></div>
+  <div class="card">Combo up to <span class="k">x5</span><br/>Bombs wipe 8 tiles<br/>Stars are worth the most</div>
+</div>
+<div id="wrap"><canvas id="c"></canvas></div>
+
+<div id="overlay" data-screen="menu">
+  <div class="panel">
+    <div id="ov-kicker">GAME WORLD · PINBALL</div>
+    <h1 id="ov-title">STAR PIN</h1>
+    <div id="ov-sub">Brick Ballz</div>
+    <div id="ov-score"></div>
+    <div id="ov-newbest"></div>
+    <ul id="ov-how"></ul>
+    <div class="stats">
+      <div class="stat" id="ov-best">Best score 0</div>
+      <div class="stat" id="ov-bestround">Best round 0</div>
+    </div>
+    <button id="ov-play">PLAY</button>
+    <div class="tools">
+      <button id="lang" aria-label="language">中文</button>
+      <button id="mute" aria-label="sound">
+        <svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path id="snd-on" d="M16.5 8.5a5 5 0 0 1 0 7"/><path id="snd-off" d="M17 9l5 6M22 9l-5 6"/></svg>
+      </button>
+      <button id="full" aria-label="fullscreen">
+        <svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+      </button>
+    </div>
+  </div>
+</div>
+
+<script>
+  // CrazyGames build only: pull the portal SDK in when the game actually runs inside crazygames.com.
+  // Everywhere else the game stays 100% self-contained (no external requests).
+  (function () {
+    var here = (location.hostname || "") + " " + (document.referrer || "");
+    if (/crazygames\.com/.test(here)) {
+      var s = document.createElement("script");
+      s.src = "https://sdk.crazygames.com/crazygames-sdk-v3.js";
+      s.async = false;
+      document.head.appendChild(s);
+    }
+  })();
+</script>
+<script>
+  // GameMonetize ad SDK — optional, and only pulled in when the game is actually served by GameMonetize.
+  // Anywhere else (CrazyGames QA, own site, local) it must not fire an external request.
+  (function () {
+    var here = (location.hostname || "") + " " + (document.referrer || "");
+    if (!/gamemonetize\.com/.test(here)) return;
+    window.SDK_OPTIONS = {
+    gameId: "nbfffs6bsw5b3x2qt5kqsyy8ca1yr6oj",
+    onEvent: function (a) {
+      try { window.dispatchEvent(new CustomEvent("gm-sdk", { detail: a && a.name })); } catch (e) {}
+    }
+  };
+    (function (a, b, c) {
+      var d = a.getElementsByTagName(b)[0];
+      a.getElementById(c) || (a = a.createElement(b), a.id = c, a.src = "https://api.gamemonetize.com/sdk.js", d.parentNode.insertBefore(a, d));
+    })(document, "script", "gamemonetize-sdk");
+  })();
+</script>
+<script src="game.js"></script>
+</body>
+</html>

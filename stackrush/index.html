@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Stack Rush</title>
+<meta name="description" content="Stack Rush — tap to stack blocks higher. A one-tap arcade game.">
+<link rel="canonical" href="https://tools.gougousongsong.dpdns.org/stackrush/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Stack Rush — free browser game">
+<meta property="og:description" content="Tap to drop blocks and build the tallest stack. Free browser game, no install.">
+<meta property="og:url" content="https://tools.gougousongsong.dpdns.org/stackrush/">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"Stack Rush","url":"https://tools.gougousongsong.dpdns.org/stackrush/","genre":"Arcade","applicationCategory":"Game","operatingSystem":"Any","playMode":"SinglePlayer","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{height:100%;overflow:hidden;background:#05090f;
+    font-family:system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-tap-highlight-color:transparent}
+  body{display:flex;align-items:center;justify-content:center;position:relative}
+  #c{display:block;touch-action:none;image-rendering:auto;
+    box-shadow:0 0 0 1px rgba(120,180,255,.14),0 30px 90px rgba(0,0,0,.7)}
+  .rail{position:absolute;top:0;bottom:0;width:min(26vw,320px);display:none;
+    flex-direction:column;justify-content:center;gap:18px;padding:0 4vw;color:#8aa6c6;z-index:1}
+  .rail.left{left:0;align-items:flex-end;text-align:right}
+  .rail.right{right:0;align-items:flex-start;text-align:left}
+  .rail h1{font-size:clamp(26px,3.4vw,52px);font-weight:900;letter-spacing:.02em;color:#eaf3ff;
+    background:linear-gradient(180deg,#fff,#ffe066 65%,#e0a12a);-webkit-background-clip:text;background-clip:text;color:transparent}
+  .rail .kicker{font-size:11px;letter-spacing:.34em;color:#5d80a6;font-weight:700}
+  .rail .tag{font-size:15px;font-weight:700;color:#cfe0f5}
+  .rail .tag span{color:#ffe066}
+  .rail .card{background:rgba(12,22,36,.72);border:1px solid rgba(120,180,255,.16);
+    border-radius:14px;padding:12px 14px;font-size:13px;line-height:1.55;color:#9fb8d4}
+  .rail .card b{color:#eaf3ff;font-size:20px;display:block;margin-top:2px}
+  @media (min-aspect-ratio: 1/1){ .rail{display:flex} }
+</style>
+</head>
+<body>
+  <canvas id="c" width="720" height="1280"></canvas>
+
+  <div class="rail left">
+    <div class="kicker">ARCADE · ONE TAP</div>
+    <h1>STACK<br>RUSH</h1>
+    <div class="tag">Line up. <span>Drop.</span> Climb.</div>
+    <div class="card">Tap or press space when the block lines up.<br>Perfect drops keep your full width and build a combo.</div>
+  </div>
+
+  <div class="rail right">
+    <div class="card">BEST SCORE<b id="railBest">0</b></div>
+    <div class="card">PERFECT DROPS<b>×<span id="railCombo">1</span></b></div>
+    <div class="card">Tip: a perfect stack never narrows — chase the combo instead of the speed.</div>
+  </div>
+
+  <script src="game.js"></script>
+  <script>
+    (function () {
+      var S = window.__stack, el = document.getElementById("railBest");
+      function sync() {
+        if (!S) return;
+        el.textContent = S.best || 0;
+        document.getElementById("railCombo").textContent = Math.max(1, S.combo || 1);
+        requestAnimationFrame(sync);
+      }
+      if (S) requestAnimationFrame(sync);
+    })();
+  </script>
+</body>
+</html>

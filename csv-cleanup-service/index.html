@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CSV &amp; Bank Statement Cleanup — $15 Per File</title>
+<link rel="canonical" href="https://tools.gougousongsong.dpdns.org/csv-cleanup-service/">
+<meta name="description" content="Send one messy CSV, Excel file or bank statement. Get it back clean and importable, with a note listing exactly what changed. $15 for one file up to 5,000 rows, sample rows cleaned free first.">
+<meta property="og:title" content="CSV / Excel rescue — fixed price, sample first">
+<meta property="og:description" content="One messy file in, one clean file out, 24 hours, $15. You see the first 50 rows cleaned before you pay.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tools.gougousongsong.dpdns.org/csv-cleanup-service/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Service","name":"CSV and Excel cleanup, done for you","serviceType":"Data cleanup and spreadsheet repair","areaServed":"Worldwide","provider":{"@type":"Organization","name":"Xiaoxue Tools","url":"https://tools.gougousongsong.dpdns.org/"},"offers":[{"@type":"Offer","name":"One file, up to 5,000 rows","price":"15","priceCurrency":"USD","url":"https://2477537799006.gumroad.com/l/tidjwk"},{"@type":"Offer","name":"One file with full written audit","price":"49","priceCurrency":"USD","url":"https://2477537799006.gumroad.com/l/nivrim"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Do I have to pay before I know it will work?","acceptedAnswer":{"@type":"Answer","text":"No. Send the first 50 rows (or the whole file if you prefer) and I clean those rows and send them back free. You only pay once you have seen the output and want the rest done."}},
+{"@type":"Question","name":"What happens to my file afterwards?","acceptedAnswer":{"@type":"Answer","text":"It is worked on offline, the cleaned copy and the original are deleted seven days after delivery, and nothing is uploaded to a third-party converter. If your file contains card numbers, account numbers or anything you would rather not hand over, send it with those columns masked and I will not need them."}},
+{"@type":"Question","name":"Can you turn a PDF bank statement or invoice into Excel?","acceptedAnswer":{"@type":"Answer","text":"Yes, from $25 depending on page count and table quality. Every row in the output keeps the page number it came from, so you can check any figure against the source. Scans and photos are read page by page, which is slower and priced per page."}},
+{"@type":"Question","name":"What if the file cannot be fixed?","acceptedAnswer":{"@type":"Answer","text":"You pay nothing and I tell you what is broken. The usual un-fixable case is data that was never in the file, for example a missing column the importer demands or a total that only exists in a picture."}},
+{"@type":"Question","name":"Which tools is the output tested against?","acceptedAnswer":{"@type":"Answer","text":"Shopify product CSV, Etsy and Amazon bulk uploads, QuickBooks and Xero bank-feed imports, Mailchimp contact imports, Google Sheets and Excel. Tell me the destination and the cleaned file is checked against that importer's column rules, not just tidied by eye."}}]}
+</script>
+<style>
+:root{--bg:#0f1115;--card:#171a21;--line:#262b35;--txt:#e8ecf1;--dim:#9aa4b2;--acc:#2fa8a0;--ok:#43b581;--warn:#d8a13a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:920px;margin:0 auto;padding:34px 20px 72px}
+h1{font-size:31px;line-height:1.22;margin:0 0 10px;letter-spacing:-.3px}
+h2{font-size:19px;margin:34px 0 10px}
+h3{font-size:15px;margin:0 0 6px}
+p.lede{color:var(--dim);font-size:17px;margin:0 0 22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:16px 0}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin:16px 0}
+.price{display:flex;flex-direction:column}
+.price .num{font-size:30px;font-weight:700;margin:4px 0 2px}
+.price .num small{font-size:13px;color:var(--dim);font-weight:400}
+.price ul{margin:10px 0 14px;padding-left:18px;color:var(--dim);font-size:14px}
+.price li{margin:5px 0}
+a.btn{display:inline-block;margin-top:auto;text-align:center;text-decoration:none;font:600 14px/1 inherit;padding:12px 16px;border-radius:9px;background:var(--acc);color:#06231f}
+a.btn.ghost{background:#1d222b;border:1px solid var(--line);color:var(--txt)}
+table{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--dim);font-weight:600;font-size:12.5px;text-transform:uppercase;letter-spacing:.4px}
+code,pre{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px}
+pre{background:#0f1319;border:1px solid var(--line);border-radius:10px;padding:14px;overflow:auto;margin:10px 0}
+.cols{display:grid;gap:14px;grid-template-columns:1fr 1fr}
+.cols h3{color:var(--dim);font-size:12.5px;text-transform:uppercase;letter-spacing:.4px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:10px 0 0}
+.steps li{counter-increment:s;position:relative;padding:0 0 16px 40px;color:var(--dim)}
+.steps li:before{content:counter(s);position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:50%;background:#10201f;border:1px solid var(--acc);color:var(--acc);font:600 13px/26px inherit;text-align:center}
+.steps b{color:var(--txt)}
+.note{font-size:13px;color:var(--dim)}
+.warn{border-color:#3a3222;background:#1b1710}
+footer{margin-top:44px;font-size:13px;color:var(--dim);border-top:1px solid var(--line);padding-top:18px}
+a{color:var(--acc)}
+@media(max-width:640px){.cols{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>Your CSV or bank statement, cleaned by a person — fixed price, sample first</h1>
+<p class="lede">One messy file in, one clean file out. $15 for a file up to 5,000 rows, back within 24 hours, and you see the first 50 rows cleaned for free before you pay a cent.</p>
+
+<p class="note">Written for the two things people actually contact me about: a CSV that keeps failing an import, and a PDF statement that needs to become a spreadsheet you can sum.</p>
+
+<h2>What I fix</h2>
+<table>
+<tr><th>Symptom you see</th><th>Cause</th><th>What you get back</th></tr>
+<tr><td>Whole file lands in column A</td><td>Wrong delimiter, or only some rows quoted</td><td>One consistent delimiter, quoting that survives a comma inside a name</td></tr>
+<tr><td>Everything after row 40 is shifted one column right</td><td>An unescaped comma or quote in a text field</td><td>Column counts equal on every row, or the offending row listed so you can confirm it</td></tr>
+<tr><td>Amounts won't sum</td><td><code>"$1,240.50"</code>, <code>(500)</code>, <code>1.240,50</code> stored as text</td><td>Plain numbers, one decimal convention, negatives kept negative</td></tr>
+<tr><td>Dates are wrong by months</td><td><code>04/03/2026</code> read as April 3 instead of 4 March</td><td>ISO dates — and an explicit list of any row where the order could not be proven</td></tr>
+<tr><td>Importer rejects the header</td><td>Byte-order mark, trailing spaces, duplicate column names</td><td>Clean ASCII header, BOM stripped, duplicates renamed</td></tr>
+<tr><td>Duplicate contacts or orders</td><td>Re-exports, case differences, stray whitespace</td><td>Duplicates grouped and flagged. Never silently deleted — you decide which row wins</td></tr>
+<tr><td>PDF statement / invoice</td><td>Needs 40 pages typed into a grid</td><td>.xlsx with one row per line item and the source page number in the last column</td></tr>
+<tr><td>Nothing is wrong, it is just 400MB</td><td>Full export, needs splitting</td><td>Split into importable chunks with headers repeated</td></tr>
+</table>
+
+<h2>Before and after</h2>
+<div class="cols">
+<div><h3>What you send</h3>
+<pre>"Acme, Inc.",$1,240.50 ,04/03/2026
+Acme Inc,$1240.50,2026-03-04
+Beta Ltd,$99.00,</pre></div>
+<div><h3>What you get back</h3>
+<pre>customer,amount,date
+"Acme, Inc.",1240.50,2026-03-04
+Acme Inc,1240.50,2026-03-04
+Beta Ltd,99.00,</pre></div>
+</div>
+<p class="note">Plus a note: <em>3 rows in, 3 out. Row 1 and row 2 look like the same customer under two spellings — flagged, kept. Row 3 has no date: kept as-is because I will not invent one. 04/03/2026 was read as 4 March from the surrounding rows; if it was meant as 3 April, say so and I flip it in a minute.</em></p>
+
+<h2>Prices</h2>
+<div class="grid">
+<div class="card price">
+<h3>One file</h3>
+<div class="num">$15 <small>/ file up to 5,000 rows</small></div>
+<ul><li>Cleaned file + change note</li><li>+$5 per extra 5,000 rows</li><li>24 hours, usually same day</li></ul>
+<a class="btn" href="https://2477537799006.gumroad.com/l/tidjwk">Send a file — $15</a>
+</div>
+<div class="card price">
+<h3>One file + written audit</h3>
+<div class="num">$49</div>
+<ul><li>Everything above</li><li>Row-by-row audit of what changed and why</li><li>Re-run free if your importer still complains</li></ul>
+<a class="btn ghost" href="https://2477537799006.gumroad.com/l/nivrim">File + audit — $49</a>
+</div>
+<div class="card price">
+<h3>PDF / scan to Excel</h3>
+<div class="num">from $25</div>
+<ul><li>Statement, invoice, receipt pile</li><li>Every row keeps its source page</li><li>Priced per page after I see page one</li></ul>
+<a class="btn ghost" href="mailto:xia.zi.an.1202@gmail.com?subject=PDF%20to%20Excel%20%E2%80%94%20one%20sample%20page">Send one sample page first</a>
+</div>
+</div>
+
+<h2>How it works</h2>
+<ol class="steps">
+<li><b>You send the file, or just 50 rows.</b> Email it, or use the checkout and reply to the receipt with the attachment. Mask any column you would rather not share — the cleaner does not need account numbers.</li>
+<li><b>You get the sample back, free.</b> Typically within a few hours. If the file needs something other than what I quoted, I say so before charging anything.</li>
+<li><b>You pay, I do the rest, 24 hours.</b> You get the cleaned file, the change note, and a free re-run if the importer still complains about something I touched.</li>
+</ol>
+
+<h2>What I won't do</h2>
+<div class="card warn">
+<p style="margin:0 0 8px">Three rules, because they are where cheap data work goes wrong:</p>
+<ul style="margin:0;padding-left:20px;color:var(--dim)">
+<li>I won't invent missing values. Blank stays blank and is listed as blank.</li>
+<li>I won't guess a date order or a decimal separator when the file does not prove it. It gets flagged instead, because a wrong guess quietly changes your money.</li>
+<li>I won't delete rows to make a file "clean". Duplicates are grouped and shown to you first.</li>
+</ul>
+</div>
+
+<h2>Free, before you spend anything</h2>
+<p>Everything I use on your file, you can also run yourself:</p>
+<ul>
+<li><a href="/csv-cleaner/">Browser CSV cleaner</a> — trims, de-duplicates, normalises dates and money. The file never leaves your computer.</li>
+<li><a href="/csv-import-errors/">The six CSV import errors that account for most failed uploads</a> — what each one looks like and how to fix it yourself.</li>
+<li><a href="https://2477537799006.gumroad.com/l/ebhbcm">A free cleaned sample file</a> you can open to see the output format.</li>
+</ul>
+
+<h2>Who does the work</h2>
+<p>Xiaoxue Tools is a one-person shop. The cleaning is done with tooling I built and check myself, and every file is read before it goes back — which is why the sample step exists. The tooling is public, so you can judge the work before buying: the browser cleaner and the import-error guide below are free, and the same rules run on your file.</p>
+<p class="note">Honest note: this service page is new. The tools behind it are not — they have been public since September. If something on your file cannot be fixed, you hear that for free rather than getting a bad file back.</p>
+
+<h2>Questions</h2>
+<p><b>Do I pay before I see it work?</b> No — sample first, payment after you have seen the output.<br>
+<b>Is my data safe?</b> Worked on offline, deleted seven days after delivery, never sent to a third-party converter.<br>
+<b>How do I pay?</b> Card or PayPal through the checkout, or a PayPal invoice if you prefer. Receipt every time.<br>
+<b>Not sure it is fixable?</b> Send the first 50 rows and I will tell you in one message, free.</p>
+
+<p style="margin-top:26px"><a class="btn" href="https://2477537799006.gumroad.com/l/tidjwk">Start with one file — $15</a> &nbsp; <a class="btn ghost" href="mailto:xia.zi.an.1202@gmail.com?subject=CSV%20cleanup%20%E2%80%94%20free%2050-row%20sample">Email a 50-row sample</a></p>
+
+<footer>
+Xiaoxue Tools · <a href="/">tools.gougousongsong.dpdns.org</a> · <a href="/csv-cleaner/">free CSV cleaner</a> · <a href="/csv-import-errors/">import error guide</a><br>
+Prices in USD. Files up to 5,000 rows unless stated. Turnaround 24 hours from payment, UTC+8 working hours.
+</footer>
+</div>
+</body>
+</html>

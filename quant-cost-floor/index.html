@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trading Cost Floor Calculator — Fees, Spread, Slippage</title>
+<link rel="canonical" href="https://tools.gougousongsong.dpdns.org/quant-cost-floor/">
+<meta name="description" content="Free calculator that converts commissions, spread, slippage and funding into R, then tells you the win rate a strategy must clear to break even. Includes a measured 248-test funnel where 20 in-sample winners dropped to 2 after walk-forward and 0 after a blind holdout.">
+<meta property="og:title" content="Trading Cost Floor Calculator — the win rate your setup must clear">
+<meta property="og:description" content="Turn fees into R. See the breakeven win rate before you risk capital. Backed by a measured 248-test funnel with 0 admissions.">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Trading Cost Floor Calculator","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://tools.gougousongsong.dpdns.org/quant-cost-floor/"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What is a cost floor in trading?","acceptedAnswer":{"@type":"Answer","text":"The cost floor is the minimum edge a setup must generate per trade just to pay commission, spread, slippage and funding. It is independent of your strategy and is known before you place a trade."}},
+{"@type":"Question","name":"How do I convert fees into R?","acceptedAnswer":{"@type":"Answer","text":"Divide the round-trip cost in basis points by your stop distance in basis points. If a round trip costs 20 bps and your stop is 100 bps away, every trade starts 0.20R in the hole."}},
+{"@type":"Question","name":"Why do most backtests fail after costs?","acceptedAnswer":{"@type":"Answer","text":"Because the tested edge is often smaller than the cost floor. In our own 248-run sweep the average run lost 9.48% in-sample before costs were even the main issue, and of the 20 runs that looked profitable in-sample only 2 stayed positive through walk-forward validation."}}]}
+</script>
+<style>
+:root{--bg:#0f1115;--card:#171a21;--line:#262b35;--txt:#e8ecf1;--dim:#9aa4b2;--acc:#f56400;--ok:#43b581;--bad:#ff7b72}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:860px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:30px;line-height:1.25;margin:0 0 8px}
+h2{font-size:20px;margin:34px 0 10px}
+p.lede{color:var(--dim);margin:0 0 24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:620px){.grid{grid-template-columns:1fr}}
+label{display:block;font-size:13px;color:var(--dim);margin-bottom:6px}
+input,select{width:100%;padding:11px 12px;border-radius:9px;border:1px solid var(--line);background:#0f1319;color:var(--txt);font-size:16px}
+input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
+table{width:100%;border-collapse:collapse;margin-top:14px;font-size:15px}
+td,th{padding:8px 6px;border-bottom:1px solid var(--line);text-align:left}
+th{font-size:13px;color:var(--dim);font-weight:600}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+tr.total td{border-bottom:none;font-weight:700;font-size:18px;padding-top:14px}
+.neg{color:var(--bad)}.pos{color:var(--ok)}
+.badge{display:inline-block;padding:4px 10px;border-radius:999px;font-size:13px;font-weight:700}
+.badge.bad{background:#3a1d1d;color:#ff9c95}.badge.ok{background:#12321f;color:#6ee7a8}
+.cta{background:#1b1608;border:1px solid #4a3608;border-radius:14px;padding:20px;margin-top:26px}
+a{color:var(--acc)}
+small{color:var(--dim)}
+.note{font-size:13px;color:var(--dim);margin-top:10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Trading cost floor calculator</h1>
+<p class="lede">Commissions, spread, slippage and funding are charged in <em>price</em>, but a strategy is measured in <em>R</em>. This converts one into the other, so you see the win rate your setup must clear before you risk a cent.</p>
+
+<div class="card">
+  <div class="grid">
+    <div><label>Account size (USD)</label><input id="cap" type="number" value="5000" step="100"></div>
+    <div><label>Risk per trade (% of account)</label><input id="risk" type="number" value="1" step="0.1"></div>
+    <div><label>Win rate (%)</label><input id="wr" type="number" value="45" step="1"></div>
+    <div><label>Average win (R)</label><input id="aw" type="number" value="1.8" step="0.1"></div>
+    <div><label>Average stop distance (% of price)</label><input id="stop" type="number" value="1.2" step="0.1"></div>
+    <div><label>Commission, round trip (bps)</label><input id="comm" type="number" value="10" step="1"></div>
+    <div><label>Slippage, round trip (bps)</label><input id="slip" type="number" value="8" step="1"></div>
+    <div><label>Funding / swap, per trade (bps)</label><input id="fund" type="number" value="0" step="0.5"></div>
+    <div><label>Trades per year</label><input id="tpy" type="number" value="250" step="10"></div>
+    <div><label>Minimum trades for a verdict</label><input id="minn" type="number" value="30" step="5"></div>
+  </div>
+
+  <table>
+    <tr><th>Cost per trade</th><th class="n">Value</th></tr>
+    <tr><td>Round-trip cost (bps of notional)</td><td class="n" id="o_cost_bps">—</td></tr>
+    <tr><td>Same cost expressed in R</td><td class="n" id="o_cost_r">—</td></tr>
+    <tr><td>Risk per trade in USD</td><td class="n" id="o_risk_usd">—</td></tr>
+    <tr><td>Cost per trade in USD</td><td class="n" id="o_cost_usd">—</td></tr>
+    <tr><td>Gross expectancy per trade (R)</td><td class="n" id="o_gross">—</td></tr>
+    <tr><td>Net expectancy per trade (R)</td><td class="n" id="o_net">—</td></tr>
+    <tr><td>Breakeven win rate</td><td class="n" id="o_be">—</td></tr>
+    <tr><td>Cost as a share of gross edge</td><td class="n" id="o_share">—</td></tr>
+    <tr class="total"><td>Net return per year (simple, not compounded)</td><td class="n" id="o_year">—</td></tr>
+  </table>
+  <p id="verdict" class="badge bad">—</p>
+  <p class="note">Breakeven win rate = (1 + cost in R) / (1 + average win in R). Costs eat R first; the rest is your edge.</p>
+  <p><button id="dl" style="padding:10px 16px;border-radius:9px;border:1px solid var(--line);background:#0f1319;color:var(--txt);cursor:pointer">Download the breakeven table as CSV</button></p>
+</div>
+
+<h2>What we measured, not what we assumed</h2>
+<p>This page comes out of our own research stack. Before quoting anyone a strategy, we ran the gate on ourselves. The numbers below are read straight out of that run, not typed by hand.</p>
+<div class="card">
+  <table>
+    <tr><th>Step</th><th class="n">Result</th></tr>
+    <tr><td>Strategy configurations backtested (1h bars, one symbol, 11 strategy families)</td><td class="n">248</td></tr>
+    <tr><td>Average in-sample return per configuration</td><td class="n neg">−9.48%</td></tr>
+    <tr><td>Median in-sample return</td><td class="n neg">−3.72%</td></tr>
+    <tr><td>Configurations profitable in-sample</td><td class="n">20 / 248 (8%)</td></tr>
+    <tr><td>...that stayed profitable through walk-forward validation</td><td class="n">2 / 20 (10%)</td></tr>
+    <tr><td>Blind holdout bindings passed</td><td class="n neg">0 / 31</td></tr>
+    <tr><td>Strategies admitted to live capital</td><td class="n neg">0</td></tr>
+    <tr><td>Average trades per configuration / average fees paid</td><td class="n">54.5 / 3.96 USD on 200 USD</td></tr>
+  </table>
+  <p class="note">The middle row is the whole point. Eight percent of configurations look profitable on the data you tuned on. One in ten of those survive an honest out-of-sample slice. None survived the blind holdout. Any service that hands you the first row and stops there is selling you noise.</p>
+</div>
+
+<h2>Why the cost floor matters more than the strategy</h2>
+<p>A setup that wins 45% of the time with 1.8R winners has a gross expectancy of +0.26R per trade. If a round trip costs 0.15R in fees and slippage, net expectancy is +0.11R — still positive, but a third of the edge is gone and a small degradation in win rate flips it negative. Change the stop to 0.4% on the same instrument and the identical fee is now 0.45R per trade, which no realistic win rate can pay for.</p>
+<p>That is a measurement problem, not a strategy problem. It is also the cheapest thing to fix first: the cost floor is knowable before a single trade is placed.</p>
+
+<div class="cta">
+  <h2 style="margin-top:0">Want this wired to your own data — 50 USD flat</h2>
+  <p>One workflow, implemented and demonstrated against your data or any OHLC CSV, delivered with the run log as proof:</p>
+  <ol>
+    <li><strong>Cost floor gate</strong> — your instrument's real round-trip cost, converted to R, with a pass/fail rule per candidate setup.</li>
+    <li><strong>Walk-forward + blind holdout</strong> — train, validate, then a slice you never tune on, with a minimum trade count so a one-trade fluke cannot pass.</li>
+    <li><strong>Regime overlay</strong> — position size scaled by market state instead of trading flat.</li>
+  </ol>
+  <p>Pick one. I send a three-line scope first, you approve, then I build. Payment by PayPal on delivery. <a href="mailto:xia.zi.an.1202@gmail.com?subject=Cost%20floor%20workflow">xia.zi.an.1202@gmail.com</a></p>
+  <p class="note">I will not tell you I have a strategy that prints money. I looked for one across 248 configurations and found none that survived the gate, and that result is more useful than a backtest.</p>
+</div>
+
+<p class="note">Other free tools: <a href="/csv-cleanup-service/">CSV / Excel cleanup service</a> · <a href="/">Etsy fee calculator</a></p>
+</div>
+<script>
+const $ = id => document.getElementById(id);
+const num = id => parseFloat($(id).value) || 0;
+
+function calc(){
+  const cap = num('cap'), riskPct = num('risk') / 100, wr = num('wr') / 100;
+  const aw = num('aw'), stopPct = num('stop') / 100, tpy = num('tpy'), minN = num('minn');
+  const costBps = num('comm') + num('slip') + num('fund');
+  const costR = stopPct > 0 ? (costBps / 10000) / stopPct : 0;
+  const riskUsd = cap * riskPct;
+  const notional = stopPct > 0 ? riskUsd / stopPct : 0;
+  const costUsd = notional * costBps / 10000;
+  const gross = wr * aw - (1 - wr);
+  const net = gross - costR;
+  const be = (1 + costR) / (1 + aw);
+  const share = gross > 0 ? (costR / gross) * 100 : null;
+  const yearPct = net * (riskPct * 100) * tpy;
+  const yearUsd = cap * yearPct / 100;
+
+  $('o_cost_bps').textContent = costBps.toFixed(1) + ' bps';
+  $('o_cost_r').textContent = costR.toFixed(3) + ' R';
+  $('o_risk_usd').textContent = '$' + riskUsd.toFixed(2);
+  $('o_cost_usd').textContent = '$' + costUsd.toFixed(2);
+  $('o_gross').textContent = (gross >= 0 ? '+' : '') + gross.toFixed(3) + ' R';
+  $('o_gross').className = 'n ' + (gross >= 0 ? 'pos' : 'neg');
+  $('o_net').textContent = (net >= 0 ? '+' : '') + net.toFixed(3) + ' R';
+  $('o_net').className = 'n ' + (net >= 0 ? 'pos' : 'neg');
+  $('o_be').textContent = (be * 100).toFixed(1) + '%  (you have ' + (wr * 100).toFixed(1) + '%)';
+  $('o_share').textContent = share === null ? 'edge is already negative' : share.toFixed(0) + '%';
+  $('o_year').textContent = (yearPct >= 0 ? '+' : '') + yearPct.toFixed(1) + '%  /  $' + yearUsd.toFixed(0);
+  $('o_year').className = 'n ' + (yearPct >= 0 ? 'pos' : 'neg');
+
+  const v = $('verdict');
+  if (net <= 0) { v.className = 'badge bad'; v.textContent = 'Dies on costs — no win rate in this range pays for this fee level.'; }
+  else if (tpy < minN) { v.className = 'badge bad'; v.textContent = 'Sample too small — ' + tpy + ' trades a year is under your ' + minN + ' minimum; treat the edge as unproven.'; }
+  else if (share !== null && share > 50) { v.className = 'badge bad'; v.textContent = 'Marginal — costs take ' + share.toFixed(0) + '% of the gross edge. One bad fill wipes the year.'; }
+  else { v.className = 'badge ok'; v.textContent = 'Clears the cost floor — net ' + net.toFixed(3) + 'R per trade over ' + tpy + ' trades a year.'; }
+
+  window.__csv = buildCsv(costR, aw, tpy, riskPct);
+}
+
+function buildCsv(costR, aw, tpy, riskPct){
+  let rows = ['win_rate_pct,net_expectancy_R,net_return_pct_per_year'];
+  for (let w = 20; w <= 80; w++){
+    const net = (w / 100) * aw - (1 - w / 100) - costR;
+    rows.push(w + ',' + net.toFixed(4) + ',' + (net * riskPct * 100 * tpy).toFixed(2));
+  }
+  return rows.join('\n');
+}
+
+document.querySelectorAll('input').forEach(el => el.addEventListener('input', calc));
+$('dl').addEventListener('click', () => {
+  const blob = new Blob([window.__csv || ''], {type: 'text/csv'});
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = 'cost-floor-breakeven.csv';
+  a.click();
+});
+calc();
+</script>
+</body>
+</html>

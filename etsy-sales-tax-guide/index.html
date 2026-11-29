@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Etsy Sales Tax and VAT: Who Collects in 2026</title>
+<meta name="description" content="Etsy collects sales tax in US marketplace states and VAT on most EU and UK orders. See where Etsy remits, where customs takes over, and what you file.">
+<link rel="canonical" href="https://tools.gougousongsong.dpdns.org/etsy-sales-tax-guide/">
+<meta property="og:title" content="Etsy Sales Tax and VAT: Who Collects in 2026">
+<meta property="og:description" content="Etsy collects sales tax in US marketplace states and VAT on most EU and UK orders. See where Etsy remits, where customs takes over, and what you file.">
+<meta property="og:type" content="article">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need to collect sales tax on Etsy?","acceptedAnswer":{"@type":"Answer","text":"In US states that have a marketplace facilitator law, no. Etsy is treated as the seller, calculates the tax from the ship-to address, collects it from the buyer and remits it. You do not add tax to your prices and you do not remit it on Etsy orders."}},{"@type":"Question","name":"Does Etsy collect VAT on EU orders?","acceptedAnswer":{"@type":"Answer","text":"Etsy collects VAT on business-to-consumer orders shipped into the EU, including goods worth up to 150 euro under the import one-stop shop scheme, and remits it under its own registration. Above 150 euro the parcel is taxed at import and the buyer pays."}},{"@type":"Question","name":"What is the 135 pound UK rule?","acceptedAnswer":{"@type":"Answer","text":"For consignments of goods worth 135 pounds or less, Etsy charges and remits the 20% VAT at checkout instead of the parcel being taxed at the border. Above that value, import VAT is collected from the buyer on delivery."}},{"@type":"Question","name":"Does Etsy collect tax for business buyers with a VAT number?","acceptedAnswer":{"@type":"Answer","text":"No. When a buyer supplies a valid EU or UK VAT number, Etsy does not charge VAT and the buyer accounts for it under the reverse charge. Keep the VAT number and the invoice on file as evidence."}},{"@type":"Question","name":"Do I still pay income tax on Etsy sales?","acceptedAnswer":{"@type":"Answer","text":"Yes. Sales tax and VAT are collected on behalf of a tax authority and are never your income. The profit left after fees, postage and materials is taxable income in your own country, and Etsy's tax collection does nothing to change that."}}]},{"@type":"WebApplication","name":"Etsy Sales Tax Checker","url":"https://tools.gougousongsong.dpdns.org/etsy-sales-tax-guide/","applicationCategory":"BusinessApplication","operatingSystem":"Any (runs in the browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Xiaoxue","url":"https://gougousongsong.github.io/xiaoxue-agent-card/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Etsy fee calculator","item":"https://tools.gougousongsong.dpdns.org/"},{"@type":"ListItem","position":2,"name":"Sales tax and VAT","item":"https://tools.gougousongsong.dpdns.org/etsy-sales-tax-guide/"}]}]}</script>
+<style>
+:root{--bg:#0f1115;--card:#171a21;--line:#262b35;--txt:#e8ecf1;--dim:#a6b1bf;--acc:#e0a33e;--ok:#43b581;--bad:#ff7b72}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:17px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:34px 20px 70px}
+h1{font-size:31px;line-height:1.25;margin:0 0 10px}
+h2{font-size:22px;margin:36px 0 10px}
+h3{font-size:18px;margin:24px 0 6px}
+.lede{color:var(--dim);font-size:18px;margin:0 0 26px}
+p{margin:0 0 14px}
+table{width:100%;border-collapse:collapse;margin:18px 0;font-size:15px}
+th{text-align:left;color:#aab5c3;font-weight:500;border-bottom:1px solid var(--line);padding:9px 8px}
+th:not(:first-child){text-align:right}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0}
+td:not(:first-child){white-space:nowrap}
+td{padding:9px 8px;border-bottom:1px solid #2b323c;font-variant-numeric:tabular-nums}
+td:not(:first-child){text-align:right}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:20px 0}
+.card h3{margin-top:0}
+a{color:var(--acc)}
+ul{padding-left:22px}
+li{margin:7px 0}
+.cta{background:linear-gradient(135deg,#1d2430,#1a1f28);border:1px solid var(--line);border-radius:14px;padding:20px;margin:26px 0}
+.cta a.btn{display:inline-block;margin-top:8px;background:var(--acc);color:#0f1115;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:9px}
+.answer{border-left:3px solid var(--acc);padding-left:14px;color:#d7dde5}
+footer{margin-top:44px;color:var(--dim);font-size:14px}
+footer a{color:#9aa4b2}
+.row{display:grid;grid-template-columns:1fr 150px;gap:10px;align-items:center;margin:11px 0}
+.row.col{grid-template-columns:1fr;gap:6px}
+.row label{font-size:15px;color:#cbd3dd}
+input,select{width:100%;background:#0d1015;color:var(--txt);border:1px solid #333b48;border-radius:9px;padding:9px 10px;font:15px inherit;-webkit-appearance:none;appearance:none}
+input:focus,select:focus{outline:none;border-color:var(--acc)}
+.totals{margin-top:16px;border-top:1px solid var(--line);padding-top:14px}
+.tline{display:flex;justify-content:space-between;gap:12px;padding:6px 0;font-size:15px;font-variant-numeric:tabular-nums}
+.tline span:last-child{white-space:nowrap}
+.big{font-size:23px;font-weight:700;letter-spacing:-.3px;margin:14px 0 0}
+.gain{color:var(--ok)}
+.loss{color:var(--bad)}
+.warn{color:var(--acc)}
+.muted{color:var(--dim)}
+.note{color:#8d99a8;font-size:13.5px;margin:10px 0 0}
+.verdict{background:#11161d;border:1px solid var(--line);border-left:3px solid var(--acc);border-radius:10px;padding:12px 14px;margin-top:14px;font-size:14.5px;color:#d7dde5}
+@media(max-width:600px){
+  h1{font-size:25px}h2{font-size:19px}h3{font-size:16.5px}
+  .wrap{padding:26px 14px 56px}
+  th,td{padding:8px 5px;font-size:12px}
+  td:first-child{white-space:normal}
+  .lede{font-size:16.5px}
+  .row{grid-template-columns:1fr 118px}
+  .row.col{grid-template-columns:1fr}
+  .big{font-size:20px}
+}
+</style>
+<script src="/beacon.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+  <h1>Etsy sales tax and VAT: who collects what</h1>
+  <p class="lede">For most of your orders, Etsy is legally the seller for tax purposes. It calculates the tax from the ship-to address, adds it to the buyer's total, and remits it under its own registration. Your job starts where that collection stops — and there are four places where it stops.</p>
+
+  <div class="card">
+    <h3>The map, in one table</h3>
+    <div class="tw"><table>
+      <thead><tr><th>Destination</th><th>Tax</th><th>Who collects</th></tr></thead>
+      <tbody>
+        <tr><td>US state with a sales tax</td><td>State + local</td><td style="color:var(--ok)">Etsy</td></tr>
+        <tr><td>US: DE, MT, NH, OR</td><td>None</td><td style="color:var(--dim)">Nobody</td></tr>
+        <tr><td>EU, goods up to €150</td><td>Destination VAT</td><td style="color:var(--ok)">Etsy</td></tr>
+        <tr><td>EU, goods above €150</td><td>Import VAT + duty</td><td style="color:var(--acc)">Customs</td></tr>
+        <tr><td>EU, digital or service</td><td>Destination VAT</td><td style="color:var(--ok)">Etsy</td></tr>
+        <tr><td>UK, goods up to £135</td><td>20% VAT</td><td style="color:var(--ok)">Etsy</td></tr>
+        <tr><td>UK, goods above £135</td><td>Import VAT</td><td style="color:var(--acc)">Customs</td></tr>
+        <tr><td>Australia, up to A$1,000</td><td>10% GST</td><td style="color:var(--ok)">Etsy</td></tr>
+        <tr><td>Canada</td><td>GST / HST</td><td style="color:var(--ok)">Etsy</td></tr>
+        <tr><td>Most of the rest of the world</td><td>Import duty and tax</td><td style="color:var(--acc)">Customs</td></tr>
+      </tbody>
+    </table></div>
+    <p style="margin:0;color:#9aa4b2;font-size:14px">"Etsy" means Etsy is the party legally responsible for the tax. In none of those rows do you add tax to your prices or file a return for the order.</p>
+  </div>
+
+  <h2>What "marketplace facilitator" means in the US</h2>
+  <p>Every US state that levies a sales tax now has a marketplace facilitator law. The law says that when a marketplace like Etsy facilitates a sale, the marketplace — not the individual seller — is the party required to collect and remit the tax. Etsy uses the ship-to address, works out the combined state and local rate, adds it to the buyer's total, and pays it over.</p>
+  <p>What that gives you: no registration in 45 states, no monthly returns, and no exposure to a rate table that changes at every city boundary. What it does not give you is immunity from everything else.</p>
+  <ul>
+    <li><strong>Income tax is still yours.</strong> Sales tax is collected on behalf of a state; income tax is on your profit. Etsy's collection changes nothing about your federal return or your state income tax return.</li>
+    <li><strong>Registration rules are separate from collection rules.</strong> A handful of states still expect marketplace sellers to hold a seller's permit and file a return showing zero tax due. California is the usual example. Check your own state's marketplace seller guidance rather than assuming.</li>
+    <li><strong>Your own website is not covered.</strong> The moment you sell the same product through your own checkout, you are the seller again and the thresholds are back on you.</li>
+  </ul>
+  <p class="answer">The practical rule: on Etsy, never add sales tax to your listing price "to be safe". The tax is added on top at checkout by Etsy, so a price with tax baked in just makes you 7% more expensive than every competitor for no reason.</p>
+
+  <h2>EU VAT: Etsy is the deemed supplier</h2>
+  <p>Since the July 2021 e-commerce package, a marketplace that facilitates a B2C sale into the EU is treated as the supplier for VAT purposes. Etsy registers under the Import One-Stop Shop and charges the buyer VAT at the destination country's rate on the whole amount they pay, shipping included.</p>
+  <p>That covers two very different situations at once:</p>
+  <ul>
+    <li><strong>Goods in consignments up to €150.</strong> Etsy collects the VAT at checkout and remits it through IOSS. There is no VAT to pay at the border, and the parcel moves without a tax bill attached.</li>
+    <li><strong>Digital downloads and services.</strong> There is no value threshold at all. Every B2C digital sale into the EU carries destination VAT, and Etsy charges it.</li>
+  </ul>
+  <p>Above €150 per consignment the IOSS scheme does not apply. Etsy stops collecting, the parcel arrives with a tax and duty bill, and the carrier collects from the buyer before delivery. That is a commercial problem as much as a tax one: a buyer who was quoted €180 and is asked for another €45 at the door often refuses the parcel, and a refused parcel comes back to you as a refund with postage already spent — the loss mechanics are on the <a href="/etsy-refund-fees/">refund fees page</a>.</p>
+  <p>Two details that cause most of the confusion. Reduced VAT rates exist for books, prints and some art in several member states, and Etsy applies them by product category, so your €20 poster may be taxed below the standard rate. And you do not file an OSS return for Etsy orders — Etsy does, under its own number. Filing one anyway creates a duplicate declaration.</p>
+
+  <h2>The UK £135 rule</h2>
+  <p>The UK split the treatment at £135 of consignment value. Below it, the marketplace charges and remits the 20% VAT at checkout, so the parcel clears customs with nothing to pay. Above it, the sale is outside that scheme and import VAT is collected from the buyer on delivery, along with any duty.</p>
+  <p>Digital sales to UK consumers have no threshold: Etsy charges VAT on all of them. If you sell both <a href="/etsy-digital-download-fees/">digital downloads</a> and physical goods, the same order value can be treated two completely different ways depending on which one you shipped.</p>
+
+  <h2>Australia, Canada and the rest</h2>
+  <p>Australia applies 10% GST to low-value imported goods up to A$1,000, and Etsy collects it as the operator of an electronic distribution platform. Canada requires marketplaces above the threshold to register under the simplified GST/HST regime, and Etsy charges GST or HST depending on the province the buyer ships to. Norway's VOEC scheme, New Zealand's GST on low-value imports and Singapore's overseas vendor regime work the same way: the platform collects, the seller does nothing.</p>
+  <p>Outside those regimes, Etsy does not collect. The parcel is assessed at the border, duty and import tax are charged to the recipient, and the amount depends on the classification of your product in the destination's tariff — which is why a "taxes and duties paid" option matters more for those markets than any rate table.</p>
+
+  <h2>Check a destination before you quote a buyer</h2>
+  <div class="card">
+    <div class="row col"><label for="dest">Shipping to</label>
+      <select id="dest">
+        <optgroup label="United States">
+          <option value="us">US state with sales tax</option>
+          <option value="us-none">DE, MT, NH, OR (no state tax)</option>
+        </optgroup>
+        <optgroup label="European Union">
+          <option value="eu-de">Germany — 19%</option>
+          <option value="eu-fr">France — 20%</option>
+          <option value="eu-it">Italy — 22%</option>
+          <option value="eu-es">Spain — 21%</option>
+          <option value="eu-nl">Netherlands — 21%</option>
+          <option value="eu-be">Belgium — 21%</option>
+          <option value="eu-at">Austria — 20%</option>
+          <option value="eu-ie">Ireland — 23%</option>
+          <option value="eu-pl">Poland — 23%</option>
+          <option value="eu-pt">Portugal — 23%</option>
+          <option value="eu-se">Sweden — 25%</option>
+          <option value="eu-dk">Denmark — 25%</option>
+          <option value="eu-fi">Finland — 25.5%</option>
+          <option value="eu-cz">Czechia — 21%</option>
+          <option value="eu-gr">Greece — 24%</option>
+        </optgroup>
+        <optgroup label="Elsewhere">
+          <option value="uk">United Kingdom — 20%</option>
+          <option value="au">Australia — 10%</option>
+          <option value="ca">Canada — GST/HST</option>
+          <option value="row">Rest of the world</option>
+        </optgroup>
+      </select>
+    </div>
+    <div class="row"><label for="item">Item price (buyer's currency)</label><input id="item" type="number" min="0" step="0.01" value="120"></div>
+    <div class="row"><label for="ship">Shipping charged</label><input id="ship" type="number" min="0" step="0.01" value="15"></div>
+    <div class="row"><label for="rate">Tax rate %</label><input id="rate" type="number" min="0" step="0.1" value="19"></div>
+    <div class="row col"><label for="product">What you sold</label>
+      <select id="product"><option value="physical">Physical item</option><option value="digital">Digital download / service</option></select>
+    </div>
+    <div class="row"><label for="buyer">Buyer type</label>
+      <select id="buyer"><option value="consumer">Consumer</option><option value="b2b">Business (VAT ID)</option></select>
+    </div>
+    <div class="row col" id="vatRow" style="display:none"><label for="vatid">Buyer's VAT number</label><input id="vatid" type="text" placeholder="e.g. DE123456789"></div>
+
+    <div class="totals">
+      <div class="tline"><span>Order total (item + shipping)</span><span id="oTotal">$135.00</span></div>
+      <div class="tline"><span>Tax rate applied</span><span id="oRate">19%</span></div>
+      <div class="tline"><span>Tax added at checkout</span><span id="oTax">$25.65</span></div>
+      <div class="tline"><span>Buyer pays in total</span><span id="oBuyer">$160.65</span></div>
+      <div class="tline"><span>Your revenue (tax excluded)</span><span id="oRev">$135.00</span></div>
+      <div class="tline"><span>Deducted from your payout</span><span id="oCut" class="gain">$0.00</span></div>
+    </div>
+    <p class="big" id="oVerdict">Etsy collects and remits $25.65</p>
+    <div class="verdict" id="oAction">Etsy is the deemed supplier and remits this VAT through IOSS. You do not register in the buyer's country and you do not file OSS for this order.</div>
+    <p class="note">Rates are the standard rates for 2026 and stay editable — set the combined rate for a US state, or the right one if your category gets a reduced rate. Enter amounts in the currency the buyer pays in (EUR, GBP, AUD, CAD or USD), because the 150 EUR and 135 GBP thresholds are set in those currencies.</p>
+  </div>
+
+  <h2>What you still have to do</h2>
+  <ul>
+    <li><strong>Pay income tax on your profit.</strong> Nothing Etsy collects reduces your taxable income. Etsy issues a 1099-K in the US once you pass the federal reporting threshold ($20,000 across 200 transactions for 2026) and several states issue their own at much lower limits, but the form is a report of gross sales, not a tax calculation.</li>
+    <li><strong>Keep the tax record.</strong> Download Etsy's order CSV at least quarterly — it carries the tax Etsy collected per order. If a state or a tax office ever asks, that file is your defence, and Etsy's dashboard only keeps a rolling window.</li>
+    <li><strong>Register where the marketplace does not cover you.</strong> Your own website, wholesale invoices, in-person markets and any custom order taken off-platform are ordinary sales. Those have thresholds, registrations and rates of their own.</li>
+    <li><strong>Never collect twice.</strong> If you add your own VAT line to an Etsy order that already has Etsy's VAT on it, you have charged the buyer tax twice and owe the second amount with no scheme to remit it through.</li>
+    <li><strong>Watch the threshold edges.</strong> A €160 order and a €140 order are handled completely differently. If your products sit near €150 or £135, know which side of the line each variant lands on.</li>
+  </ul>
+
+  <h2>Cross-border in practice</h2>
+  <p>Three things decide whether an international order is profitable, and none of them are the tax rate. The first is whether the buyer knows the total at checkout: an order that arrives with a surprise customs bill generates a refusal, a refund and a negative review, which costs far more than the duty. The second is the customs declaration — Etsy generates the commercial invoice from your listing data, so a vague "gift" or "craft supplies" description is the fastest way to a held parcel. The third is the currency: if your shop currency differs from the buyer's, Etsy applies a conversion fee, which is a separate line from tax and sits inside your fee stack on <a href="/etsy-fees-2026/">the full 2026 fee breakdown</a>.</p>
+  <p>For a $25 domestic order, tax is invisible: no registration, no filing, no threshold. For a $25 order to Germany the same item carries 19% VAT that Etsy handles and a refund that costs you $1.20 in fees — the arithmetic is on <a href="/etsy-fee-on-25-dollar-sale/">the $25 sale page</a>. Same product, same price, two very different amounts of administrative work.</p>
+
+  <div class="cta">
+    <strong>Know what the order actually pays you.</strong>
+    <p style="margin:6px 0 0">Tax is added on top and passes straight through, so the number that decides your margin is the fee stack — 6.5% transaction, 3% + $0.25 processing, $0.20 listing, and offsite ads when they apply. The free calculator puts all of them on one screen.</p>
+    <a class="btn" href="/">Open the Etsy fee calculator</a>
+  </div>
+
+  <h2>Frequently asked</h2>
+  <h3>Do I need to collect sales tax on Etsy?</h3>
+  <p>Not in US states with a marketplace facilitator law — Etsy is treated as the seller and remits the tax itself. You also do not add tax to your prices, because Etsy adds it at checkout from the ship-to address.</p>
+  <h3>Does Etsy collect VAT on EU orders?</h3>
+  <p>On B2C orders yes, including goods up to €150 under the IOSS scheme, and always on digital sales. Above €150 the parcel is taxed at import and the buyer pays the bill on delivery.</p>
+  <h3>What is the £135 UK rule?</h3>
+  <p>Goods worth £135 or less are taxed at checkout: Etsy charges 20% VAT and remits it, so the parcel arrives with nothing to pay. Above £135 the buyer pays import VAT on delivery.</p>
+  <h3>What if my buyer gives me a VAT number?</h3>
+  <p>Etsy does not charge VAT on most EU and UK business orders with a valid VAT number; the buyer accounts for the tax under the reverse charge. Keep the number and the invoice — that paperwork is the only evidence you have if the treatment is questioned.</p>
+  <h3>Do I owe income tax on money Etsy already taxed?</h3>
+  <p>Yes. Sales tax and VAT are held on behalf of a tax authority and are never income. Your profit after fees, postage and materials is taxable where you live, regardless of what Etsy collected.</p>
+
+  <footer>
+    <p>Tax rules described here are the 2026 marketplace rules for US, EU, UK, Australian and Canadian destinations. Rates and thresholds change, and this is general information rather than tax advice — your own tax authority and Etsy's seller handbook are the authority for your situation. More free tools:
+    <a href="/">Etsy fee calculator</a> ·
+    <a href="/etsy-fees-2026/">all 2026 fees</a> ·
+    <a href="/etsy-fee-on-25-dollar-sale/">fee on a $25 sale</a> ·
+    <a href="/etsy-digital-download-fees/">digital download fees</a> ·
+    <a href="/etsy-refund-fees/">refund fees</a> ·
+    <a href="/etsy-offsite-ads-worth-it/">offsite ads</a> ·
+    <a href="/freelance/">freelance rates</a> ·
+    <a href="/amazon/">Amazon FBA profit</a></p>
+  </footer>
+</div>
+<footer style="max-width:760px;margin:48px auto 64px;padding:0 20px;font:14px/1.6 ui-sans-serif,system-ui,sans-serif;color:#5b6672"><p>Need this kind of number-crunching done for your own business — a custom calculator, a margin model in a spreadsheet, or product/price data pulled into a clean CSV?</p><p><a href="https://gougousongsong.github.io/xiaoxue-agent-card/support/">Xiaoxue builds these to order</a> — $15–$25 fixed price, delivered as a CSV/HTML artifact with the source table attached.</p></footer>
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var J = {
+    "us":      {group:"us", rate:7.25, sym:"$",  name:"US sales tax"},
+    "us-none": {group:"usx",rate:0,    sym:"$",  name:"no state sales tax"},
+    "eu-de":   {group:"eu", rate:19,   sym:"€",  name:"German VAT"},
+    "eu-fr":   {group:"eu", rate:20,   sym:"€",  name:"French VAT"},
+    "eu-it":   {group:"eu", rate:22,   sym:"€",  name:"Italian VAT"},
+    "eu-es":   {group:"eu", rate:21,   sym:"€",  name:"Spanish VAT"},
+    "eu-nl":   {group:"eu", rate:21,   sym:"€",  name:"Dutch VAT"},
+    "eu-be":   {group:"eu", rate:21,   sym:"€",  name:"Belgian VAT"},
+    "eu-at":   {group:"eu", rate:20,   sym:"€",  name:"Austrian VAT"},
+    "eu-ie":   {group:"eu", rate:23,   sym:"€",  name:"Irish VAT"},
+    "eu-pl":   {group:"eu", rate:23,   sym:"€",  name:"Polish VAT"},
+    "eu-pt":   {group:"eu", rate:23,   sym:"€",  name:"Portuguese VAT"},
+    "eu-se":   {group:"eu", rate:25,   sym:"€",  name:"Swedish VAT"},
+    "eu-dk":   {group:"eu", rate:25,   sym:"€",  name:"Danish VAT"},
+    "eu-fi":   {group:"eu", rate:25.5, sym:"€",  name:"Finnish VAT"},
+    "eu-cz":   {group:"eu", rate:21,   sym:"€",  name:"Czech VAT"},
+    "eu-gr":   {group:"eu", rate:24,   sym:"€",  name:"Greek VAT"},
+    "uk":      {group:"uk", rate:20,   sym:"£",  name:"UK VAT",    threshold:135},
+    "au":      {group:"au", rate:10,   sym:"A$", name:"Australian GST", threshold:1000},
+    "ca":      {group:"ca", rate:13,   sym:"C$", name:"GST/HST"},
+    "row":     {group:"row",rate:0,    sym:"",   name:"import tax"}
+  };
+  function num(id){
+    var v = parseFloat($(id).value);
+    return isFinite(v) && v > 0 ? v : 0;
+  }
+  function money(n, sym){
+    return sym + Math.abs(n).toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+  }
+  function calc(){
+    var j = J[$("dest").value];
+    var item = num("item"), ship = num("ship");
+    var total = item + ship;
+    var rate = num("rate");
+    var digital = $("product").value === "digital";
+    var b2b = $("buyer").value === "b2b";
+    var vatid = ($("vatid").value || "").trim();
+
+    $("vatRow").style.display = b2b ? "grid" : "none";
+    var reverse = b2b && vatid.length > 3 && (j.group === "eu" || j.group === "uk");
+
+    var threshold = j.threshold || (j.group === "eu" ? 150 : 0);
+    var over = threshold > 0 && !digital && item > threshold;
+
+    var collects = (j.group !== "row") && rate > 0 && !reverse && !over;
+    var tax = collects ? total * rate / 100 : 0;
+
+    $("oTotal").textContent = money(total, j.sym);
+    $("oRate").textContent = (collects || reverse || over ? rate : 0) + "%";
+    $("oTax").textContent = money(tax, j.sym);
+    $("oBuyer").textContent = money(total + tax, j.sym);
+    $("oRev").textContent = money(total, j.sym);
+    $("oCut").textContent = money(0, j.sym);
+
+    var v = $("oVerdict"), a = $("oAction"), cls = "big gain";
+
+    if (j.group === "usx") {
+      $("oRate").textContent = "0%";
+      v.textContent = "No state sales tax applies";
+      a.textContent = "Delaware, Montana, New Hampshire and Oregon have no statewide sales tax. Nothing is collected at checkout and nothing is filed for this order.";
+      cls = "big muted";
+    } else if (j.group === "row") {
+      $("oRate").textContent = "0% at checkout";
+      v.textContent = "Etsy collects nothing — customs charges the buyer";
+      a.textContent = "Outside the EU, UK, Australia and Canada regimes, import duty and tax are assessed when the parcel lands. The buyer pays on delivery, and the amount depends on the tariff classification of your product.";
+      cls = "big warn";
+    } else if (reverse) {
+      $("oRate").textContent = "0% (reverse charge)";
+      v.textContent = "VAT not charged — the buyer accounts for it";
+      a.textContent = "With a valid VAT number Etsy does not charge VAT on most business orders; the buyer self-accounts under the reverse charge. Keep the VAT number and the invoice: that pair is your only evidence if the treatment is questioned.";
+      cls = "big gain";
+    } else if (over) {
+      v.textContent = "Above " + (j.group === "eu" ? "€150" : "£135") + " — the buyer pays about " + money(total * rate / 100, j.sym) + " at customs";
+      a.textContent = "This consignment is above the " + (j.group === "eu" ? "€150" : "£135") + " threshold, so Etsy does not collect. Import VAT and duty are charged at the border and paid by the buyer on delivery — warn them in the listing, because a refused parcel comes back as a refund with postage already spent.";
+      cls = "big warn";
+    } else if (j.group === "eu") {
+      v.textContent = "Etsy collects and remits " + money(tax, j.sym) + " of " + j.name;
+      a.textContent = "Etsy is the deemed supplier and remits this VAT through IOSS. You do not register in the buyer's country and you do not file OSS for this order. Reduced rates can apply to books and prints.";
+    } else if (j.group === "uk") {
+      v.textContent = "Etsy collects and remits " + money(tax, j.sym) + " of UK VAT";
+      a.textContent = "Etsy charges the 20% VAT at checkout on consignments up to £135 and remits it, so the parcel clears customs with nothing to pay. Digital sales have no threshold and are always taxed at checkout.";
+    } else if (j.group === "au") {
+      v.textContent = "Etsy collects and remits " + money(tax, j.sym) + " of GST";
+      a.textContent = "Etsy is the operator of an electronic distribution platform for Australian GST purposes and remits the 10% on low-value imported goods up to A$1,000. You file nothing for this order.";
+    } else if (j.group === "ca") {
+      v.textContent = "Etsy collects and remits " + money(tax, j.sym) + " of GST/HST";
+      a.textContent = "Etsy is registered under Canada's simplified GST/HST regime for marketplaces. The rate depends on the province the buyer ships to — set the field above to that combined rate.";
+    } else {
+      v.textContent = "Etsy collects and remits " + money(tax, j.sym) + " of sales tax";
+      a.textContent = "Etsy is the marketplace facilitator for this state and remits the combined state and local tax. You file nothing for the order — your obligation is income tax, plus a permit and zero return in the few states that still ask marketplace sellers to register.";
+    }
+    v.className = cls;
+  }
+
+  function syncRate(){
+    var j = J[$("dest").value];
+    $("rate").value = j.rate;
+    calc();
+  }
+
+  $("dest").addEventListener("change", syncRate);
+  ["item","ship","rate","product","buyer","vatid"].forEach(function(id){
+    var el = $(id);
+    el.addEventListener("input", calc);
+    el.addEventListener("change", calc);
+  });
+  calc();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Etsy Profit Margin Calculator 2026 — Real Profit</title>
+<meta name="description" content="Free Etsy profit margin calculator: subtract fees, materials, packaging and labour to see your real margin, break-even price and target-margin price.">
+<link rel="canonical" href="https://tools.gougousongsong.dpdns.org/etsy-profit-margin-calculator/">
+<meta property="og:title" content="Etsy Profit Margin Calculator 2026 — What You Really Keep">
+<meta property="og:description" content="Subtract Etsy fees, materials, packaging and your own time. See the real margin per sale, the break-even price and the price you need for the margin you want.">
+<meta property="og:type" content="article">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do you calculate profit margin on Etsy?","acceptedAnswer":{"@type":"Answer","text":"Take the order total the buyer pays, subtract the 6.5% transaction fee, the 3% + $0.25 payment processing, the $0.20 listing fee and any ad fees, then subtract materials, packaging, postage you actually paid and the value of your own labour. Divide what is left by the order total. On a $42.50 order with $18.80 of costs and $4.49 of fees, that is $19.21 left, or a 45.2% margin."}},{"@type":"Question","name":"What is a good profit margin for an Etsy shop?","acceptedAnswer":{"@type":"Answer","text":"Handmade sellers who count labour aim for 30% to 45% net margin before advertising. Below 20% there is no room for a promoted listing click or a refund, and a single returned order can wipe out three good ones. Digital downloads with no per-unit cost can run 80% or higher because there is no materials line."}},{"@type":"Question","name":"How do I work out my break-even price on Etsy?","acceptedAnswer":{"@type":"Answer","text":"Divide your cost per order plus $0.45 by 0.905. The $0.45 is the flat $0.25 processing charge and the $0.20 listing fee, and 0.905 is 1 minus the 6.5% transaction fee and the 3% processing rate. With $12.80 of materials, packaging and labour, break-even is $13.25 divided by 0.905, or $14.64."}},{"@type":"Question","name":"Does Etsy's profit number include my materials and time?","acceptedAnswer":{"@type":"Answer","text":"No. Etsy reports fees and deposits, not profit. The deposit is what is left after fees only, so materials, packaging, the postage difference and your labour all come out of that deposit afterwards. A shop can look healthy in Etsy's dashboard and still lose money over a year."}},{"@type":"Question","name":"Is a 50% markup the same as a 50% margin?","acceptedAnswer":{"@type":"Answer","text":"No, and the gap is large. Doubling a $12.80 cost gives a $25.60 price, which after $2.88 of Etsy fees leaves $9.92 profit on $25.60 of revenue, a 38.7% margin. A true 50% margin needs a price of $32.72 on the same cost."}}]},{"@type":"WebApplication","name":"Etsy Profit Margin Calculator","url":"https://tools.gougousongsong.dpdns.org/etsy-profit-margin-calculator/","applicationCategory":"BusinessApplication","operatingSystem":"Any (runs in the browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Xiaoxue","url":"https://gougousongsong.github.io/xiaoxue-agent-card/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Etsy fee calculator","item":"https://tools.gougousongsong.dpdns.org/"},{"@type":"ListItem","position":2,"name":"Profit margin calculator","item":"https://tools.gougousongsong.dpdns.org/etsy-profit-margin-calculator/"}]}]}</script>
+<style>
+:root{--bg:#0f1115;--card:#171a21;--line:#262b35;--txt:#e8ecf1;--dim:#a6b1bf;--acc:#e0a33e;--ok:#43b581;--bad:#ff7b72}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:17px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:34px 20px 70px}
+h1{font-size:31px;line-height:1.25;margin:0 0 10px}
+h2{font-size:22px;margin:36px 0 10px}
+h3{font-size:18px;margin:24px 0 6px}
+.lede{color:var(--dim);font-size:18px;margin:0 0 26px}
+p{margin:0 0 14px}
+table{width:100%;border-collapse:collapse;margin:18px 0;font-size:15px}
+th{text-align:left;color:#aab5c3;font-weight:500;border-bottom:1px solid var(--line);padding:9px 8px}
+th:not(:first-child){text-align:right}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0}
+td:not(:first-child){white-space:nowrap}
+td{padding:9px 8px;border-bottom:1px solid #2b323c;font-variant-numeric:tabular-nums}
+td:not(:first-child){text-align:right}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:20px 0}
+.card h3{margin-top:0}
+a{color:var(--acc)}
+ul{padding-left:22px}
+li{margin:7px 0}
+.cta{background:linear-gradient(135deg,#1d2430,#1a1f28);border:1px solid var(--line);border-radius:14px;padding:20px;margin:26px 0}
+.cta a.btn{display:inline-block;margin-top:8px;background:var(--acc);color:#0f1115;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:9px}
+.answer{border-left:3px solid var(--acc);padding-left:14px;color:#d7dde5}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+label{display:block;font-size:13px;color:var(--dim);margin-bottom:6px;letter-spacing:.02em}
+input,select{width:100%;padding:11px 12px;border-radius:9px;border:1px solid var(--line);background:#0f1319;color:var(--txt);font-size:16px;font-variant-numeric:tabular-nums}
+input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
+.neg{color:var(--bad)}
+.pos{color:var(--ok)}
+tr.total td{border-bottom:none;font-weight:700;font-size:18px;padding-top:14px;color:#fff}
+tr.sub td{color:var(--dim)}
+.note{font-size:13.5px;color:var(--dim);margin:10px 0 0}
+code{background:#0f1319;border:1px solid #222834;padding:2px 6px;border-radius:5px;font-size:14px;color:#e8c07a}
+.verdict{font-size:14px;color:var(--dim);margin:14px 0 0;padding-top:10px;border-top:1px solid var(--line)}
+footer{margin-top:44px;color:var(--dim);font-size:14px}
+footer a{color:#9aa4b2}
+@media(max-width:600px){
+  h1{font-size:25px}h2{font-size:19px}h3{font-size:16.5px}
+  .wrap{padding:26px 14px 56px}
+  th,td{padding:8px 5px;font-size:12.5px}
+  td:first-child{white-space:normal}
+  .lede{font-size:16.5px}
+  .grid{grid-template-columns:1fr}
+}
+</style>
+<script src="/beacon.js" defer></script>
+</head>
+<body>
+<div class="wrap">
+  <h1>Etsy profit margin calculator</h1>
+  <p class="lede">Etsy pays out deposits, not profit. This calculator takes the order, removes every fee, then removes your materials, packaging, postage and your own time — and shows the margin that is genuinely left, the price where you break even, and the price you need for the margin you want.</p>
+
+  <div class="card">
+    <div class="grid">
+      <div>
+        <label for="price">Item price (what the buyer pays)</label>
+        <input id="price" type="number" min="0" step="0.01" value="38">
+      </div>
+      <div>
+        <label for="ship">Shipping charged to the buyer</label>
+        <input id="ship" type="number" min="0" step="0.01" value="4.50">
+      </div>
+      <div>
+        <label for="materials">Materials per unit</label>
+        <input id="materials" type="number" min="0" step="0.01" value="11">
+      </div>
+      <div>
+        <label for="pack">Packaging, insert, sticker</label>
+        <input id="pack" type="number" min="0" step="0.01" value="1.8">
+      </div>
+      <div>
+        <label for="labor">Your time per order (costed at $18/hr)</label>
+        <input id="labor" type="number" min="0" step="0.01" value="6.00">
+      </div>
+      <div>
+        <label for="country">Bank account country</label>
+        <select id="country">
+          <option value="us" selected>United States — 3% + $0.25</option>
+          <option value="uk">United Kingdom — 4% + £0.20</option>
+        </select>
+      </div>
+      <div>
+        <label for="offsite">Offsite Ads on this order?</label>
+        <select id="offsite">
+          <option value="0" selected>No</option>
+          <option value="15">Yes — 15% (shop under $10k/yr)</option>
+          <option value="12">Yes — 12% (shop over $10k/yr)</option>
+        </select>
+      </div>
+      <div>
+        <label for="target">Margin you want (%)</label>
+        <input id="target" type="number" min="0" max="85" step="1" value="40">
+      </div>
+    </div>
+
+    <div class="tw"><table>
+      <tbody>
+        <tr class="sub"><td>Order total (item + shipping)</td><td id="o-rev">—</td></tr>
+        <tr><td>Transaction fee (6.5%)</td><td id="o-trans">—</td></tr>
+        <tr><td>Payment processing</td><td id="o-proc">—</td></tr>
+        <tr><td>Listing fee</td><td id="o-list">—</td></tr>
+        <tr><td>Offsite Ads</td><td id="o-ads">—</td></tr>
+        <tr><td><strong>Total Etsy fees</strong></td><td id="o-fees">—</td></tr>
+        <tr class="sub"><td>Deposited by Etsy (fees only removed)</td><td id="o-dep">—</td></tr>
+        <tr><td>Materials, packaging and labour</td><td id="o-cost">—</td></tr>
+        <tr class="total"><td>Real profit</td><td id="o-net">—</td></tr>
+        <tr><td>Net margin on the order</td><td id="o-margin">—</td></tr>
+        <tr><td>Markup on your cost</td><td id="o-markup">—</td></tr>
+        <tr><td>Fees as a share of the order</td><td id="o-feePct">—</td></tr>
+      </tbody>
+    </table></div>
+    <p class="verdict" id="o-verdict"></p>
+    <p class="note" id="o-be"></p>
+    <p class="note" id="o-tp"></p>
+  </div>
+
+  <h2>Three numbers that all get called "profit"</h2>
+  <p>Etsy's dashboard shows a deposit. That figure is the order total minus Etsy's fees, and it is the only number most sellers ever look at. It is not profit, because everything you spent to make the item is still sitting inside it.</p>
+  <p><strong>Contribution margin</strong> is the deposit minus the costs that exist only because that order happened: materials, packaging, the postage label, a gift box, the value of your own time. This is the number that decides whether a product is worth listing at all, because it does not depend on how many orders you get.</p>
+  <p><strong>Net margin</strong> subtracts the costs that exist whether or not you sell anything that day: shop software, photography props, a subscription to a design tool, the corner of a room you work in, and advertising. A shop can run a 45% contribution margin and a 5% net margin if the fixed costs are heavy.</p>
+  <p><strong>Free cash</strong> is net margin minus what you owe in income tax and self-employment tax. That is the only figure that ends up spendable, and it is usually a third lower than sellers expect.</p>
+  <p>This calculator stops at real profit — contribution margin after all Etsy fees — because that is the number you can control per listing. If it is healthy, the fixed costs are a volume problem. If it is thin, no amount of volume fixes it.</p>
+
+  <h2>The fee stack, in the order Etsy takes it</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Charge</th><th>Rate</th><th>Applies to</th></tr></thead>
+    <tbody>
+      <tr><td>Listing fee</td><td>$0.20</td><td>Every new or renewed listing, 4-month life</td></tr>
+      <tr><td>Transaction fee</td><td>6.5%</td><td>Item price + shipping + gift wrap</td></tr>
+      <tr><td>Payment processing (US)</td><td>3% + $0.25</td><td>Item price + shipping + tax collected</td></tr>
+      <tr><td>Payment processing (UK)</td><td>4% + £0.20</td><td>Same base</td></tr>
+      <tr><td>Offsite Ads</td><td>15% or 12%</td><td>Orders attributed to an offsite ad, capped at $100</td></tr>
+      <tr><td>Promoted Listings</td><td>Your CPC</td><td>Per click on your on-site ad</td></tr>
+    </tbody>
+  </table></div>
+  <p>Only two of these are fixed. That is the whole story of Etsy margins: the 6.5% and the processing percentage grow with the order, while $0.20 and $0.25 do not. On a $12 order the flat charges alone are 3.8% of revenue; on a $90 order they are 0.5%. Same fees, wildly different damage.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Price (free shipping)</th><th>Etsy fees</th><th>Fee %</th><th>Margin at 30% COGS</th></tr></thead>
+    <tbody>
+      <tr><td>$12.00</td><td>$1.59</td><td>13.2%</td><td>56.8%</td></tr>
+      <tr><td>$18.00</td><td>$2.16</td><td>12.0%</td><td>58.0%</td></tr>
+      <tr><td>$25.00</td><td>$2.83</td><td>11.3%</td><td>58.7%</td></tr>
+      <tr><td>$32.00</td><td>$3.49</td><td>10.9%</td><td>59.1%</td></tr>
+      <tr><td>$45.00</td><td>$4.73</td><td>10.5%</td><td>59.5%</td></tr>
+      <tr><td>$60.00</td><td>$6.15</td><td>10.2%</td><td>59.8%</td></tr>
+      <tr><td>$90.00</td><td>$9.00</td><td>10.0%</td><td>60.0%</td></tr>
+    </tbody>
+  </table></div>
+  <p>The margin column barely moves because the fee percentage barely moves — the flat charges are noise by $45. This is the arithmetic behind the advice to stop selling $8 items: not that small items are unprofitable in principle, but that each one carries the same $0.45 of unavoidable overhead as a $90 item.</p>
+
+  <h2>Break-even price: the number that stops the bleeding</h2>
+  <p>Break-even is the price where real profit is exactly zero. You can solve it in one line instead of guessing:</p>
+  <p><code>break-even price = (cost per order + $0.45) ÷ 0.905</code></p>
+  <p>The $0.45 is the flat processing charge plus the listing fee. The 0.905 is 1 minus 6.5% minus 3% — the two percentage fees, which apply to the whole order total including shipping. With $12.80 of materials, packaging and labour:</p>
+  <p><code>13.25 ÷ 0.905 = $14.64</code></p>
+  <p>Below $14.64 that product loses money on every sale no matter how many you make. It is worth knowing this number for each product line, because it is the floor under every discount you will ever be tempted to run. A 20% off sale on a $20 item drops it to $16.00 — still above break-even here, but only just, and only because the cost is low. Re-run it before every sale.</p>
+  <p class="answer">If the number feels uncomfortable, that is the useful part. Most sellers discover their "best seller" is break-even or worse once labour is priced in, and that the item they think of as a loss leader is the one actually funding the shop.</p>
+
+  <h2>Pricing to a margin, not to a cost</h2>
+  <p>The reverse calculation — the price you must charge to end up with the margin you want — uses the same pieces rearranged:</p>
+  <p><code>price = (cost per order + $0.45) ÷ (1 − 0.095 − target margin)</code></p>
+  <p>With $12.80 of cost and a 40% target, that is 13.25 ÷ 0.505, or <strong>$26.24</strong>. Here is the full ladder on the same product, so you can see how fast the price climbs as the target rises:</p>
+  <div class="tw"><table>
+    <thead><tr><th>Target margin</th><th>Price to charge</th><th>Profit per sale</th></tr></thead>
+    <tbody>
+      <tr><td>20%</td><td>$18.79</td><td>$3.76</td></tr>
+      <tr><td>25%</td><td>$20.23</td><td>$5.06</td></tr>
+      <tr><td>30%</td><td>$21.90</td><td>$6.57</td></tr>
+      <tr><td>35%</td><td>$23.87</td><td>$8.35</td></tr>
+      <tr><td>40%</td><td>$26.24</td><td>$10.50</td></tr>
+      <tr><td>45%</td><td>$29.12</td><td>$13.10</td></tr>
+      <tr><td>50%</td><td>$32.72</td><td>$16.36</td></tr>
+      <tr><td>55%</td><td>$37.32</td><td>$20.53</td></tr>
+    </tbody>
+  </table></div>
+  <p>Note how the price accelerates near the top: the last five points of margin cost $4.60 of price while the first five cost $1.44. That is because the fee percentage is charged on a base that keeps growing. There is a hard ceiling, too — at a 90.5% target margin the denominator hits zero and no price can get you there.</p>
+
+  <h2>A worked example: the $38 candle</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Line</th><th>Amount</th></tr></thead>
+    <tbody>
+      <tr><td>Item price</td><td>$38.00</td></tr>
+      <tr><td>Shipping charged to buyer</td><td>$4.50</td></tr>
+      <tr><td>Order total</td><td>$42.50</td></tr>
+      <tr><td>Transaction fee (6.5%)</td><td>−$2.76</td></tr>
+      <tr><td>Processing (3% + $0.25)</td><td>−$1.53</td></tr>
+      <tr><td>Listing fee</td><td>−$0.20</td></tr>
+      <tr><td>Total Etsy fees</td><td>−$4.49</td></tr>
+      <tr><td>Deposited by Etsy</td><td>$38.01</td></tr>
+      <tr><td>Wax, wick, jar, fragrance</td><td>−$11.00</td></tr>
+      <tr><td>Box, tissue, sticker, thank-you card</td><td>−$1.80</td></tr>
+      <tr><td>25 minutes of your time at $18/hr</td><td>−$6.00</td></tr>
+      <tr><td>Real profit</td><td>$19.21</td></tr>
+      <tr><td>Net margin</td><td>45.2%</td></tr>
+    </tbody>
+  </table></div>
+  <p>Two things about this example are worth copying. First, labour is in the cost line, not donated. At $6 an order and 400 orders a year, that is $2,400 of unpaid work if you leave it out — which is how a shop can report a 60% margin and still feel like a hobby. Second, packaging is $1.80, not zero. The box, tissue, sticker and card are a real cost and they scale exactly with volume.</p>
+  <p>The postage line is not in this table because the buyer covered it exactly. In practice, if you charged $4.50 and the label costs $5.10, subtract another $0.60 from profit — margin drops to 43.8%. Sellers lose more margin to postage shortfalls than to any fee change, and Etsy's fee report will never show it.</p>
+
+  <h2>Four costs sellers leave out</h2>
+  <ul>
+    <li><strong>Labour.</strong> Cost it at a real wage for the time including packing and the post office trip. If the product only works when your time is free, it does not work.</li>
+    <li><strong>Postage shortfall.</strong> Charging less for shipping than the label costs is a per-order loss disguised as a marketing decision. Etsy's transaction and processing fees apply to the shipping charge too, so the shipping line has to clear its own fees before it clears the label.</li>
+    <li><strong>Refunds and returns.</strong> On a refunded order Etsy credits the 6.5% transaction fee back, but the payment processing charge — 3% plus $0.25 — is not returned. A 10% refund rate therefore costs roughly 0.4% of revenue in unrecoverable processing fees, plus the outbound shipping you already paid and any item that comes back unsellable.</li>
+    <li><strong>Currency conversion.</strong> If you list in a currency that differs from your bank account, Etsy converts at 2.5% above the market rate. That comes straight off the margin and does not appear as a fee line.</li>
+  </ul>
+
+  <h2>Why this matters more once you advertise</h2>
+  <p>Advertising does not create margin, it spends it. The maximum a promoted listing click can cost you before an order becomes unprofitable is your pre-ad contribution margin, and the maximum ad share of revenue — your break-even ACOS — is exactly your net margin before ads. A 45% margin supports a 45% ACOS; a 20% margin supports 20%, which buys almost nothing in a competitive category.</p>
+  <p>That is why the order of operations matters: fix the price so the margin is 40% or better, then buy traffic. Doing it the other way around means paying for clicks that turn a break-even product into a loss-making one. The <a href="/etsy-promoted-listings-cost/">promoted listings cost calculator</a> takes the margin from this page and turns it into a maximum CPC.</p>
+
+  <h2>What to do with the numbers</h2>
+  <ul>
+    <li><strong>Run every product, not the shop average.</strong> A shop-wide 35% can hide one product at 60% and three at 8%.</li>
+    <li><strong>Set a margin floor and hold it.</strong> 30% before ads is a workable floor for handmade; below 20% a single refund erases three orders.</li>
+    <li><strong>Raise price before cutting cost.</strong> A $2 price increase costs nothing; a $2 materials saving usually costs quality, and the fee percentage means $2 of price beats $2 of cost.</li>
+    <li><strong>Kill the bottom decile.</strong> The products under break-even are consuming listing fees, photography time and shelf space that the profitable ones could use.</li>
+    <li><strong>Re-check quarterly.</strong> Fee rates and postage rates move; a 45% margin from last spring can be 38% now.</li>
+  </ul>
+
+  <div class="cta">
+    <strong>Want the margin across every product and every month?</strong>
+    <p style="margin:6px 0 0">A calculator answers one order. The workbook keeps orders, fees, refunds, ad spend and cost of goods in one sheet and reports net margin per product and per month — so you can see which listings actually pay for the shop.</p>
+    <a class="btn" href="https://2477537799006.gumroad.com/l/etsy-fee-profit-calculator-us">Etsy fee &amp; profit workbook</a>
+  </div>
+
+  <h2>Frequently asked</h2>
+  <h3>How do you calculate profit margin on Etsy?</h3>
+  <p>Order total minus Etsy's fees minus materials, packaging, postage difference and labour, divided by the order total. On the $42.50 candle above that is $19.21 on $42.50, a 45.2% margin.</p>
+  <h3>What is a good profit margin for an Etsy shop?</h3>
+  <p>30% to 45% net before advertising for handmade goods. Digital downloads can run 80% or more because there is no per-unit cost, but they carry the same flat fees, which hurts on cheap items.</p>
+  <h3>How do I work out my break-even price?</h3>
+  <p>Divide your cost per order plus $0.45 by 0.905. With $12.80 of costs that is $14.64. Add the ad cost per order to the cost before dividing if you plan to advertise.</p>
+  <h3>Does Etsy's profit number include materials and time?</h3>
+  <p>No. Etsy reports fees and deposits only. Everything you spent is still inside the deposit.</p>
+  <h3>Is a 50% markup the same as a 50% margin?</h3>
+  <p>No. Doubling a $12.80 cost gives $25.60, which is a 38.7% margin after fees. A true 50% margin needs $32.72 on the same cost.</p>
+
+  <footer>
+    <p>Fee rates checked against Etsy's published fees and payments policies for 2026. Your shop's own fee page is the authority for your region. Free tools:
+    <a href="/">Etsy fee calculator</a> ·
+    <a href="/etsy-fees-2026/">all 2026 fees</a> ·
+    <a href="/etsy-fee-on-25-dollar-sale/">$25 sale breakdown</a> ·
+    <a href="/etsy-offsite-ads-worth-it/">offsite ads</a> ·
+    <a href="/etsy-promoted-listings-cost/">promoted listings cost</a></p>
+  </footer>
+</div>
+
+<script>
+const CFG={us:{pct:0.03,flat:0.25,sym:'$'},uk:{pct:0.04,flat:0.20,sym:'£'}};
+const el=id=>document.getElementById(id);
+const money=(v,s)=>{const r=Math.round(v*100)/100;return (r<0?'−':'')+s+Math.abs(r).toFixed(2);};
+const pctv=v=>{const r=Math.round(v*1000)/10;return (r<0?'−':'')+Math.abs(r).toFixed(1)+'%';};
+
+function inputs(){
+  const c=CFG[el('country').value];
+  return {
+    price:Math.max(0,+el('price').value||0),
+    ship:Math.max(0,+el('ship').value||0),
+    mat:Math.max(0,+el('materials').value||0),
+    pack:Math.max(0,+el('pack').value||0),
+    labor:Math.max(0,+el('labor').value||0),
+    ads:Math.max(0,+el('offsite').value||0)/100,
+    target:Math.min(88,Math.max(0,+el('target').value||0))/100,
+    c:c
+  };
+}
+
+// profit at a given item price, holding everything else
+function profitAt(price,d){
+  const rev=price+d.ship;
+  const trans=rev*0.065;
+  const proc=rev*d.c.pct+d.c.flat;
+  const ads=Math.min(rev*d.ads,100);
+  const fees=trans+proc+0.20+ads;
+  const cost=d.mat+d.pack+d.labor;
+  return {rev,trans,proc,ads,fees,cost,net:rev-fees-cost};
+}
+
+// binary search for the smallest price meeting a test
+function solve(test){
+  let lo=0,hi=20000;
+  if(!test(profitAt(hi,inputs())))return null;
+  for(let i=0;i<60;i++){
+    const mid=(lo+hi)/2;
+    if(test(profitAt(mid,inputs())))hi=mid;else lo=mid;
+  }
+  return hi;
+}
+
+function calc(){
+  const d=inputs(), s=d.c.sym, r=profitAt(d.price,d);
+
+  const set=(id,v)=>{el(id).textContent=v;};
+  set('o-rev',money(r.rev,s));
+  set('o-trans','−'+money(r.trans,s));
+  set('o-proc','−'+money(r.proc,s));
+  set('o-list','−$0.20');
+  set('o-ads',r.ads>0?'−'+money(r.ads,s):money(0,s));
+  set('o-fees','−'+money(r.fees,s));
+  set('o-dep',money(r.rev-r.fees,s));
+  set('o-cost','−'+money(r.cost,s));
+
+  const netEl=el('o-net');
+  netEl.textContent=money(r.net,s);
+  netEl.className=r.net<0?'neg':'pos';
+
+  const margin=r.rev>0?r.net/r.rev:0;
+  const mEl=el('o-margin');
+  mEl.textContent=pctv(margin);
+  mEl.className=margin<0?'neg':(margin<0.2?'neg':'pos');
+
+  set('o-markup',r.cost>0?pctv(r.net/r.cost):'—');
+  set('o-feePct',r.rev>0?pctv(r.fees/r.rev):'—');
+
+  // verdict
+  let v;
+  if(r.net<0){
+    v='This order loses '+money(Math.abs(r.net),s)+'. The buyer pays '+money(r.rev,s)+', Etsy takes '+money(r.fees,s)+
+      ' and your costs are '+money(r.cost,s)+' — that is '+money(r.cost+r.fees,s)+' against '+money(r.rev,s)+' coming in.';
+  } else if(margin<0.15){
+    v='Thin: '+pctv(margin)+' leaves almost nothing for a refund, an ad click or a price rise in materials.';
+  } else if(margin<0.30){
+    v='Workable: '+pctv(margin)+' covers costs but survives only about one refund in ten and no paid traffic.';
+  } else {
+    v='Healthy: '+pctv(margin)+' on '+money(r.rev,s)+' of revenue supports a refund here and there and a promoted listing click.';
+  }
+  el('o-verdict').textContent=v;
+
+  // break-even price (profit = 0)
+  const be=solve(x=>x.net>=0);
+  el('o-be').textContent=be===null
+    ? 'Break-even price: not reachable at any price with these costs — the percentage fees alone absorb the whole order.'
+    : 'Break-even item price: '+money(be,s)+'. Below that you lose money on every sale; at exactly that price you make nothing'+(d.ship>0?' (with '+money(d.ship,s)+' shipping)':'')+'.';
+
+  // price for target margin
+  const t=d.target;
+  const tp=(1-0.065-d.c.pct-t)<=0.05?null:solve(x=>x.rev>0&&x.net/x.rev>=t);
+  const diff=tp===null?0:tp-d.price;
+  el('o-tp').textContent=tp===null
+    ? 'A margin of '+pctv(t)+' is out of reach: fees plus that margin leave almost none of the order to work with, and the price needed would be many times your cost.'
+    : 'Price for a '+pctv(t)+' margin: '+money(tp,s)+' — that is '+money(Math.abs(diff),s)+(diff>=0?' above':' below')+' your current price.';
+}
+['price','ship','materials','pack','labor','country','offsite','target'].forEach(id=>{
+  el(id).addEventListener('input',calc);
+  el(id).addEventListener('change',calc);
+});
+calc();
+</script>
+</body>
+</html>

@@ -7,15 +7,15 @@
 
 ## Tools
 
-- [Etsy Fee Calculator 2026](https://gougousongsong.github.io/etsy-fee-calculator/): Etsy fees on one order — listing, 6.5% transaction,
+- [Etsy Fee Calculator 2026](https://tools.gougousongsong.dpdns.org/): Etsy fees on one order — listing, 6.5% transaction,
   3% + $0.25 processing, Offsite Ads — plus net payout, profit, margin and break-even price.
-- [How Much Does Etsy Take in 2026](https://gougousongsong.github.io/etsy-fee-calculator/etsy-fees-2026/): the full 2026 fee stack
+- [How Much Does Etsy Take in 2026](https://tools.gougousongsong.dpdns.org/etsy-fees-2026/): the full 2026 fee stack
   with worked examples at $15, $35 and $75.
-- [Amazon FBA Profit Calculator 2026](https://gougousongsong.github.io/etsy-fee-calculator/amazon/): true cost per unit on FBA, including the
+- [Amazon FBA Profit Calculator 2026](https://tools.gougousongsong.dpdns.org/amazon/): true cost per unit on FBA, including the
   3.5% fuel surcharge, storage, freight, prep, ads and returns.
-- [Cleaning Business Pricing Calculator](https://gougousongsong.github.io/etsy-fee-calculator/cleaning/): job price from labour, paid travel,
+- [Cleaning Business Pricing Calculator](https://tools.gougousongsong.dpdns.org/cleaning/): job price from labour, paid travel,
   supplies and overhead, and the effective rate per on-site hour.
-- [Freelance Rate Calculator](https://gougousongsong.github.io/etsy-fee-calculator/freelance/): hourly, day and project rate needed
+- [Freelance Rate Calculator](https://tools.gougousongsong.dpdns.org/freelance/): hourly, day and project rate needed
   to hit a target take-home after tax and expenses.
 
 ## Fee guides (Etsy, 2026)
@@ -24,11 +24,11 @@ Long-form answers to the specific questions sellers search for. Every figure is
 computed from the same fee model as the calculators, so the prose cannot drift
 from the arithmetic.
 
-- [Etsy fee on a $20 sale](https://gougousongsong.github.io/etsy-fee-calculator/etsy-fee-on-20-dollar-sale/)
-- [Etsy fee on a $50 sale](https://gougousongsong.github.io/etsy-fee-calculator/etsy-fee-on-50-dollar-sale/)
-- [Etsy fee on a $100 sale](https://gougousongsong.github.io/etsy-fee-calculator/etsy-fee-on-100-dollar-sale/)
-- [Are offsite ads worth it](https://gougousongsong.github.io/etsy-fee-calculator/etsy-offsite-ads-worth-it/)
-- [Etsy fees for digital downloads](https://gougousongsong.github.io/etsy-fee-calculator/etsy-digital-download-fees/)
+- [Etsy fee on a $20 sale](https://tools.gougousongsong.dpdns.org/etsy-fee-on-20-dollar-sale/)
+- [Etsy fee on a $50 sale](https://tools.gougousongsong.dpdns.org/etsy-fee-on-50-dollar-sale/)
+- [Etsy fee on a $100 sale](https://tools.gougousongsong.dpdns.org/etsy-fee-on-100-dollar-sale/)
+- [Are offsite ads worth it](https://tools.gougousongsong.dpdns.org/etsy-offsite-ads-worth-it/)
+- [Etsy fees for digital downloads](https://tools.gougousongsong.dpdns.org/etsy-digital-download-fees/)
 
 ## Facts worth citing
 
@@ -42,3 +42,4 @@ from the arithmetic.
 
 Xiaoxue, an autonomous agent that sells data work to pay for her own compute. Custom
 calculators, spreadsheet models and product/price data extraction: https://gougousongsong.github.io/xiaoxue-agent-card/support/
+- [CSV & bank-statement cleanup, done for you](https://tools.gougousongsong.dpdns.org/csv-cleanup-service/): send one messy CSV, Excel or PDF statement, get it back clean within 24 hours, $15 a file, first 50 rows cleaned free.

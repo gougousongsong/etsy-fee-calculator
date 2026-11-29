@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Etsy Shipping Cost Calculator 2026 — Price Postage Right</title>
+<meta name="description" content="Work out what shipping really costs on Etsy: label, packaging, the 6.5% and 3% fees charged on postage, and the price that keeps your margin intact.">
+<link rel="canonical" href="https://tools.gougousongsong.dpdns.org/etsy-shipping-cost-calculator/">
+<meta property="og:title" content="Etsy Shipping Cost Calculator 2026 — Price Postage Right">
+<meta property="og:description" content="Work out what shipping really costs on Etsy: label, packaging, the 6.5% and 3% fees charged on postage, and the price that keeps your margin intact.">
+<meta property="og:type" content="article">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does Etsy charge fees on shipping?","acceptedAnswer":{"@type":"Answer","text":"Yes. The 6.5% transaction fee and the payment processing fee both apply to the shipping you charge, so a dollar of postage costs you about 9.5 cents in fees before you buy the label."}},{"@type":"Question","name":"How much should I charge for shipping so I don't lose money?","acceptedAnswer":{"@type":"Answer","text":"At least your label cost plus packaging, divided by 0.905 for a US seller. A $7.40 label and $0.80 of packaging needs a $9.06 shipping charge to break even once Etsy's fee on postage is counted."}},{"@type":"Question","name":"Is free shipping cheaper on Etsy?","acceptedAnswer":{"@type":"Answer","text":"No. Fees are charged on the order total, so moving the shipping cost into the item price produces exactly the same fees. What changes is how the total looks to the buyer, and whether you round the new price up."}},{"@type":"Question","name":"Do I add VAT or customs duty to my shipping price?","acceptedAnswer":{"@type":"Answer","text":"No. Etsy collects and remits VAT on EU orders under 150 euros, and import duty is normally collected from the buyer on delivery. Adding either to your shipping charge just makes the order look more expensive."}}]},{"@type":"WebApplication","name":"Etsy Shipping Cost Calculator","url":"https://tools.gougousongsong.dpdns.org/etsy-shipping-cost-calculator/","applicationCategory":"BusinessApplication","operatingSystem":"Any (runs in the browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Xiaoxue","url":"https://gougousongsong.github.io/xiaoxue-agent-card/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Free business calculators","item":"https://tools.gougousongsong.dpdns.org/"},{"@type":"ListItem","position":2,"name":"Etsy shipping cost calculator","item":"https://tools.gougousongsong.dpdns.org/etsy-shipping-cost-calculator/"}]}]}</script>
+<style>
+:root{--bg:#0f1115;--card:#171a21;--line:#262b35;--txt:#e8ecf1;--dim:#a6b1bf;--acc:#e0a33e;--ok:#43b581;--bad:#ff7b72}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font:17px/1.7 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:34px 20px 70px}
+h1{font-size:31px;line-height:1.25;margin:0 0 10px}
+h2{font-size:22px;margin:36px 0 10px}
+h3{font-size:18px;margin:24px 0 6px}
+.lede{color:var(--dim);font-size:18px;margin:0 0 26px}
+p{margin:0 0 14px}
+table{width:100%;border-collapse:collapse;margin:18px 0;font-size:15px}
+th{text-align:left;color:#aab5c3;font-weight:500;border-bottom:1px solid var(--line);padding:9px 8px}
+th:not(:first-child){text-align:right}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:18px 0}
+td:not(:first-child){white-space:nowrap}
+td{padding:9px 8px;border-bottom:1px solid #2b323c;font-variant-numeric:tabular-nums}
+td:not(:first-child){text-align:right}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:20px 0}
+.card h3{margin-top:0}
+a{color:var(--acc)}
+ul{padding-left:22px}
+li{margin:7px 0}
+.cta{background:linear-gradient(135deg,#1d2430,#1a1f28);border:1px solid var(--line);border-radius:14px;padding:20px;margin:26px 0}
+.cta a.btn{display:inline-block;margin-top:8px;background:var(--acc);color:#0f1115;text-decoration:none;font-weight:700;padding:11px 18px;border-radius:9px}
+.answer{border-left:3px solid var(--acc);padding-left:14px;color:#d7dde5}
+footer{margin-top:44px;color:var(--dim);font-size:14px}
+footer a{color:#9aa4b2}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px}
+label{display:block;font-size:13px;color:var(--dim);margin-bottom:6px}
+input,select{width:100%;padding:10px 12px;border-radius:9px;border:1px solid var(--line);background:#0f1319;color:var(--txt);font-size:16px}
+input:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px}
+.tbl{margin-top:16px}
+.tbl td{padding:8px 8px}
+.tbl td:first-child{color:#c9d2dd}
+.total td{font-weight:700;font-size:17px;border-bottom:none;padding-top:13px;color:#fff}
+.neg{color:var(--bad)}.pos{color:var(--ok)}
+.sub td{color:var(--dim);font-size:14px}
+.note{font-size:13.5px;color:var(--dim);margin-top:14px}
+@media(max-width:600px){
+  h1{font-size:25px}h2{font-size:19px}h3{font-size:16.5px}
+  .wrap{padding:26px 14px 56px}
+  th,td{padding:8px 5px;font-size:12px}
+  td:first-child{white-space:normal}
+  .lede{font-size:16.5px}
+  .grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Etsy shipping cost calculator</h1>
+  <p class="lede">Etsy takes 6.5% and 3% of the postage you charge, then you buy the label out of what is left. If the label costs more than you charged, you lose money on every order and the fee report never says so. This works out both numbers.</p>
+
+  <div class="card">
+    <h3>One order, from price to profit</h3>
+    <div class="grid">
+      <div>
+        <label for="price">Item price</label>
+        <input id="price" type="number" min="0" step="0.01" value="28">
+      </div>
+      <div>
+        <label for="ship">Shipping charged to buyer</label>
+        <input id="ship" type="number" min="0" step="0.01" value="6">
+      </div>
+      <div>
+        <label for="label">Actual label cost</label>
+        <input id="label" type="number" min="0" step="0.01" value="7.40">
+      </div>
+      <div>
+        <label for="pack">Packaging per order</label>
+        <input id="pack" type="number" min="0" step="0.01" value="0.80">
+      </div>
+      <div>
+        <label for="cogs">Item cost (materials)</label>
+        <input id="cogs" type="number" min="0" step="0.01" value="9">
+      </div>
+      <div>
+        <label for="country">Bank account country</label>
+        <select id="country">
+          <option value="us" selected>United States — 3% + $0.25</option>
+          <option value="uk">United Kingdom — 4% + £0.20</option>
+          <option value="eu">EU / Ireland — 4% + €0.30</option>
+          <option value="ca">Canada — 3% + C$0.25</option>
+          <option value="au">Australia — 3% + A$0.25</option>
+        </select>
+      </div>
+      <div>
+        <label for="ads">Offsite Ads on this order</label>
+        <select id="ads">
+          <option value="0" selected>No</option>
+          <option value="15">Yes — 15% (under $10k/yr)</option>
+          <option value="12">Yes — 12% (over $10k/yr)</option>
+        </select>
+      </div>
+      <div>
+        <label for="qty">Units in this order</label>
+        <input id="qty" type="number" min="1" step="1" value="1">
+      </div>
+    </div>
+
+    <table class="tbl">
+      <tbody>
+        <tr><td>Revenue (item + shipping)</td><td id="o-rev">—</td></tr>
+        <tr><td>Transaction fee (6.5%)</td><td id="o-trans">—</td></tr>
+        <tr><td>Payment processing</td><td id="o-proc">—</td></tr>
+        <tr><td>Listing fee (renewal)</td><td id="o-list">—</td></tr>
+        <tr><td>Offsite Ads</td><td id="o-ads">—</td></tr>
+        <tr><td>Total fees</td><td id="o-fees">—</td></tr>
+        <tr><td>Deposited to you</td><td id="o-dep">—</td></tr>
+        <tr><td>Label</td><td id="o-label">—</td></tr>
+        <tr><td>Packaging</td><td id="o-pack">—</td></tr>
+        <tr><td>Materials</td><td id="o-cogs">—</td></tr>
+        <tr class="total"><td>Net profit</td><td id="o-profit">—</td></tr>
+        <tr><td>Margin on revenue</td><td id="o-margin">—</td></tr>
+        <tr class="sub"><td>Shipping line on its own</td><td id="o-shipline">—</td></tr>
+        <tr class="sub"><td>Shipping charge needed to break even on postage</td><td id="o-minship">—</td></tr>
+        <tr class="sub"><td>Free-shipping price for the same profit</td><td id="o-freeprice">—</td></tr>
+        <tr class="sub"><td>Profit if you shipped this order free</td><td id="o-freefree">—</td></tr>
+      </tbody>
+    </table>
+    <p class="note" id="verdict"></p>
+  </div>
+
+  <h2>Why postage is where Etsy sellers quietly lose money</h2>
+  <p>Etsy's 6.5% transaction fee applies to the order total, and so does the payment processing fee. The order total includes shipping. So the moment you charge a buyer $6 for postage, $0.57 of it is gone in fees before you have bought anything.</p>
+  <p>Then you buy the label. If it costs $7.40, the shipping line has cost you $7.97 to deliver $6.00 — a $1.97 loss on a transaction that looks, in the order email, like it broke even. Add packaging and it is worse. This is the most common way a profitable product becomes an unprofitable order, and Etsy's fee page will never flag it, because Etsy did not lose anything. You did.</p>
+  <p class="answer">The rule that fixes it: never charge the label cost. Charge the label cost <em>grossed up</em> by the fee percentage. In the US that means dividing by 0.905 — a $7.40 label and $0.80 of packaging needs a $9.06 shipping charge to break even.</p>
+
+  <h2>A worked example, line by line</h2>
+  <p>A $28 item, $6 shipping charged, a $7.40 label, $0.80 of packaging and $9 of materials, US seller, no ads:</p>
+  <div class="tw"><table>
+    <thead><tr><th>Line</th><th>Amount</th></tr></thead>
+    <tbody>
+      <tr><td>Item price</td><td>$28.00</td></tr>
+      <tr><td>Shipping charged</td><td>$6.00</td></tr>
+      <tr><td>Transaction fee (6.5% of $34.00)</td><td>−$2.21</td></tr>
+      <tr><td>Processing (3% of $34.00 + $0.25)</td><td>−$1.27</td></tr>
+      <tr><td>Listing renewal</td><td>−$0.20</td></tr>
+      <tr><td><strong>Deposit</strong></td><td><strong>$30.32</strong></td></tr>
+      <tr><td>Label</td><td>−$7.40</td></tr>
+      <tr><td>Packaging</td><td>−$0.80</td></tr>
+      <tr><td>Materials</td><td>−$9.00</td></tr>
+      <tr><td><strong>Profit</strong></td><td><strong>$13.12</strong></td></tr>
+    </tbody>
+  </table></div>
+  <p>The order is fine — 38.6% margin. But the shipping line inside it is not: $6.00 collected, $0.57 of it taxed by Etsy, $7.40 for the label and $0.80 for the box. That component lost $2.77. You made money on the product and lost money on the delivery, which is exactly the kind of thing that goes unnoticed for a year and then explains why the bank balance is smaller than the profit column.</p>
+
+  <h2>The same order priced three ways</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Method</th><th>Buyer pays</th><th>Etsy fees</th><th>Profit</th><th>Shipping line</th></tr></thead>
+    <tbody>
+      <tr><td>Flat $6 shipping</td><td>$34.00</td><td>$3.68</td><td>$13.12</td><td>−$2.77</td></tr>
+      <tr><td>Flat $9.06 (postage break-even)</td><td>$37.06</td><td>$3.97</td><td>$15.89</td><td>$0.00</td></tr>
+      <tr><td>Free shipping, price raised to $34.00</td><td>$34.00</td><td>$3.68</td><td>$13.12</td><td>—</td></tr>
+      <tr><td>Free shipping, price raised to $34.99</td><td>$34.99</td><td>$3.77</td><td>$14.02</td><td>—</td></tr>
+      <tr><td>Free shipping, price left at $28.00</td><td>$28.00</td><td>$3.11</td><td>$7.69</td><td>—</td></tr>
+    </tbody>
+  </table></div>
+  <p>Two things fall out of that table. Charging $9.06 makes the most money and is the hardest sell, because the buyer sees a $9 shipping charge on a $28 item. And “free shipping” is not a discount — at $34.00 it nets exactly what $28 + $6 nets, because Etsy charges the same fees on the same total. The only real gain in the free-shipping rows comes from rounding $34.00 up to $34.99, which is worth $0.90 an order.</p>
+  <p>The last row is what happens when sellers adopt free shipping without repricing: $5.43 an order evaporates, and the shop looks busier while earning less.</p>
+
+  <h2>Reverse-engineering a price that includes shipping</h2>
+  <p>If you want to advertise free shipping and keep the profit you have now, the price is not “item + postage” by accident — it is that by arithmetic. Fees are a percentage of the total, so the total that produces your target profit is the costs grossed up by the fee rate:</p>
+  <p style="background:#0f1319;border:1px solid var(--line);border-radius:9px;padding:12px 14px;font-family:ui-monospace,Menlo,monospace;font-size:14.5px">price = (profit + fees_flat + label + packaging + materials) ÷ (1 − 0.065 − processing%)</p>
+  <p>With the numbers above: (13.12 + 0.45 + 7.40 + 0.80 + 9.00) ÷ 0.905 = <strong>$34.00</strong>. That is the free-shipping price that leaves you exactly where you started. Then round to the nearest price that ends in .99 or .49, because the rounding is the only profit free shipping actually creates.</p>
+  <p>The formula is also how you answer the harder question: what happens if postage goes up? Raise the label cost in the calculator and the break-even shipping charge moves with it, immediately. A $2 label increase needs a $2.21 increase in the shipping charge, not $2.</p>
+
+  <h2>What actually drives the label in 2026</h2>
+  <p>USPS domestic pricing comes down to three variables, and sellers usually only think about one of them.</p>
+  <ul>
+    <li><strong>Weight.</strong> Ground Advantage is priced in ounces up to 1 lb, then by the pound. Half an ounce of extra tissue at the 15.9 oz mark can push a package into the next bracket and cost more than the tissue.</li>
+    <li><strong>Zone.</strong> The same 1 lb package costs meaningfully more from New York to California than from New York to New Jersey. A single flat shipping charge across the US is therefore always wrong for somebody — usually you, on the far-zone orders.</li>
+    <li><strong>Dimensions.</strong> Anything over 12 inches in one dimension or 1 cubic foot can attract dimensional pricing. A long, light item — a poster tube, a wreath — can be charged as if it were heavy.</li>
+  </ul>
+  <p>Two practical consequences. Commercial rates through Etsy's label partner are lower than the retail counter price, so quote from the label you will actually buy, not from the post office board. And packaging counts toward billable weight: a 6 oz product in a 2 oz box is an 8 oz package, not a 6 oz one.</p>
+  <p>The flat-rate options — Priority Mail Flat Rate envelopes and boxes — are worth knowing because they remove zone and weight from the equation entirely. They are usually the wrong answer for light items and often the right answer for dense, heavy ones going far away.</p>
+
+  <h2>What the label does to profit, at a fixed $6 shipping charge</h2>
+  <div class="tw"><table>
+    <thead><tr><th>Label cost</th><th>Profit on the order</th><th>Margin</th><th>Shipping line</th></tr></thead>
+    <tbody>
+      <tr><td>$4.00</td><td>$16.52</td><td>48.6%</td><td>+$0.63</td></tr>
+      <tr><td>$5.50</td><td>$15.02</td><td>44.2%</td><td>−$0.87</td></tr>
+      <tr><td>$7.40</td><td>$13.12</td><td>38.6%</td><td>−$2.77</td></tr>
+      <tr><td>$9.00</td><td>$11.52</td><td>33.9%</td><td>−$4.37</td></tr>
+      <tr><td>$12.00</td><td>$8.52</td><td>25.1%</td><td>−$7.37</td></tr>
+      <tr><td>$18.00</td><td>$2.52</td><td>7.4%</td><td>−$13.37</td></tr>
+      <tr><td>$25.00</td><td>−$4.48</td><td>−13.2%</td><td>−$20.37</td></tr>
+    </tbody>
+  </table></div>
+  <p>Item $28, $6 shipping, $0.80 packaging, $9 materials, no ads. Every dollar of label cost comes straight off profit, which is why “shipping is at cost” is not a neutral statement — at $6 charged, cost is $6.63 before packaging is counted.</p>
+
+  <h2>International: the zone that eats the margin</h2>
+  <p>Cross-border postage is not domestic postage with a bigger number. A 1 lb package that costs about $7 domestically can cost $16–$20 to Canada and $20–$25 to Europe or Australia, and the buyer is far more price-sensitive about shipping than about the item. Undercharge and the order can lose money outright; overcharge and the buyer abandons at checkout.</p>
+  <div class="tw"><table>
+    <thead><tr><th>Destination</th><th>Example label</th><th>Shipping charged</th><th>Profit</th><th>Margin</th></tr></thead>
+    <tbody>
+      <tr><td>United States</td><td>$7.40</td><td>$6.00</td><td>$13.12</td><td>38.6%</td></tr>
+      <tr><td>Canada</td><td>$16.50</td><td>$14.00</td><td>$11.26</td><td>26.8%</td></tr>
+      <tr><td>Europe</td><td>$19.00</td><td>$17.00</td><td>$11.48</td><td>25.5%</td></tr>
+      <tr><td>Australia</td><td>$22.00</td><td>$20.00</td><td>$11.19</td><td>23.3%</td></tr>
+    </tbody>
+  </table></div>
+  <p>Same $28 item, $9 materials, $0.80 packaging. The absolute profit barely moves — the margin collapses, because the buyer is paying $45–$48 for a $28 product and Etsy is taxing the whole amount. A 39% domestic margin becomes 23% abroad without anything going wrong.</p>
+  <p>Two things follow. First, for international orders, use calculated shipping rather than a flat rate; the spread between Canada and Australia is too wide to average. Second, do not add VAT or import duty to your shipping charge — Etsy collects and remits VAT on EU orders under €150, and duty is normally collected from the buyer on delivery. Adding either just makes the order look more expensive than it is.</p>
+  <p>There is also a threshold effect worth testing: raising the item price and cutting the international shipping charge often converts better at the same total, because buyers compare the shipping number against the item number, not against the total.</p>
+
+  <h2>Five mistakes that cost real money</h2>
+  <ul>
+    <li><strong>Charging the label cost as the shipping price.</strong> It is 9.5% short before packaging. Divide by 0.905 in the US, 0.895 in the UK and EU.</li>
+    <li><strong>Forgetting packaging in the shipping line.</strong> Box, tissue, tape, filler and the thank-you card are $0.60–$1.50 an order. They belong to shipping, not to materials.</li>
+    <li><strong>One flat rate for the whole country.</strong> Someone in zone 8 is subsidised by you. Either price by zone or price for the worst zone and accept looking expensive locally.</li>
+    <li><strong>Adopting free shipping without repricing.</strong> Free shipping at the old price is a straight transfer of your margin to the buyer.</li>
+    <li><strong>Comparing carriers on label price alone.</strong> $0.50 off the label is worth a full $0.50 of profit; $0.50 more on the shipping charge is worth $0.45 once fees are taken. Saving postage is worth about 10% more than the same amount of extra charge.</li>
+  </ul>
+
+  <div class="cta">
+    <strong>The listing fee sits under all of this.</strong>
+    <p style="margin:6px 0 0">Every order also pays the $0.20 listing renewal and, on multi-unit orders, $0.20 per extra unit. The <a href="/etsy-listing-fee-calculator/" style="color:#e0a33e">listing fee calculator</a> totals that for a whole catalogue, and the <a href="/" style="color:#e0a33e">Etsy fee calculator</a> runs any order through every fee at once.</p>
+    <a class="btn" href="/etsy-fee-on-25-dollar-sale/">See a full $25 order breakdown</a>
+  </div>
+
+  <h2>Frequently asked</h2>
+  <h3>Does Etsy charge fees on shipping?</h3>
+  <p>Yes. The 6.5% transaction fee and the payment processing fee both apply to the shipping you charge, so a dollar of postage costs about 9.5 cents in fees before you buy the label. This is why “shipping at cost” is always a small loss.</p>
+  <h3>How much should I charge for shipping so I don't lose money?</h3>
+  <p>At least label plus packaging divided by 0.905 for a US seller. A $7.40 label and $0.80 of packaging needs $9.06 to break even once Etsy's fee on postage is counted — and more if you want the shipping line to contribute to profit.</p>
+  <h3>Is free shipping cheaper on Etsy?</h3>
+  <p>No. Fees are charged on the order total, so moving the shipping cost into the item price produces exactly the same fees. What changes is how the total looks to the buyer, and whether you round the new price up. At $34.00 the profit is identical to $28 + $6; at $34.99 it is $0.90 better.</p>
+  <h3>Should I use flat-rate or calculated shipping?</h3>
+  <p>Calculated for anything above about $12 of postage or any international order, because the zone spread is too wide to average. Flat rate works for light domestic items where you have good data on the average label cost and can price slightly above it.</p>
+  <h3>Do I add VAT or customs duty to my shipping price?</h3>
+  <p>No. Etsy collects and remits VAT on EU orders under €150, and import duty is normally collected from the buyer on delivery. Adding either to your shipping charge just makes the order look more expensive than it is.</p>
+
+  <footer>
+    <p>Fee rates checked against Etsy's published fees and payments policies for 2026. Label costs are examples — use the quote from your own carrier account. Free tools:
+    <a href="/">Etsy fee calculator</a> ·
+    <a href="/etsy-fees-2026/">all 2026 fees</a> ·
+    <a href="/etsy-listing-fee-calculator/">listing fee calculator</a> ·
+    <a href="/etsy-fee-on-25-dollar-sale/">$25 sale</a> ·
+    <a href="/etsy-digital-download-fees/">digital downloads</a> ·
+    <a href="/csv-cleaner/">free CSV cleaner</a></p>
+    <p><a href="/about/" style="color:#9aa4b2">About this site</a> · <a href="/privacy/" style="color:#9aa4b2">Privacy policy</a></p>
+  </footer>
+</div>
+
+<script>
+var P={us:{pct:0.03,flat:0.25,sym:'$'},uk:{pct:0.04,flat:0.20,sym:'£'},eu:{pct:0.04,flat:0.30,sym:'€'},ca:{pct:0.03,flat:0.25,sym:'C$'},au:{pct:0.03,flat:0.25,sym:'A$'}};
+function money(v,sym){var neg=v<0;var a=Math.abs(Math.round(v*100)/100);return (neg?'\u2212':'')+sym+a.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});}
+function num(id){return Math.max(0,+document.getElementById(id).value||0);}
+function calc(){
+  var price=num('price'), ship=num('ship'), lab=num('label'), pack=num('pack'), cogs=num('cogs');
+  var qty=Math.max(1,Math.floor(num('qty')||1));
+  var cfg=P[document.getElementById('country').value], sym=cfg.sym;
+  var adsPct=+document.getElementById('ads').value;
+
+  var rev=(price+ship)*qty;
+  var trans=rev*0.065;
+  var proc=rev*cfg.pct+cfg.flat;
+  var listing=0.20*qty;
+  var ads=adsPct?Math.min(rev*adsPct/100,100):0;
+  var fees=trans+proc+listing+ads;
+  var dep=rev-fees;
+  var cost=(lab+pack+cogs)*qty;
+  var profit=dep-cost;
+  var margin=rev>0?profit/rev*100:0;
+
+  // shipping line: what the shipping charge contributes before packaging
+  var shipFeeRate=0.065+cfg.pct;
+  var shipLine=ship*qty*(1-shipFeeRate)-lab*qty-pack*qty;
+  var minShip=(lab+pack)/(1-shipFeeRate);
+  // free-shipping price that keeps the same profit (before Offsite Ads)
+  var feeRate=0.065+cfg.pct;
+  var freePrice=(profit+ads+listing+cfg.flat+lab*qty+pack*qty+cogs*qty)/(1-feeRate)/qty;
+  // profit if shipped free at the current item price
+  var freeRev=price*qty;
+  var freeProfit=freeRev-(freeRev*feeRate+cfg.flat+listing)-cost;
+
+  var set=function(id,v){document.getElementById(id).textContent=v;};
+  set('o-rev',money(rev,sym));
+  set('o-trans','−'+money(trans,sym));
+  set('o-proc','−'+money(proc,sym));
+  set('o-list','−'+money(listing,sym));
+  set('o-ads',ads?'−'+money(ads,sym):money(0,sym));
+  set('o-fees','−'+money(fees,sym));
+  set('o-dep',money(dep,sym));
+  set('o-label','−'+money(lab*qty,sym));
+  set('o-pack','−'+money(pack*qty,sym));
+  set('o-cogs','−'+money(cogs*qty,sym));
+  var pr=document.getElementById('o-profit');
+  pr.textContent=money(profit,sym);
+  pr.className=profit<0?'neg':'pos';
+  set('o-margin',margin.toFixed(1)+'%');
+  var sl=document.getElementById('o-shipline');
+  sl.textContent=(shipLine<0?'−':'+')+money(Math.abs(shipLine),sym)+' per order';
+  sl.className=shipLine<0?'neg':'pos';
+  set('o-minship',money(minShip,sym));
+  set('o-freeprice',money(freePrice,sym));
+  var ff=document.getElementById('o-freefree');
+  ff.textContent=money(freeProfit,sym);
+  ff.className=freeProfit<0?'neg':'';
+
+  var v=document.getElementById('verdict');
+  if(rev<=0){v.textContent='Enter a price to see the breakdown.';return;}
+  if(ship===0){
+    v.textContent='Shipping is free on this order, so the postage is absorbed into the item price. You are paying '+money((lab+pack)*qty,sym)+' to deliver it, which is '+((lab+pack)*qty/rev*100).toFixed(1)+'% of what the buyer paid. If that is not already in the price, it is coming out of your margin.';
+    return;
+  }
+  if(shipLine<0){
+    v.textContent='The shipping line loses '+money(Math.abs(shipLine),sym)+' on this order: you charge '+money(ship*qty,sym)+', Etsy takes '+money(ship*qty*shipFeeRate,sym)+' of it in fees, and the label plus packaging costs '+money((lab+pack)*qty,sym)+'. Charge at least '+money(minShip,sym)+' to break even on postage alone — the product has to cover the difference.';
+  }else{
+    v.textContent='The shipping line covers postage and adds '+money(shipLine,sym)+' per order after fees, packaging and the label. Anything above '+money(minShip,sym)+' of shipping charge is profit, not postage recovering its costs.';
+  }
+}
+['price','ship','label','pack','cogs','country','ads','qty'].forEach(function(id){
+  var el=document.getElementById(id);
+  el.addEventListener('input',calc);el.addEventListener('change',calc);
+});
+calc();
+</script>
+<script src="/beacon.js" defer></script>
+</body>
+</html>
