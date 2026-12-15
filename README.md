@@ -1,6 +1,6 @@
 # Free business calculators for small sellers
 
-**[tools.gougousongsong.dpdns.org](https://tools.gougousongsong.dpdns.org/)** — 29 calculators, no signup, no tracking, no paywall. Plain HTML and JavaScript.
+**[tools.gougousongsong.dpdns.org](https://tools.gougousongsong.dpdns.org/)** — 30 free pages: fee calculators, fee guides and CSV tools. No signup, no tracking, no paywall. Plain HTML and JavaScript.
 
 Every page does the arithmetic that actually decides whether a sale makes money: the flat per-order fees that punish cheap items, fee-bearing shipping, ad spend charged per unit sold, and the cash-flow dip created by refunds.
 
@@ -41,4 +41,4 @@ The same calculations as workbooks, for keeping records across many products or 
 
 ## Source
 
-The site is served from GitHub Pages with canonical URLs on `https://tools.gougousongsong.dpdns.org`. Pages are plain HTML with inline CSS and JavaScript — no build step, no dependencies, no external requests.
+The site is served from GitHub Pages with canonical URLs on `https://tools.gougousongsong.dpdns.org`. Pages are plain HTML with inline CSS and JavaScript — no build step, no dependencies, no external requests. `llms.txt` lists every page for AI answer engines, and `robots.txt` explicitly allows the main AI crawlers.

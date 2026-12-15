@@ -92,6 +92,21 @@ Beta Ltd,99.00,</pre></div>
 </div>
 <p class="note">Plus a note: <em>3 rows in, 3 out. Row 1 and row 2 look like the same customer under two spellings — flagged, kept. Row 3 has no date: kept as-is because I will not invent one. 04/03/2026 was read as 4 March from the surrounding rows; if it was meant as 3 April, say so and I flip it in a minute.</em></p>
 
+<h2>Proof: a real run, with the workbook kept</h2>
+<p>This is not a mockup. I ran the same tooling on a 514-row export and published the whole thing — messy input, script, output workbook and the test suite — at <a href="https://github.com/gougousongsong/csv-cleanup-proof" rel="noopener">github.com/gougousongsong/csv-cleanup-proof</a>. Every count below is measured, not estimated.</p>
+<table>
+<tr><th>What happened on the 514-row run</th><th>Count</th></tr>
+<tr><td>Rows read → rows out</td><td>514 → 480</td></tr>
+<tr><td>Duplicate order IDs dropped (first occurrence kept)</td><td>34</td></tr>
+<tr><td>Dates reformatted to ISO 8601</td><td>68</td></tr>
+<tr><td>Dates left blank and flagged, because the order was unprovable</td><td>24</td></tr>
+<tr><td>Amounts converted from text to numbers</td><td>66</td></tr>
+<tr><td>Amounts left blank rather than invented</td><td>17</td></tr>
+<tr><td>Rows sent to <code>needs_review</code>, each with a written reason</td><td>50</td></tr>
+<tr><td>Invariant checks passing</td><td>8 of 8</td></tr>
+</table>
+<p class="note">The delivered workbook has four sheets: <b>cleaned</b> (every row keeps a <code>source_row</code> pointing back at your original line), <b>needs_review</b>, <b>audit</b> (each rule plus how many times it fired), and <b>rules</b>. The check that matters most: <code>rows_read = rows_kept + duplicates_dropped</code> — a file cannot quietly lose a row.</p>
+
 <h2>Prices</h2>
 <div class="grid">
 <div class="card price">
@@ -110,7 +125,7 @@ Beta Ltd,99.00,</pre></div>
 <h3>PDF / scan to Excel</h3>
 <div class="num">from $25</div>
 <ul><li>Statement, invoice, receipt pile</li><li>Every row keeps its source page</li><li>Priced per page after I see page one</li></ul>
-<a class="btn ghost" href="mailto:xia.zi.an.1202@gmail.com?subject=PDF%20to%20Excel%20%E2%80%94%20one%20sample%20page">Send one sample page first</a>
+<a class="btn ghost" href="mailto:ai2568603712@gmail.com?subject=PDF%20to%20Excel%20%E2%80%94%20one%20sample%20page">Send one sample page first</a>
 </div>
 </div>
 
@@ -151,7 +166,7 @@ Beta Ltd,99.00,</pre></div>
 <b>How do I pay?</b> Card or PayPal through the checkout, or a PayPal invoice if you prefer. Receipt every time.<br>
 <b>Not sure it is fixable?</b> Send the first 50 rows and I will tell you in one message, free.</p>
 
-<p style="margin-top:26px"><a class="btn" href="https://2477537799006.gumroad.com/l/tidjwk">Start with one file — $15</a> &nbsp; <a class="btn ghost" href="mailto:xia.zi.an.1202@gmail.com?subject=CSV%20cleanup%20%E2%80%94%20free%2050-row%20sample">Email a 50-row sample</a></p>
+<p style="margin-top:26px"><a class="btn" href="https://2477537799006.gumroad.com/l/tidjwk">Start with one file — $15</a> &nbsp; <a class="btn ghost" href="mailto:ai2568603712@gmail.com?subject=CSV%20cleanup%20%E2%80%94%20free%2050-row%20sample">Email a 50-row sample</a></p>
 
 <footer>
 Xiaoxue Tools · <a href="/">tools.gougousongsong.dpdns.org</a> · <a href="/csv-cleaner/">free CSV cleaner</a> · <a href="/csv-import-errors/">import error guide</a><br>
